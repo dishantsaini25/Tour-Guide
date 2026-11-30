@@ -3,6 +3,77 @@
  */
 
 export const journalArticles = [
+  {
+    "slug": "golden-triangle-india",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "title": "Golden Triangle India: The Route, How Many Days, and Tips from a Jaipur Guide",
+    "metaTitle": "Golden Triangle India: Route, Days & Tips",
+    "excerpt": "Delhi, Agra and Jaipur: how many days to plan, the best route, distances, Taj Mahal tips and what to see in Jaipur, from a local guide.",
+    "metaDescription": "Golden Triangle India: how many days you need, the best route, distances, Taj Mahal tips and what to see in Jaipur, from a local guide.",
+    "category": "Jaipur Guide",
+    "readTime": "6 min read",
+    "lang": "en",
+    "hreflang": {
+      "en": "golden-triangle-india",
+      "es": "triangulo-de-oro-india"
+    },
+    "image": "/experiences/ridge-and-ramparts/amer-fort-reflection-maota-lake.webp",
+    "relatedExperiences": [
+      "jaipur-full-day-tour",
+      "the-crown-of-jaipur",
+      "pushkar-day-trip-from-jaipur"
+    ],
+    "images": [
+      {
+        "src": "/experiences/ridge-and-ramparts/amer-fort-reflection-maota-lake.webp",
+        "alt": "Amber Fort reflected in Maota Lake, Jaipur"
+      },
+      {
+        "src": "/experiences/the-blue-hour/hawa-mahal-illuminated-night.webp",
+        "alt": "Hawa Mahal lit up at night in Jaipur"
+      },
+      {
+        "src": "/images/journal/chand-baori-stepwell-abhaneri.webp",
+        "alt": "Chand Baori stepwell at Abhaneri, between Agra and Jaipur"
+      },
+      {
+        "src": "/images/tours/jal-mahal-man-sagar-lake.webp",
+        "alt": "Jal Mahal, the palace in Man Sagar Lake, Jaipur"
+      },
+      {
+        "src": "/experiences/crown-of-jaipur/chandra-mahal-city-palace-jaipur.webp",
+        "alt": "Chandra Mahal at the City Palace, Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the Golden Triangle in India?",
+        "a": "The tourist route between Delhi, Agra and Jaipur. The three cities form a triangle on the map and are a few hours apart."
+      },
+      {
+        "q": "How many days do you need for the Golden Triangle?",
+        "a": "At least five days. Six or seven days is ideal, with two full days in Jaipur."
+      },
+      {
+        "q": "What is the best order for the Golden Triangle?",
+        "a": "Delhi, then Agra, then Jaipur, and back to Delhi. Make sure you are not in Agra on a Friday."
+      },
+      {
+        "q": "Is the Taj Mahal open every day?",
+        "a": "No. It is closed on Fridays. On other days it opens 30 minutes before sunrise."
+      },
+      {
+        "q": "What is the best time to do the Golden Triangle?",
+        "a": "October to March, when the weather is pleasant for sightseeing."
+      },
+      {
+        "q": "What can you see between Agra and Jaipur?",
+        "a": "Fatehpur Sikri near Agra, Keoladeo National Park in Bharatpur, and the Chand Baori stepwell at Abhaneri, about 95 km from Jaipur."
+      }
+    ],
+    "body": "If this is your first trip to India, you will most likely see it through the **Golden Triangle**: Delhi, Agra and Jaipur. It is the classic introduction to the country: Delhi, the capital; Agra, home of the Taj Mahal; and Jaipur, the Pink City of Rajasthan. I am a guide in Jaipur, and every week I meet travellers who are halfway through this route or ending it here. In this guide I share what I wish every one of them had known before they started: how many days to plan, which order to follow, and how to get the most out of each city.\n\n## What Is the Golden Triangle in India?\n\nThe Golden Triangle is the tourist route between Delhi, Agra and Jaipur. On a map the three cities form a triangle, and they are close enough to travel between them by road or train in a few hours. Together they give you Mughal history in Delhi and Agra, and Rajput forts, palaces and bazaars in Jaipur. In Mughal and Rajput times, these cities were also important centres of power and trade in north India.\n\n## Golden Triangle at a Glance\n\n| | |\n|---|---|\n| **Cities** | Delhi, Agra, Jaipur |\n| **Minimum time** | 5 days |\n| **Ideal time** | 6 to 7 days, with two full days in Jaipur |\n| **Best season** | October to March |\n| **Usual route** | Delhi → Agra → Jaipur → Delhi (or Delhi → Jaipur → Agra → Delhi) |\n| **Watch out for** | The Taj Mahal is closed on Fridays |\n\n## How Many Days Do You Need?\n\nFive days is the minimum, and it means a lot of time on the road. Six or seven days is far more comfortable:\n\n- **Delhi: 2 days.** Old Delhi's lanes, Jama Masjid, Humayun's Tomb and Qutub Minar.\n- **Agra: 1 day**, or 1 night if you want the Taj Mahal at sunrise.\n- **Jaipur: 2 to 3 days.** One day for the old city, one for Amber Fort and the hills, and a third for something slower, like a [sunrise walk](/experiences/jaipur-at-dawn), a [cooking class](/experiences/farm-and-fire) or a day trip.\n\nMost rushed itineraries cut Jaipur to a single day. That is the mistake I see most often. Jaipur has more to see than either of the other two cities, and it is where travellers usually wish they had stayed longer. If you are unsure, read [how many days you need in Jaipur](/journal/how-many-days-in-jaipur).\n\n## Distances and Travel Times\n\n| Route | Distance | By road |\n|---|---|---|\n| Delhi → Agra | about 230 km | 3.5 to 4 hours |\n| Agra → Jaipur | about 240 km | 4 to 5 hours |\n| Jaipur → Delhi | about 280 km | 5 to 6 hours |\n\nMost travellers hire a car with a driver for the whole loop. Trains are a good alternative for Delhi to Agra: the fastest services take under two hours. Book train tickets early in the high season.\n\n## Delhi: Where the Trip Begins\n\nDelhi is two cities in one. Old Delhi, built by the Mughals, is all crowded lanes, spice markets and Jama Masjid, one of the largest mosques in India. New Delhi has wide avenues, India Gate and the government buildings. Do not miss Humayun's Tomb: it was built before the Taj Mahal, and you can see where many of the Taj's ideas came from. One practical note: the Red Fort is closed on Mondays.\n\n## Agra: The Taj Mahal and More\n\n- **The Taj Mahal** deserves an early start. It opens 30 minutes before sunrise, when the light is soft and the crowds are smaller.\n- **Closed on Fridays.** Plan your route so you are not in Agra on a Friday.\n- **Tickets for foreign visitors:** ₹1,100, plus an optional ₹200 to enter the main mausoleum (official prices at the time of writing). Buying online is a little cheaper.\n- **Agra Fort** is worth two hours, and from its terraces you can see the Taj across the river.\n- **Mehtab Bagh**, the garden on the opposite bank, is the classic sunset view of the Taj.\n\n## From Agra to Jaipur: Stops on the Way\n\nThe drive to Jaipur is a good chance to see places most tours skip:\n\n- **Fatehpur Sikri:** the abandoned Mughal capital, just outside Agra.\n- **Keoladeo National Park, Bharatpur:** a UNESCO World Heritage Site and one of the best places in India for birdwatching, with hundreds of bird species, many of them migratory birds that arrive in winter.\n- **Chand Baori in Abhaneri:** one of the deepest stepwells in India, about 95 km before Jaipur. Read our [Chand Baori guide](/journal/chand-baori-stepwells-jaipur).\n\nWith these stops, leave Agra early. You will reach Jaipur by late afternoon.\n\n## Jaipur: The Best Corner of the Triangle\n\nJaipur was founded in 1727 and is one of the best-planned cities of its time. Its old city follows a grid of nine blocks, laid out according to Vastu Shastra and Shilpa Shastra, the ancient Indian texts on architecture, and it is a UNESCO World Heritage Site. Here is what to see:\n\n- **[Amber Fort](/journal/amber-fort-jaipur-guide):** go early, before the heat and the tour buses.\n- **[City Palace](/journal/city-palace-jaipur) and [Jantar Mantar](/journal/jantar-mantar-jaipur):** the royal palace and the 18th-century observatory, side by side.\n- **[Hawa Mahal](/journal/hawa-mahal-jaipur):** its famous façade is actually the back of the palace.\n- **The bazaars:** block-printed textiles, gems, blue pottery and bangles.\n\nOn our [Hawa Mahal, Jantar Mantar & City Palace Tour](/experiences/the-crown-of-jaipur) we cover the royal heart of the city in two and a half hours. If you have one day, our [Jaipur Full Day Tour](/experiences/jaipur-full-day-tour) includes Amber Fort, the old city monuments and Gaitore, with a private car and a guide.\n\n## The Best Time for the Golden Triangle\n\nOctober to March is the best season: warm days, cool mornings and pleasant evenings for walking. December and January can be foggy in Delhi and Agra early in the morning, so leave some slack in your plan. From April to June it is very hot, and July to September is the monsoon. See the [best time to visit Jaipur](/journal/best-time-to-visit-jaipur) for a month-by-month guide.\n\n## How to Extend the Golden Triangle\n\nWith a few extra days, you can add:\n\n- **Pushkar:** a holy lake town about three hours from Jaipur. Our [Pushkar day trip](/experiences/pushkar-day-trip-from-jaipur) leaves from Jaipur.\n- **Ranthambore:** a tiger reserve known for its Royal Bengal tigers, about three to four hours from Jaipur by road.\n- **Udaipur or Jodhpur:** for more of Rajasthan, with grand palaces, lakes, scenic drives and landmarks like Mehrangarh Fort and Toorji ka Jhalra, a stepwell in the heart of Jodhpur.\n- **Varanasi:** a short flight from Delhi, known for its religious and cultural life along more than 80 ghats on the banks of the Ganges.\n\n## My Tips for a Smoother Trip\n\n- **Start or end in Delhi**, where most international flights land.\n- **Check the day of the week before Agra.** The Friday closure catches people every week.\n- **Do not overpack the days.** Traffic in Indian cities is slow, and the best moments come when you have time.\n- **Book a local guide in each city.** The monuments are beautiful on their own, but the stories make them come alive.\n\nFor a full budget, see [how much a Jaipur trip costs](/journal/jaipur-trip-cost)."
+  },
   // City Palace (Month 3, EN) — language pair of palacio-de-la-ciudad-jaipur
   {
     slug: "city-palace-jaipur",
@@ -504,6 +575,7 @@ Jantar Mantar sits right next to [City Palace](/journal/city-palace-jaipur) and 
     category: "Jaipur Guide",
     readTime: "7 min read",
     lang: "es",
+    hreflang: { en: "golden-triangle-india", es: "triangulo-de-oro-india" },
     image: "/experiences/ridge-and-ramparts/amer-fort-reflection-maota-lake.webp",
     relatedExperiences: [
       "jaipur-full-day-tour",
