@@ -4,6 +4,69 @@
 
 export const journalArticles = [
   {
+    "slug": "viaje-a-la-india-cuantos-dias",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "title": "Viaje a la India: cuántos días necesitas y qué ruta elegir",
+    "metaTitle": "Viaje a la India: cuántos días necesitas",
+    "excerpt": "Rutas de 7, 10, 14 y 21 días por la India, y cuántos días dedicar a Jaipur, con los consejos de un guía local para tu primer viaje.",
+    "metaDescription": "Viaje a la India: cuántos días necesitas, con rutas de 7, 10, 14 y 21 días y los consejos de un guía local en Jaipur para tu primer viaje.",
+    "category": "Jaipur Guide",
+    "readTime": "5 min read",
+    "lang": "es",
+    "image": "/experiences/ridge-and-ramparts/amer-fort-reflection-maota-lake.webp",
+    "relatedExperiences": [
+      "jaipur-full-day-tour",
+      "jaipur-at-dawn",
+      "pushkar-day-trip-from-jaipur"
+    ],
+    "images": [
+      {
+        "src": "/experiences/ridge-and-ramparts/amer-fort-reflection-maota-lake.webp",
+        "alt": "El Fuerte Amber reflejado en el lago Maota, Jaipur"
+      },
+      {
+        "src": "/images/tours/jal-mahal-man-sagar-lake.webp",
+        "alt": "El Jal Mahal, el palacio sobre el lago Man Sagar, en Jaipur"
+      },
+      {
+        "src": "/experiences/the-blue-hour/hawa-mahal-illuminated-night.webp",
+        "alt": "El Hawa Mahal iluminado de noche en Jaipur"
+      },
+      {
+        "src": "/images/tours/pushkar-lake-ghats.webp",
+        "alt": "Los ghats del lago de Pushkar, en Rajastán"
+      },
+      {
+        "src": "/images/tours/guest-hand-block-printing-bagru.webp",
+        "alt": "Una viajera estampando tela a mano en Bagru, cerca de Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuántos días se necesitan para viajar a la India?",
+        "a": "Para un primer viaje, entre 10 y 14 días. Con 7 días puedes hacer el Triángulo de Oro: Delhi, Agra y Jaipur."
+      },
+      {
+        "q": "¿Es suficiente una semana en la India?",
+        "a": "Sí, para el Triángulo de Oro. Con una semana ves Delhi, el Taj Mahal en Agra y Jaipur, pero a buen ritmo."
+      },
+      {
+        "q": "¿Qué ver en la India en 15 días?",
+        "a": "El Triángulo de Oro, más Jodhpur y Udaipur en Rajastán, y Varanasi en avión desde Delhi."
+      },
+      {
+        "q": "¿Cuántos días hay que pasar en Jaipur?",
+        "a": "Dos o tres días: uno para la ciudad vieja, otro para el Fuerte Amber y un tercero para algo diferente."
+      },
+      {
+        "q": "¿Cuál es la mejor época para viajar a la India?",
+        "a": "De octubre a marzo, cuando el clima en el norte es agradable."
+      }
+    ],
+    "body": "«¿Cuántos días se necesitan para viajar a la India?» es la pregunta que más me hacen los viajeros de España y Latinoamérica antes de llegar a Jaipur. La respuesta corta: con **7 días** puedes ver lo esencial, con **10 o 14 días** verás la India con calma, y con **3 semanas** puedes combinar el norte con otra región. Soy guía local en Jaipur. En esta guía te cuento qué ruta encaja con cada número de días, para que aproveches el viaje y veas más lugares en el tiempo que tienes.\n\n## Cuántos días para viajar a la India: resumen\n\n| Días | Ruta recomendada | Para quién |\n|---|---|---|\n| 7 días | Triángulo de Oro: Delhi, Agra y Jaipur | Primer viaje, poco tiempo |\n| 10 días | Triángulo de Oro + Pushkar, Udaipur o Jodhpur | Primer viaje, ritmo tranquilo |\n| 14 días | Triángulo de Oro + Rajastán + Varanasi | Ver la India más completa |\n| 21 días | Norte de la India + Kerala o el Himalaya | Viajeros con tiempo |\n\n## Antes de contar los días: el viaje de ida y vuelta\n\nDesde España o Latinoamérica el vuelo es largo y casi siempre tiene escala. Cuenta un día para llegar y otro para volver. Ten en cuenta también la diferencia horaria: la India va 4 horas y media por delante de España en invierno (3 horas y media en verano) y 11 horas y media por delante de México y Costa Rica. El primer día es mejor tomarlo con calma para recuperarte del viaje y del *jet lag*.\n\n## India en 7 días: el Triángulo de Oro\n\nEs la ruta clásica para un primer viaje:\n\n- **Días 1 y 2: Delhi.** La Vieja Delhi, la Jama Masjid y la tumba de Humayun.\n- **Día 3: Agra.** El Taj Mahal a primera hora y el Fuerte de Agra al mediodía. En diciembre y enero suele haber niebla por la mañana, así que a veces conviene ir un poco más tarde. Recuerda que el Taj Mahal cierra los viernes.\n- **Días 4 a 6: Jaipur.** El [Fuerte Amber](/journal/fuerte-amber-guia-completa), el observatorio Jantar Mantar, el [Palacio de la Ciudad](/journal/palacio-de-la-ciudad-jaipur), el [Hawa Mahal](/journal/palacio-de-los-vientos-jaipur) y los bazares, conocidos por sus textiles, joyas y artículos de cuero. No te pierdas algunos rincones menos conocidos, como los cenotafios de Gaitore ki Chhatriyan, el pozo escalonado Panna Meena ka Kund, el templo Jagat Shiromani y la Patrika Gate.\n- **Día 7:** vuelta a Delhi.\n\nTe lo explico día a día, con distancias y paradas, en nuestra guía del [Triángulo de Oro de la India](/journal/triangulo-de-oro-india).\n\n## India en 10 días: el Triángulo de Oro sin prisas\n\nCon 10 días puedes hacer el Triángulo de Oro sin correr y añadir un lugar más tranquilo:\n\n- **Pushkar:** un pequeño pueblo sagrado junto a un lago, a unas tres horas de Jaipur. Se puede visitar en una [excursión de un día desde Jaipur](/experiences/pushkar-day-trip-from-jaipur), y combinar con Bagru, un pueblo conocido por el estampado de telas a mano.\n- **Udaipur:** la ciudad de los lagos y los palacios blancos. Tiene aeropuerto, así que puedes volar desde allí a Delhi al final del viaje.\n- **Jodhpur:** la ciudad azul, dominada por el imponente Fuerte Mehrangarh. No te pierdas el mercado Sardar, junto a la torre del reloj, en el corazón de la ciudad.\n\n## India en 14 días: Rajastán y Varanasi\n\nDos semanas es, para mí, la duración ideal para un primer viaje. Una ruta posible:\n\n- **Delhi, Agra y Jaipur** (6 o 7 días).\n- **Jodhpur**, la ciudad azul, con el Fuerte Mehrangarh.\n- **Udaipur**, la ciudad de los lagos, conocida por sus palacios, sus jardines y los edificios que parecen flotar sobre el lago Pichola. En el camino desde Jodhpur, para en el templo jainista de **Ranakpur**, uno de los más bellos de la India, con 1.444 columnas de mármol tallado, cada una distinta de las demás.\n- **Varanasi**, en avión desde Delhi, para ver las ceremonias junto al Ganges: el *Ganga Aarti* en el ghat de Dashashwamedh y, con respeto y sin fotos, las cremaciones en el ghat de Manikarnika.\n\nEs mucho camino, así que deja al menos dos noches en cada ciudad.\n\n## India en 21 días: el norte y algo más\n\nCon tres semanas puedes hacer la ruta de 14 días y añadir el desierto de Jaisalmer, en Rajastán. Otra opción es cambiar de paisaje del todo con Kerala, en el sur, con sus canales y plantaciones de té, o con el Himalaya. Evita Kerala en la temporada de monzones: la mejor época para visitarla es de octubre a marzo.\n\n## ¿Y cuántos días en Jaipur?\n\nDos o tres días. Un día para la ciudad vieja, otro para el Fuerte Amber y sus alrededores, y un tercero para algo diferente, como un [paseo al amanecer](/experiences/jaipur-at-dawn) o una [clase de cocina con una familia local](/experiences/farm-and-fire). En la mayoría de los itinerarios Jaipur se queda corta, y es justo la ciudad donde los viajeros me dicen que les habría gustado quedarse más. Aquí tienes [qué ver en Jaipur](/journal/que-ver-en-jaipur).\n\n## La mejor época según los días que tengas\n\nDe octubre a marzo es la mejor época para el norte de la India, con días agradables para caminar. Si solo puedes viajar en verano, los días son muy calurosos o lluviosos, y conviene hacer rutas más cortas. Te lo explico mes a mes en [la mejor época para viajar a la India](/journal/mejor-epoca-para-viajar-a-la-india).\n\n## Mis consejos para repartir los días\n\n- **No intentes verlo todo.** Es mejor ver menos ciudades con calma que pasar el viaje en el coche.\n- **Calcula el tráfico.** Las distancias parecen cortas en el mapa, pero los trayectos por carretera son lentos.\n- **Deja un día libre cada 4 o 5 días.** Lo vas a agradecer.\n- **Contrata un guía local en cada ciudad.** En Jaipur hacemos [tours en español](/tours-en-espanol), en grupos pequeños o privados.\n\nSi es tu primer viaje, lee también nuestros [consejos para viajar a la India](/journal/viajar-a-la-india) y [¿es seguro viajar a la India?](/journal/es-seguro-viajar-a-la-india)."
+  },
+  {
     "slug": "golden-triangle-india",
     "datePublished": "2026-11-30",
     "dateModified": "2026-11-30",
@@ -973,7 +1036,7 @@ Si tienes más tiempo, desde Jaipur puedes seguir por Rajastán hacia Udaipur, J
 
 Para el Triángulo de Oro, recomiendo un mínimo de siete u ocho días: dos en Delhi, uno o dos en Agra y dos o tres en Jaipur. Con dos días en Jaipur ves lo esencial, y con tres puedes añadir las colinas, la gastronomía y el campo sin prisas.
 
-Te lo explico con detalle en [qué ver en Jaipur](/journal/que-ver-en-jaipur), y la ruta completa, día a día, en nuestra guía del [Triángulo de Oro de la India](/journal/triangulo-de-oro-india).
+Te lo explico con detalle en [qué ver en Jaipur](/journal/que-ver-en-jaipur), y la ruta completa, día a día, en nuestra guía del [Triángulo de Oro de la India](/journal/triangulo-de-oro-india). Si tienes más tiempo, aquí te explico [cuántos días necesitas para viajar a la India](/journal/viaje-a-la-india-cuantos-dias), con rutas de 7, 10, 14 y 21 días.
 
 ## La mejor época para viajar a la India
 
