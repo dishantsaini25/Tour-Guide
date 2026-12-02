@@ -399,7 +399,7 @@ export default async function ExperienceDetailPage({ params }) {
 
       {/* ── Hero ── */}
       <section style={{ position:"relative", minHeight:"65vh", display:"flex", alignItems:"flex-end", overflow:"hidden" }}>
-                <Image src={cloudImg(exp.heroImage)} alt={exp.heroAlt || exp.title} fill className="object-cover object-center" priority sizes="100vw" />
+                <Image src={cloudImg(exp.heroImage)} alt={exp.heroAlt || exp.title} fill className="object-cover object-center" priority fetchPriority="high" sizes="100vw" />
         <div style={{ position:"absolute", inset:0, background:"linear-gradient(to top,rgba(20,10,0,0.92) 0%,rgba(20,10,0,0.22) 50%,transparent 100%)" }} />
         <div style={{ position:"absolute", inset:0, background:"radial-gradient(ellipse at 15% 80%,rgba(255,140,0,0.12) 0%,transparent 55%)" }} />
 
