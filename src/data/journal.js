@@ -1114,13 +1114,13 @@ Lo que dicen nuestros viajeros:
   {
     slug: "amber-fort-jaipur-guide",
     datePublished: "2026-10-30",
-    dateModified: "2026-10-30",
+    dateModified: "2026-12-03",
     title: "Amber Fort (Amer Fort), Jaipur: A Local Guide's Complete Guide",
-    metaTitle: "Amber Fort (Amer Fort), Jaipur: Guide",
-    excerpt: "What to see inside Amber Fort, the old town most visitors miss, the tunnel to Jaigarh and the best time to visit, from a licensed local guide who walks up to Amber almost every week.",
-    metaDescription: "Amber Fort (Amer Fort) in Jaipur: its history, what to see inside, the town below, the tunnel to Jaigarh and the best time to visit, from a local guide.",
+    metaTitle: "Amber Fort (Amer Fort): 2026 Tickets & Guide",
+    excerpt: "2026 ticket prices and timings, what to see inside Amber Fort, the old town most visitors miss and why we skip the elephant ride, from a licensed local guide who walks up to Amber almost every week.",
+    metaDescription: "Amber Fort (Amer Fort), Jaipur: 2026 ticket prices, timings, what to see inside, elephant rides and Amer town, from a licensed local guide.",
     category: "Jaipur Guide",
-    readTime: "8 min read",
+    readTime: "11 min read",
     hreflang: { en: "amber-fort-jaipur-guide", es: "fuerte-amber-guia-completa" },
     image: "/experiences/ridge-and-ramparts/raah-group-ganesh-pol-amer-fort.webp",
     relatedExperiences: [
@@ -1139,15 +1139,35 @@ Lo que dicen nuestros viajeros:
     faqs: [
       { q: "Are Amber Fort and Amer Fort the same?", a: "Yes. Amber and Amer are two spellings of the same fort near Jaipur." },
       { q: "Who built Amber Fort?", a: "Raja Man Singh I began the palace at the end of the 16th century, and later Kachhawaha rulers, including Mirza Raja Jai Singh I and Sawai Jai Singh II, added to it." },
-      { q: "How far is Amber Fort from Jaipur?", a: "About 11 km from the old city, a 20 to 30 minute drive." },
-      { q: "How much time do you need at Amber Fort?", a: "Two to three hours for the fort, and an extra hour or two to see the old town of Amer." },
+      { q: "How far is Amber Fort from Jaipur?", a: "About 11 km from the old city, a 20 to 30 minute drive by taxi, Uber, Ola or tuk-tuk." },
+      { q: "What is the Amber Fort ticket price in 2026?", a: "₹200 for Indian adults and ₹1,000 for foreign visitors. Students pay ₹50 (Indian) and ₹500 (foreign). These rates apply from 1 January 2026." },
+      { q: "What are the Amber Fort timings?", a: "8:00 AM to 5:30 PM every day. The light and sound show runs in the evening, with its own ticket." },
+      { q: "How much time do you need at Amber Fort?", a: "Two to three hours for the fort, and four to five hours if you also want to see the old town of Amer and Panna Meena ka Kund." },
       { q: "What is the best time to visit Amber Fort?", a: "Early morning, before 10 AM, between October and March. Avoid the midday hours and late evening." },
       { q: "Is Amber Fort a UNESCO World Heritage Site?", a: "Yes, as part of the Hill Forts of Rajasthan." },
       { q: "Is Amber Fort connected to Jaigarh Fort?", a: "Yes, by a fortified passage that was once used by the royal family." },
+      { q: "Should I take an elephant ride at Amber Fort?", a: "We suggest walking up or taking a jeep instead. The number of riders has fallen by about 70 per cent since 2018-19, and a committee of the central government's Project Elephant division has recommended phasing the rides out." },
+      { q: "Is there a lot of walking at Amber Fort?", a: "Yes. The ramp from the parking area, the stairs between courtyards and the uneven stone floors add up, so wear comfortable shoes. Jeeps can take you from the parking area up to the fort." },
+      { q: "Was Jodhaa Akbar filmed at Amber Fort?", a: "Yes. Amber Fort was used as Jodhaa's family home in the 2008 film. Other scenes were shot at Roopangarh and Kishangarh in Ajmer district." },
     ],
     body: `Amber Fort is the first thing most travellers want to see in Jaipur, and for good reason. Its honey-coloured walls rise above Maota Lake on the edge of the Aravalli Hills, and inside are some of the most beautiful palace rooms in India.
 
 I walk up to Amber with travellers almost every week, and I still find something new each time. In this guide I will explain what the fort is, what to see inside, the old town most visitors miss, and how to plan your visit so you see it at its best.
+
+## Amber Fort at a Glance
+
+| | |
+|---|---|
+| **Where** | Amer, about 11 km north of Jaipur's old city |
+| **Timings** | 8:00 AM to 5:30 PM, every day |
+| **Ticket for Indian adults** | ₹200 |
+| **Ticket for foreign adults** | ₹1,000 |
+| **Student tickets** | ₹50 Indian, ₹500 foreign |
+| **Time needed** | 2 to 3 hours for the fort, 4 to 5 hours with Amer town |
+| **Best time** | At opening time, between October and March |
+| **Light and sound show** | Every evening, in English and Hindi |
+
+These are the rates in force since 1 January 2026, when Rajasthan's Department of Archaeology and Museums raised entry fees at its monuments, nearly doubling most of them, in the first revision since 2015. Amber is also covered by Jaipur's composite ticket for the state monuments, which is sold at the counter.
 
 ## Amber Fort or Amer Fort: Are They the Same?
 
@@ -1171,7 +1191,7 @@ The Hall of Public Audience, with its double row of columns, is where the king m
 
 ### Ganesh Pol
 
-The most photographed gateway in the fort, covered in painted patterns, with a figure of Lord Ganesh above the arch. It leads into the private apartments of the king.
+The most photographed gateway in the fort, covered in painted patterns, with a figure of Lord Ganesh above the arch. It leads into the private apartments of the king. Above it are the screened windows of Suhag Mandir, from where the women of the palace could watch the court below without being seen.
 
 ### Sheesh Mahal
 
@@ -1179,7 +1199,7 @@ The Hall of Mirrors is the highlight of Amber. Its walls and ceiling are covered
 
 ### Sukh Niwas
 
-Opposite the Sheesh Mahal, the Sukh Niwas was designed to stay cool in the desert heat. Water once ran through channels in the floor, and breezes passing over it cooled the rooms.
+Opposite the Sheesh Mahal, the Sukh Niwas was designed to stay cool in the desert heat. Water once ran through channels in the floor, and breezes passing over it cooled the rooms. Between the two buildings is a formal garden laid out in the Mughal style.
 
 ### The Palace of Man Singh I
 
@@ -1189,15 +1209,18 @@ The oldest part of the fort, built around a central pavilion and surrounded by t
 
 Below the fort, Maota Lake reflects the walls in still water. In the middle of the lake is Kesar Kyari, a geometric garden that, according to tradition, was once planted with saffron.
 
-## Beyond the Fort: The Old Town of Amer
+## Beyond the Fort: Amer Town and Places Nearby
 
 Most visitors drive up to the fort, take their photos and leave. Below it is the old town of Amer, which I think is the most rewarding part of a visit.
 
 - **Jagat Shiromani Temple:** a 16th-century temple with a carved white marble gateway and a beautiful shikhara.
-- **Panna Meena ka Kund:** a stepwell with criss-cross stairs on all sides, one of the most photographed places in Jaipur.
+- **Panna Meena ka Kund:** a stepwell from the 16th century with criss-cross stairs on all sides, a short walk from the fort and one of the most photographed places in Jaipur. There is no ticket. Read more in our [guide to Jaipur's stepwells](/journal/chand-baori-stepwells-jaipur).
+- **Anokhi Museum of Hand Printing:** a restored haveli in Amer town that tells the story of the hand block printing Jaipur is known for.
 - **Ambikeshwar Temple:** believed to be around 5,000 years old, built in the Nagara style on 14 pillars, with Lord Shiva in rock form 22 feet below ground level. In the monsoon, when the groundwater rises, the shrine is submerged, a natural "jalabhishek" of the deity.
 
 Read more: [Hidden Temples of Amber: 5 Temples to See](/journal/hidden-temples-amber-valley).
+
+On the drive back to the city, you pass [Jal Mahal](/journal/jal-mahal-jaipur), the palace in the middle of Man Sagar Lake, and Gaitore, where the marble cenotaphs of Jaipur's kings stand close by, below the Nahargarh hills.
 
 ## The Tunnel to Jaigarh Fort
 
@@ -1211,22 +1234,40 @@ Read more: [Why Jaigarh Fort Was Never Conquered](/journal/why-jaigarh-was-never
 
 - **Time of day:** go early. Avoid the midday hours and late evening. Amber is at its best in the morning, though it is busy then too, so arrive as early as you can.
 - **Time of year:** October to March is the most comfortable. From April to June it is very hot, so go as early as possible. See our guide to the [best time to visit Jaipur](/journal/best-time-to-visit-jaipur).
-- **How long:** plan two to three hours for the fort, and another hour or two if you want to explore Amer town.
-- **Tickets:** Amber Fort is included in Jaipur's composite ticket, along with several other monuments. Check current timings and prices on the official Rajasthan Tourism website before you go.
+- **Busiest days:** winter weekends, Diwali and the week between Christmas and New Year. On those days, be at the gate when it opens at 8:00 AM.
+
+## How Much Time Do You Need at Amber Fort?
+
+It depends on how much you want to see:
+
+- **About 90 minutes:** Jaleb Chowk, the Diwan-i-Aam, Ganesh Pol and the Sheesh Mahal, the four places no one should miss.
+- **2 to 3 hours:** the whole palace at an easy pace, including Sukh Niwas and the Palace of Man Singh I.
+- **4 to 5 hours:** the fort plus Amer town below it, with Panna Meena ka Kund and Jagat Shiromani Temple.
+- **Half a day:** all of the above, and the walk up to Jaigarh Fort and the Jaivana cannon.
+
+Most of my guests are surprised by how much walking Amber involves: ramps, stairs and uneven stone floors. Wear comfortable shoes and carry water.
 
 ## How to Get to Amber Fort
 
-Amber is about 11 km north of the old city, a 20 to 30 minute drive depending on traffic. You can take a taxi, Uber or Ola, or a tuk-tuk. From the parking area below the fort, you can walk up the ramp to Suraj Pol, which takes about 15 minutes.
+Amber is about 11 km north of the old city, a 20 to 30 minute drive depending on traffic. You can take a taxi, Uber or Ola, or a tuk-tuk. From the parking area below the fort, you can walk up the ramp to Suraj Pol, which takes about 15 minutes. If you would rather not walk, jeeps run from the parking area up to the fort.
+
+## Elephant Rides at Amber Fort: What to Know
+
+You will still see elephants carrying visitors up the ramp to Suraj Pol in the mornings, but far fewer people choose the ride today. Figures from the fort administration show 164,608 riders in 2018-19 and 48,474 in 2025-26, a drop of around 70 per cent.
+
+There are good reasons. A committee set up by the Project Elephant division of India's Ministry of Environment, Forest and Climate Change examined the elephants at Amber and recommended phasing out the rides in favour of electric vehicles. Following its report, the Rajasthan government stopped 20 elephants found medically unfit from carrying tourists.
+
+My advice: walk up the ramp, which gives you the best views of the walls as they rise above you, or take a jeep. It is a better way to arrive, for you and for the elephants.
 
 ## The Light and Sound Show at Amber Fort
 
-In the evening, the walls of Amber are lit in changing colours while the show tells the story of the fort and its rulers. The English show starts at 6:30 PM from October to February, 7:00 PM in March and April, and 7:30 PM from May to September, with a Hindi show an hour later. Timings can change, so check before you go.
+In the evening, the walls of Amber are lit in changing colours while the show tells the story of the fort and its rulers. The English show starts at 6:30 PM from October to February, 7:00 PM in March and April, and 7:30 PM from May to September, with a Hindi show an hour later. Tickets for the show are sold separately from the day ticket. Timings can change, so check before you go.
 
 Read more: [Things to do in Jaipur at night](/journal/things-to-do-in-jaipur-at-night). [The Blue Hour](/experiences/the-blue-hour) includes a glimpse of the show on its evening drive.
 
 ## Visit Amber Fort With a Local Guide
 
-Amber is big, and without someone to explain it, many visitors walk through the most important rooms without knowing what they are looking at. All Raah experiences are led by a licensed local guide, in English or Spanish, in small groups. For more ideas across the city, see our [complete guide to things to do in Jaipur](/journal/things-to-do-in-jaipur-complete-guide).
+Amber is big, and without someone to explain it, many visitors walk through the most important rooms without knowing what they are looking at. All Raah experiences are led by a licensed local guide, in English or Spanish, in small groups. Our [Jaipur Full Day Tour](/experiences/jaipur-full-day-tour) and [Jaipur Half Day Tour](/experiences/jaipur-half-day-tour) include Amber Fort, Panna Meena ka Kund, Jal Mahal and Gaitore with a private car. For more ideas across the city, see our [complete guide to things to do in Jaipur](/journal/things-to-do-in-jaipur-complete-guide).
 
 Reading in Spanish? Here is our [guía completa del Fuerte Amber](/journal/fuerte-amber-guia-completa).`,
   },
@@ -3025,13 +3066,13 @@ Whatever the length of your trip, you can [see every experience with its timings
   {
     slug: "things-to-do-in-jaipur-complete-guide",
     datePublished: "2026-09-19",
-    dateModified: "2026-10-29",
-    title: "Things to Do in Jaipur: 15 Best Places to See, From a Local Guide",
-    metaTitle: "15 Best Things to Do in Jaipur (Local Guide)",
-    excerpt: "The things to do in Jaipur that a licensed local guide recommends to his own guests, from Hawa Mahal and Amber Fort to the bazaars, street food and day trips, with a tip for each.",
-    metaDescription: "15 things to do and places to see in Jaipur, from Hawa Mahal and Amber Fort to bazaars, street food and day trips, picked by a licensed local guide.",
+    dateModified: "2026-12-03",
+    title: "Things to Do in Jaipur: 20 Best Places to See, From a Local Guide",
+    metaTitle: "20 Best Things to Do in Jaipur (Local Guide)",
+    excerpt: "The things to do in Jaipur that a licensed local guide recommends to his own guests, from Hawa Mahal and Amber Fort to lesser-known places like Gaitore, with 2026 ticket prices and a tip for each.",
+    metaDescription: "20 things to do in Jaipur, from Hawa Mahal and Amber Fort to lesser-known places like Gaitore, with 2026 ticket prices, picked by a licensed local guide.",
     category: "Jaipur Guide",
-    readTime: "12 min read",
+    readTime: "16 min read",
     image: "/experiences/the-blue-hour/jaipur-sunset-sky-old-city.webp",
     relatedExperiences: [
       "the-crown-of-jaipur",
@@ -3054,12 +3095,17 @@ Whatever the length of your trip, you can [see every experience with its timings
       { q: "Is Jaipur worth visiting?", a: "Yes. It has three UNESCO World Heritage Sites (Amber Fort, Jantar Mantar and the walled city) and is one of the easiest Indian cities to explore on foot." },
       { q: "What can I do in Jaipur in one day?", a: "Start with Hawa Mahal at sunrise, see Jantar Mantar and City Palace in the morning, Amber Fort after lunch, and finish with the sunset at Nahargarh Fort." },
       { q: "How many days do you need in Jaipur?", a: "Two days for the main sights, three days to add the hills, the food and the countryside without rushing." },
+      { q: "Is 2 days enough for Jaipur?", a: "Yes, for the main sights: one day for the old city, with Hawa Mahal, City Palace, Jantar Mantar and the bazaars, and one day for Amber Fort, Jal Mahal and Nahargarh. A third day lets you add the hills and the lesser-known places." },
+      { q: "Which is the best month to visit Jaipur?", a: "November to February, when the days are sunny and pleasant. December and January mornings call for a jacket." },
+      { q: "How much are monument tickets in Jaipur in 2026?", a: "Amber Fort costs ₹200 for Indians and ₹1,000 for foreign visitors. Hawa Mahal, Jantar Mantar, Nahargarh Fort and Albert Hall cost ₹100 for Indians and ₹600 for foreign visitors. These rates apply from 1 January 2026." },
+      { q: "What are some lesser-known places in Jaipur?", a: "Gaitore ki Chhatriyan, Panna Meena ka Kund, the old temples of Amer town such as Ambikeshwar and Jagat Shiromani, and Chand Baori in Abhaneri." },
+      { q: "What should I buy in Jaipur?", a: "Hand block-printed textiles, blue pottery, lac bangles and leather juttis. Buy gemstones only from a reputable shop, with a lab certificate." },
       { q: "Are these experiences suitable for children?", a: "Most are. Jaipur at Dawn suits children aged 7 and above. The Lost Kingdom and The Ridge & Ramparts involve more walking on uneven ground, so they suit children aged 12 to 14 and above." },
       { q: "What languages are the experiences in?", a: "All experiences are in English and Spanish." },
     ],
     body: `Most people see Jaipur through a car window: Amber Fort in the morning, City Palace by noon, a quick photo at Hawa Mahal and on to the next city. I have been guiding in Jaipur for years, and I can tell you the city gives much more to those who slow down a little.
 
-Here are the things to do in Jaipur that I recommend to my own guests, from the famous monuments to the places most visitors miss, with a tip for each one. At the end you will find day trips, how to plan your visit and answers to the questions I am asked most often.
+Here are the things to do in Jaipur that I recommend to my own guests, from the famous monuments to the places most visitors miss, with a tip for each one. Where a monument charges an entry fee, I have added the price in force since 1 January 2026. At the end you will find the lesser-known places I love, day trips, how to plan your visit and answers to the questions I am asked most often.
 
 ## Top Things to Do in Jaipur
 
@@ -3069,6 +3115,8 @@ The Palace of Winds is the most photographed building in Jaipur, and most visito
 
 **Tip:** Hawa Mahal is a monument to admire from the outside. Don't feel you have to go in; enter only if you are curious to see how it feels from behind the windows. Go just after sunrise, when the first light turns the east-facing façade gold and the street in front is still quiet.
 
+**Entry (2026):** ₹100 for Indians, ₹600 for foreign visitors. The famous façade is free to admire from the street.
+
 ### 2. Walk Through City Palace
 
 [City Palace](/journal/city-palace-jaipur) is still home to the royal family of Jaipur, who live in Chandra Mahal. Visitors can walk through the courtyards, the textile and arms galleries, and Pritam Niwas Chowk, the courtyard with four painted gates, each representing a season.
@@ -3077,25 +3125,31 @@ The Palace of Winds is the most photographed building in Jaipur, and most visito
 
 ### 3. Understand Jantar Mantar
 
-Built by Sawai Jai Singh II, the founder of Jaipur, this 18th-century observatory is a UNESCO World Heritage Site. The Virat Samrat Yantra is the largest stone sundial in the world and still tells local time to within a few seconds.
+Built by Sawai Jai Singh II, the founder of Jaipur, this 18th-century observatory is a UNESCO World Heritage Site. Our [Jantar Mantar guide](/journal/jantar-mantar-jaipur) walks you through the instruments one by one. The Virat Samrat Yantra is the largest stone sundial in the world and still tells local time to within a few seconds.
 
 **Tip:** don't make the mistake of visiting Jantar Mantar alone or without a professional guide. Without an explanation, the instruments look like sculptures, and you miss what makes the place remarkable.
+
+**Entry (2026):** ₹100 for Indians, ₹600 for foreign visitors.
 
 These first three sit within walking distance of each other. [The Crown of Jaipur](/experiences/the-crown-of-jaipur) links Hawa Mahal, Jantar Mantar and City Palace into one walk about the man who built the city.
 
 ### 4. Explore Amber Fort (Amer Fort) and the Town Below It
 
-Amber Fort, also spelled Amer Fort and part of the UNESCO-listed Hill Forts of Rajasthan, was the seat of the Kachhawaha kings before Jaipur was built. Don't miss Ganesh Pol and the Sheesh Mahal, the hall of mirrors.
+Amber Fort, also spelled Amer Fort and part of the UNESCO-listed Hill Forts of Rajasthan, was the seat of the Kachhawaha kings before Jaipur was built. Don't miss Ganesh Pol and the Sheesh Mahal, the hall of mirrors. Our [Amber Fort guide](/journal/amber-fort-jaipur-guide) covers each part of the palace and how much time to plan.
 
 Most visitors leave without seeing the old town at the foot of the fort, with the 16th-century Jagat Shiromani Temple and its carved marble gateway, and Panna Meena ka Kund, the stepwell with criss-cross stairs. Read more about the [hidden temples of Amber](/journal/hidden-temples-amber-valley).
 
-**Tip:** avoid the midday hours and late evening. Amber is at its best in the morning, though it is busy then too, so arrive early and walk down into Amber town afterwards.
+**Tip:** avoid the midday hours and late evening. Amber is at its best in the morning, though it is busy then too, so arrive early and walk down into Amber town afterwards. Skip the elephant ride and walk up the ramp or take a jeep.
+
+**Entry (2026):** ₹200 for Indians, ₹1,000 for foreign visitors. Open 8:00 AM to 5:30 PM.
 
 ### 5. Climb Up to Jaigarh and Nahargarh
 
 Jaigarh Fort, on the hill above Amber, was the kingdom's cannon foundry and is home to the Jaivana, cast in 1720 and one of the largest cannons on wheels in the world. Nahargarh, on the ridge above the old city, has the best view over Jaipur and Madhavendra Bhawan, the nine apartments built for the king's nine queens.
 
 **Tip for Nahargarh:** don't rush up at the last minute to chase the sunset. Leave at least two hours before sunset for the drive up through the green valley, parking, a short walk and exploring the fort, then settle into Padao Restaurant to watch the sunset with food and drinks. Avoid the free sunset points, which get so crowded that you struggle to see anything.
+
+**Nahargarh entry (2026):** ₹100 for Indians, ₹600 for foreign visitors.
 
 Read more: [Amer vs Jaigarh vs Nahargarh: which fort to visit](/journal/forts-in-jaipur). [The Ridge & Ramparts](/experiences/ridge-and-ramparts) walk goes from Amber town up to Jaigarh.
 
@@ -3122,6 +3176,8 @@ Before the city wakes up, the phool mandi in the old city is piled high with mar
 ### 9. See Albert Hall Museum and Patrika Gate
 
 Albert Hall, opened in 1887, is the oldest museum in Rajasthan and a striking Indo-Saracenic building, with an Egyptian mummy among its collections. A short drive away, Patrika Gate at Jawahar Circle is covered in painted panels and is one of the most colourful photo spots in the city.
+
+**Albert Hall entry (2026):** ₹100 for Indians, ₹600 for foreign visitors. Patrika Gate is free.
 
 ### 10. Visit Galta Ji, the Monkey Temple
 
@@ -3157,22 +3213,65 @@ If you want to understand Rajasthani food, cook it with the people who make it e
 
 [The Farm & Fire](/experiences/farm-and-fire) is an evening with a family at a farmhouse outside Jaipur.
 
+### 16. See Jal Mahal From the Lakeside
+
+On the road to Amber, Jal Mahal rises out of Man Sagar Lake, framed by the Aravalli hills. Four of its five storeys sit below the waterline when the lake is full, which is why it seems to float. The palace is closed to visitors and there is nothing to pay: the view is from the lakeside promenade. Read its full story in our [Jal Mahal guide](/journal/jal-mahal-jaipur).
+
+**Tip:** stop on your way to Amber early in the morning, when the light is soft, or come back after dark, when the palace is lit.
+
+### 17. Visit the Royal Cenotaphs at Gaitore
+
+A few minutes from Jal Mahal, at the foot of the Nahargarh hills, Gaitore ki Chhatriyan is where the kings of Jaipur were cremated. Each ruler is remembered with a chhatri, a domed pavilion of carved marble, and the one built for Sawai Jai Singh II, the founder of Jaipur, is among the finest.
+
+**Tip:** most tour buses drive straight past, so Gaitore is one of the calmest places in the city, even in the middle of the day.
+
+### 18. Photograph Panna Meena ka Kund
+
+This stepwell from the 16th century, a short walk from the fort, is lined with zigzagging flights of stairs on every side, and visiting is free. Our [guide to Jaipur's stepwells](/journal/chand-baori-stepwells-jaipur) explains how stepwells worked and also covers Chand Baori in Abhaneri.
+
+**Tip:** go early, before the visitors from the fort arrive, and follow the guards if they ask you to stay off the steps.
+
+### 19. Visit Birla Mandir
+
+Birla Mandir, also called the Lakshmi Narayan Temple, is a modern Hindu temple built entirely of white marble at the foot of Moti Doongri, dedicated to Lord Vishnu and Goddess Lakshmi. Entry is free.
+
+**Tip:** come in the evening, when the marble is lit against the dark sky. It fits well into a night drive around the city; see [things to do in Jaipur at night](/journal/things-to-do-in-jaipur-at-night).
+
+### 20. Spot a Leopard in Jhalana
+
+Jhalana Leopard Reserve is a dry forest on the edge of the city with around 35 to 40 leopards. Jeep safaris run in the morning and afternoon, and it is one of the few places in the world where you can see leopards in the wild so close to a major city.
+
+Raah can arrange a leopard safari in Jhalana. [Get in touch](/contact) to plan it.
+
+## Lesser-Known Places in Jaipur
+
+Guests often ask me for the hidden gems of Jaipur, the places that don't appear on every list. These are the ones I take them to:
+
+- **Ambikeshwar Temple, Amer:** one of the oldest temples in the area, where Lord Shiva is worshipped in rock form below ground level.
+- **Jagat Shiromani Temple, Amer:** a 16th-century temple with a carved marble gateway, a few minutes' walk from Panna Meena ka Kund. Read about both in our guide to the [hidden temples of Amber](/journal/hidden-temples-amber-valley).
+- **Gaitore ki Chhatriyan** and **Panna Meena ka Kund:** numbers 17 and 18 above, both quiet and both on the way to Amber.
+- **Chand Baori, Abhaneri:** a 9th-century stepwell around 95 km east of Jaipur, on the Agra road.
+- **The back lanes of the old city:** the courtyards, small temples and family workshops behind the main bazaars, the side of Jaipur we explore on [Living the Walled City](/experiences/living-walled-city).
+
 ## Day Trips From Jaipur
 
 - **Bagru:** a village about 30 km from Jaipur, known for generations of hand block printing.
-- **Abhaneri:** home to Chand Baori, a 9th-century stepwell and one of the deepest and largest stepwells in the world, with around 3,500 steps.
-- **Jhalana Leopard Reserve:** a forest reserve on the edge of the city with a healthy population of around 35 to 40 leopards, one of the few places in the world where you can see leopards in the wild so close to a major city.
+- **Abhaneri:** home to Chand Baori, a 9th-century stepwell and one of the deepest and largest stepwells in the world, with around 3,500 steps. Read our [guide to Chand Baori](/journal/chand-baori-stepwells-jaipur).
 - **Pushkar:** the holy lake town, best known for its Brahma Temple and the camel fair, about a three-hour drive from Jaipur with a break on the highway.
 - **Ranthambore National Park:** a longer trip for travellers hoping to see tigers in the wild.
 - **Keoladeo National Park, Bharatpur:** a UNESCO World Heritage Site and one of the best-known bird sanctuaries in the world.
 
-Raah can also arrange private day trips: a hand block printing session in Bagru, a leopard safari in Jhalana, a guided day trip to Pushkar, and a day at Keoladeo National Park. [Get in touch](/contact) to plan one.
+Raah can also arrange private day trips: a hand block printing session in Bagru, a guided day trip to Pushkar, and a day at Keoladeo National Park. [Get in touch](/contact) to plan one.
 
 ## Plan Your Visit
 
-**Best time to visit:** October to March, when the days are pleasant for walking. April to June is very hot, and July to September is monsoon. Read our month-by-month guide to the [best time to visit Jaipur](/journal/best-time-to-visit-jaipur).
+**Best time to visit:** October to March, when the days are pleasant for walking, with the best weather from November to February. April to June is very hot, and July to September is monsoon. Read our month-by-month guide to the [best time to visit Jaipur](/journal/best-time-to-visit-jaipur).
 
 **How many days:** two days covers the main sights, and three days lets you add the hills, the food and the countryside without rushing. See [how many days you need in Jaipur](/journal/how-many-days-in-jaipur) and our [3-day Jaipur itinerary](/journal/3-day-jaipur-itinerary).
+
+**Tickets:** the state-run monuments, Amber Fort, Hawa Mahal, Jantar Mantar, Nahargarh and Albert Hall, raised their prices on 1 January 2026, and a composite ticket covering them is sold at the counters. City Palace is run by the royal family's trust and has its own tickets.
+
+**Part of a longer trip:** Jaipur is one corner of India's Golden Triangle, with Delhi and Agra. See our [Golden Triangle guide](/journal/golden-triangle-india).
 
 **Is Jaipur safe:** yes, for the vast majority of visitors. In 2026, Jaipur was named the sixth happiest city in the world in Time Out's World's Happiest Cities survey, the only Indian city in the top 10. Read our guide to whether [Jaipur is safe for tourists and solo women](/journal/is-jaipur-safe-solo-female-travellers).
 
