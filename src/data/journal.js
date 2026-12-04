@@ -687,7 +687,7 @@ Entre Delhi y Agra también hay un tren rápido, el Gatimaan Express, que hace e
 
 **Mínimo, 5 días.** Con menos, pasarás más tiempo en la carretera que en las ciudades.
 
-**Lo ideal, 6 o 7 días.** Así puedes ver cada ciudad sin prisas y añadir alguna parada en el camino.
+**Lo ideal, 6 o 7 días.** Así puedes ver cada ciudad sin prisas y añadir alguna parada en el camino. Si tienes más tiempo, en nuestra guía sobre [cuántos días necesitas para viajar a la India](/journal/viaje-a-la-india-cuantos-dias) encontrarás rutas de 10, 14 y 21 días.
 
 Una propuesta de 7 días:
 
@@ -2019,7 +2019,7 @@ Las fechas de muchos festivales cambian cada año porque siguen el calendario lu
 
 ## ¿Cuántos días dedicar a Jaipur?
 
-Con dos o tres días puedes ver Jaipur sin prisas: un día para la ciudad vieja, otro para el [Fuerte Amber](/journal/fuerte-amber-guia-completa) y sus alrededores, y un tercero para algo diferente, como una [caminata por las colinas](/experiences/the-lost-kingdom) o una [cena con una familia local](/experiences/farm-and-fire). Lo explico con más detalle en [qué ver en Jaipur](/journal/que-ver-en-jaipur).
+Con dos o tres días puedes ver Jaipur sin prisas: un día para la ciudad vieja, otro para el [Fuerte Amber](/journal/fuerte-amber-guia-completa) y sus alrededores, y un tercero para algo diferente, como una [caminata por las colinas](/experiences/the-lost-kingdom) o una [cena con una familia local](/experiences/farm-and-fire). Lo explico con más detalle en [qué ver en Jaipur](/journal/que-ver-en-jaipur). Y si aún estás decidiendo la duración de todo el viaje, te lo explico en [cuántos días necesitas en la India](/journal/viaje-a-la-india-cuantos-dias).
 
 ## Viajar a Jaipur con un guía en español
 
@@ -2244,6 +2244,8 @@ Si solo tienes un día, organízalo según la luz y no según el mapa:
 - **Por la tarde:** el atardecer en Nahargarh y después el recorrido por los monumentos iluminados.
 
 Si quieres hacerlo con nosotros, [Jaipur at Dawn](/experiences/jaipur-at-dawn) cubre la mañana en la ciudad vieja y [The Blue Hour](/experiences/the-blue-hour) cubre el atardecer y la noche en un jeep descubierto. Juntas forman nuestra combinación [Soul of Jaipur](/experiences), pensada justamente para quien tiene un solo día.
+
+Si estás planeando todo el viaje y no solo Jaipur, mira nuestras rutas en [cuántos días necesitas para tu viaje a la India](/journal/viaje-a-la-india-cuantos-dias).
 
 ## Qué ver en Jaipur en 2 días
 
