@@ -36,7 +36,7 @@ export async function generateMetadata({ params }) {
             ),
             "x-default": `https://www.raahexperiences.in/journal/${article.hreflang.en}`,
           }
-        : article.lang === "es" ? { es: url } : undefined,
+        : article.lang === "es" ? { es: url, "x-default": url } : undefined,
     },
     openGraph: {
       title,

@@ -224,7 +224,7 @@ Most of the Chandra Mahal is private. A separate, higher-priced ticket, the Roya
 
 ## Visit the City Palace with Raah
 
-[The Crown of Jaipur](/experiences/the-crown-of-jaipur) is our guided walk through Hawa Mahal, Jantar Mantar and the City Palace, told as one story: the king who planned a city. If you have one day, our [Jaipur Full Day Tour](/experiences/jaipur-full-day-tour) includes the City Palace with Amber Fort, a private car and lunch. Both are available in English and Spanish.
+[The Crown of Jaipur](/experiences/the-crown-of-jaipur) is our guided walk through Hawa Mahal, Jantar Mantar and the City Palace, told as one story: the king who planned a city. For that story, read [why Jaipur was built](/journal/why-jaipur-was-built). If you have one day, our [Jaipur Full Day Tour](/experiences/jaipur-full-day-tour) includes the City Palace with Amber Fort, a private car and lunch. Both are available in English and Spanish.
 
 Planning your days? See our [one day in Jaipur itinerary](/journal/one-day-in-jaipur).`,
   },
@@ -949,7 +949,7 @@ Go inside if you are curious to see the city the way the royal women once did, f
 
 ## The Best Time to See Hawa Mahal
 
-**Just after sunrise.** The façade faces east, so the first light of the morning turns the pink stone gold. The street in front is still quiet, and you can stand and look without traffic in your photos. This is my favourite time of day to show it to guests.
+**Just after sunrise.** The façade faces east, so the first light of the morning turns the pink stone gold. The street in front is still quiet, and you can stand and look without traffic in your photos. This is my favourite time of day to show it to guests, and the reason I think [Jaipur is best experienced before sunrise](/journal/jaipur-before-sunrise).
 
 **After dark.** The façade is lit up at night, and the road in front is at its liveliest in the evening, with shops open and families out. It is a completely different mood from the morning.
 
@@ -1729,7 +1729,7 @@ Winter is also the peak season. Hotels fill up and the big monuments get busy by
 
 ### Summer (April to June): hot and dry
 
-The heat builds quickly from April, and in May and June the afternoons are extremely hot. Jaipur is still possible in summer if you change the shape of your day: go out at sunrise, stay indoors from about noon to 4 PM, and go back out for the evening. The upside is fewer visitors and lower hotel rates.
+The heat builds quickly from April, and in May and June the afternoons are extremely hot. Jaipur is still possible in summer if you change the shape of your day: go out at sunrise, stay indoors from about noon to 4 PM, and go back out for the evening. Early morning is the best part of the day in any season; here is [why Jaipur is best before sunrise](/journal/jaipur-before-sunrise). The upside is fewer visitors and lower hotel rates.
 
 ### Monsoon (July to September): rain and green hills
 
@@ -1892,7 +1892,7 @@ Jaipur looks very different at night. Albert Hall Museum, Patrika Gate and Hawa 
 
 You don't have to see everything. Two other versions work well:
 
-- **Old city only.** Skip Amber. Start at dawn with the flower market and temple aarti, spend the late morning at the palace and observatory, and the evening on a [street food walk](/experiences/beyond-the-pink). You will see less, but you'll get a better feel for how people actually live in Jaipur.
+- **Old city only.** Skip Amber. Start at dawn with the flower market and temple aarti, spend the late morning at the palace and observatory, and the evening on a [street food walk](/experiences/beyond-the-pink). You will see less, but you'll get a better feel for how people actually live in Jaipur. Here is [what Jaipur is like at dawn](/journal/jaipur-before-sunrise).
 - **Forts only.** Amber and Jaigarh in the morning, rest in the afternoon, Nahargarh at sunset. This suits travellers who care more about architecture and views than shopping.
 
 If you can add a second day, read our [3-day Jaipur itinerary](/journal/3-day-jaipur-itinerary) or [how many days in Jaipur](/journal/how-many-days-in-jaipur) before you decide what to cut.
@@ -2475,7 +2475,7 @@ For Nahargarh at sunset and the forts lit up at night, [The Blue Hour](/experien
 
 Jaipur was named the sixth happiest city in the world in Time Out's 2026 global survey — the only Indian city to make the top 10, ranking ahead of cities like Chicago and Cape Town. That's a genuine, measurable reputation, not just guide reassurance.
 
-That said, no destination is risk-free, and it's worth being realistic rather than only reassuring. Violent crime is rare in Jaipur, but petty theft like pickpocketing can happen in crowded areas, and tourists sometimes encounter local scams involving unauthorized guides, overpriced transport, or shopkeepers inflating prices (our guide to [shopping in Jaipur](/journal/shopping-in-jaipur) explains how to avoid these). None of this is unique to Jaipur — it's standard advice for any well-visited tourist city worldwide — but it's worth knowing rather than assuming a "safe" city means no vigilance is needed at all.
+That said, no destination is risk-free, and it's worth being realistic rather than only reassuring. Violent crime is rare in Jaipur, but petty theft like pickpocketing can happen in crowded areas, and tourists sometimes encounter local scams involving unauthorized guides, overpriced transport, or shopkeepers inflating prices (our guide to [shopping in Jaipur](/journal/shopping-in-jaipur) explains how to avoid these). To avoid unauthorized guides, see [how to find a reputable tour guide in Jaipur](/journal/reputable-tour-guide-jaipur). None of this is unique to Jaipur — it's standard advice for any well-visited tourist city worldwide — but it's worth knowing rather than assuming a "safe" city means no vigilance is needed at all.
 
 Opinions on solo travel in India do vary quite a bit depending on who you ask, and it's worth acknowledging that honestly rather than only presenting one side. Some travellers report feeling completely at ease; others, particularly on older travel forums, describe real discomfort or hesitation about solo travel in India generally. The most consistent, practical advice across sources is the same: be prepared, stay aware of cultural differences, and take standard safety measures — this isn't a Jaipur-specific caution, it's sound advice for solo travel almost anywhere unfamiliar.
 
@@ -2751,7 +2751,7 @@ This matters more in Jaipur specifically than in many other tourist cities, beca
 
 ## Meet Your Guide: Background & Fluency
 
-Raah's experiences are led by Shobhit, who holds a Jaipur Regional Level Government Approved Tour Guide license and a Pan India Incredible India Tour Guide (IITG) certification — the same credentials we cover in more depth in [how to find a reputable tour guide in Jaipur](/journal/reputable-tour-guide-jaipur) — and conducts every experience in both English and Spanish as standard, not as a paid add-on reserved for guests willing to pay extra.
+Raah's experiences are led by Shobhit, who holds a Jaipur Regional Level Government Approved Tour Guide license and a Pan India Incredible India Tour Guide (IITG) certification — the same credentials we cover in more depth in [how to find a reputable tour guide in Jaipur](/journal/reputable-tour-guide-jaipur) — and conducts every experience in both English and Spanish as standard, not as a paid add-on reserved for guests willing to pay extra. You can read [why he created Raah](/journal/why-i-created-raah) in his own words.
 
 His Spanish fluency has a specific origin worth mentioning: he studied Spanish at the University of Salamanca in Spain, which gives him both an accent and a level of fluency that consistently surprises Spanish-speaking guests. It's common enough that guests ask him directly where he learned his Spanish, whether he's actually Indian, and — perhaps the most telling reaction — remark that they've met plenty of Spanish-speaking guides before, but he's the first one who sounds like an actual native speaker.
 
@@ -3153,7 +3153,7 @@ Jaigarh Fort, on the hill above Amber, was the kingdom's cannon foundry and is h
 
 **Nahargarh entry (2026):** ₹100 for Indians, ₹600 for foreign visitors.
 
-Read more: [Amer vs Jaigarh vs Nahargarh: which fort to visit](/journal/forts-in-jaipur). [The Ridge & Ramparts](/experiences/ridge-and-ramparts) walk goes from Amber town up to Jaigarh.
+Read more: [Amer vs Jaigarh vs Nahargarh: which fort to visit](/journal/forts-in-jaipur) and [why Jaigarh was never conquered](/journal/why-jaigarh-was-never-conquered). [The Ridge & Ramparts](/experiences/ridge-and-ramparts) walk goes from Amber town up to Jaigarh.
 
 ### 6. Wander the Old City Bazaars
 
@@ -3321,7 +3321,7 @@ For years, I have walked alongside travellers through Jaipur's magnificent forts
 
 Yet, I couldn't ignore the moment when the day came to an end and guests would request me — "What else is there to see in Jaipur besides historical sites?" That simple question took me beyond the monumental trail.
 
-I began taking them through the Jaipur I was curious for — old city back lanes, bustling bazaars, hidden temples, family-run businesses, and everyday things taking place in the living streets of Pink City. We wandered calmly, paused for conversations, discovered forgotten corners, and experienced the city as a true Jaipurite does in everyday life.
+I began taking them through the Jaipur I was curious for — old city back lanes, bustling bazaars, hidden temples, family-run businesses, and everyday things taking place in the living streets of Pink City. We wandered calmly, paused for [conversations](/journal/conversations-as-a-guide), discovered forgotten corners, and experienced the city as a true Jaipurite does in everyday life.
 
 Those unplanned moments soon became the most memorable part of every journey.
 
@@ -3589,7 +3589,7 @@ I met a family from France at Amber Fort who could also speak Spanish and were l
 
 The magical experience they had was expressed in their gratitude, a warm hug, and a thank-you note that read: "Perhaps we could forget the dates and history of the fort, but we'll never forget the experience you gave us."
 
-That line stayed with me ever since. I began to show everyone something beyond the forts and palaces. That is how the idea of Raah was born.
+That line stayed with me ever since. I began to show everyone something beyond the forts and palaces. That is how [the idea of Raah](/journal/why-i-created-raah) was born.
 
 ## Banter Over Chai
 
