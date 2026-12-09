@@ -3,7 +3,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { journalArticles } from "@/data/journal";
-import { ArrowRight, Clock, BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, Clock, BookOpen } from "lucide-react";
 import { cloudImg } from "@/lib/cloudinaryImage";
 
 const PF = "Fraunces, Georgia, serif";
@@ -19,7 +19,7 @@ function JournalCard({ article }) {
     >
       <div className="jcard-img-wrap">
         <Image src={cloudImg(article.image)} alt={article.title} fill
-          className="object-cover object-center jcard-img" sizes="(max-width:768px) 88vw, 25vw"
+          className="object-cover object-center jcard-img" sizes="(max-width:560px) 92vw, (max-width:860px) 46vw, (max-width:1100px) 31vw, 25vw"
           onError={(e) => { e.currentTarget.src = "/images/placeholder.jpg"; }}
         />
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top,rgba(20,10,0,0.55) 0%,transparent 55%)" }} />
@@ -39,110 +39,30 @@ function JournalCard({ article }) {
   );
 }
 
-/* ── Scroll-by-1 card slider — desktop: 4 visible with arrows; mobile: 1 card + dots ── */
-function CardSlider({ articles }) {
-  const trackRef      = useRef(null);
-  const [canPrev, setCanPrev]     = useState(false);
-  const [canNext, setCanNext]     = useState(true);
-  const [activeIdx, setActiveIdx] = useState(0);
-  const touchX = useRef(null);
+/* ── Vertical card grid — 4 / 3 / 2 / 1 columns; all cards stay in the HTML, "Show more" only reveals them ── */
+const INITIAL_VISIBLE = 12;
 
-  const CARD_W = () => {
-    if (!trackRef.current) return 0;
-    const first = trackRef.current.querySelector(".jcard-slide");
-    return first ? first.offsetWidth + 22 : 0;
-  };
-
-  const updateState = useCallback(() => {
-    const t = trackRef.current;
-    if (!t) return;
-    setCanPrev(t.scrollLeft > 4);
-    setCanNext(t.scrollLeft < t.scrollWidth - t.clientWidth - 4);
-    const w = CARD_W();
-    if (w > 0) setActiveIdx(Math.round(t.scrollLeft / w));
-  }, []);
-
-  useEffect(() => {
-    const t = trackRef.current;
-    if (!t) return;
-    t.addEventListener("scroll", updateState, { passive: true });
-    updateState();
-    return () => t.removeEventListener("scroll", updateState);
-  }, [updateState]);
-
-  const scrollBy1 = (dir) => {
-    const t = trackRef.current;
-    if (!t) return;
-    t.scrollBy({ left: dir * CARD_W(), behavior: "smooth" });
-  };
-
-  const goToIdx = (i) => {
-    const t = trackRef.current;
-    if (!t) return;
-    t.scrollTo({ left: i * CARD_W(), behavior: "smooth" });
-  };
-
-  const onTouchStart = (e) => { touchX.current = e.touches[0].clientX; };
-  const onTouchEnd   = (e) => {
-    if (touchX.current === null) return;
-    const dx = e.changedTouches[0].clientX - touchX.current;
-    if (Math.abs(dx) > 40) scrollBy1(dx < 0 ? 1 : -1);
-    touchX.current = null;
-  };
+function CardGrid({ articles }) {
+  const [showAll, setShowAll] = useState(false);
+  const hiddenCount = Math.max(articles.length - INITIAL_VISIBLE, 0);
 
   return (
     <div>
-      <div style={{ position: "relative" }}>
-        <div ref={trackRef}
-          onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
-          className="jcs-track"
-          style={{
-            display: "flex", gap: "22px",
-            overflowX: "auto", scrollSnapType: "x mandatory",
-            WebkitOverflowScrolling: "touch", scrollbarWidth: "none",
-            paddingBottom: "4px",
-          }}
-        >
-          {articles.map(a => (
-            <div key={a.slug} className="jcard-slide"
-              style={{ flex: "0 0 calc(25% - 17px)", minWidth: "220px", scrollSnapAlign: "start" }}
-            >
-              <JournalCard article={a} />
-            </div>
-          ))}
-        </div>
-
-        {canPrev && (
-          <button onClick={() => scrollBy1(-1)} aria-label="Previous card" className="jcs-arrow jcs-arrow-left">
-            <ChevronLeft size={16} />
-          </button>
-        )}
-        {canNext && (
-          <button onClick={() => scrollBy1(1)} aria-label="Next card" className="jcs-arrow jcs-arrow-right">
-            <ChevronRight size={16} />
-          </button>
-        )}
-      </div>
-
-      <div className="jcs-dots" role="tablist" aria-label="Story pagination">
+      <div className="jgrid">
         {articles.map((a, i) => (
-          <button
-            key={a.slug}
-            role="tab"
-            aria-selected={i === activeIdx}
-            aria-label={`Go to story ${i + 1}`}
-            onClick={() => goToIdx(i)}
-            style={{
-              width:  i === activeIdx ? "20px" : "7px",
-              height: "7px",
-              borderRadius: "9999px",
-              background: i === activeIdx ? OR : "rgba(255,140,0,0.28)",
-              border: "none", cursor: "pointer", padding: 0,
-              transition: "width 0.32s ease, background 0.32s ease",
-            }}
-          />
+          <div key={a.slug} className={!showAll && i >= INITIAL_VISIBLE ? "jgrid-item jgrid-hidden" : "jgrid-item"}>
+            <JournalCard article={a} />
+          </div>
         ))}
       </div>
+
+      {hiddenCount > 0 && (
+        <div style={{ display: "flex", justifyContent: "center", marginTop: "32px" }}>
+          <button type="button" className="jcta" onClick={() => setShowAll(v => !v)} aria-expanded={showAll}>
+            {showAll ? "Show fewer stories" : `Show all ${articles.length} stories`} <ArrowRight size={14} />
+          </button>
+        </div>
+      )}
     </div>
   );
 }
@@ -267,47 +187,22 @@ export default function JournalClient() {
         }
         .jcard:hover .jcard-readmore { gap:8px; }
 
-        .jcs-track::-webkit-scrollbar { display:none; }
-        .jcs-track { -ms-overflow-style:none; scrollbar-width:none; }
+        .jgrid {
+          display:grid; gap:22px;
+          grid-template-columns:repeat(4, minmax(0, 1fr));
+        }
+        @media (max-width:1100px) { .jgrid { grid-template-columns:repeat(3, minmax(0, 1fr)); } }
+        @media (max-width:860px)  { .jgrid { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+        @media (max-width:560px)  { .jgrid { grid-template-columns:1fr; gap:16px; } }
+        .jgrid-hidden { display:none; }
 
         @media (max-width:767px) {
-          .jcard-slide {
-            flex: 0 0 82vw !important;
-            min-width: 0 !important;
-          }
           .jcard-img-wrap { height: 150px !important; }
           .jcard-body     { padding: 13px 14px 14px !important; }
           .jcard h3       { font-size: 0.96rem !important; }
           .jcard p        { font-size: 0.78rem !important; }
           .jcard-readmore { font-size: 0.65rem !important; }
         }
-
-        .jcs-dots { display: none; }
-        @media (max-width:767px) {
-          .jcs-dots {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 7px;
-            margin-top: 16px;
-          }
-        }
-
-        .jcs-arrow {
-          position:absolute; top:50%; transform:translateY(-50%);
-          width:38px; height:38px; border-radius:50%;
-          background:rgba(255,255,255,0.94);
-          border:1px solid rgba(255,216,155,0.7);
-          color:#FF8C00; cursor:pointer;
-          display:flex; align-items:center; justify-content:center;
-          box-shadow:0 2px 10px rgba(255,140,0,0.14);
-          transition:background 0.22s, box-shadow 0.22s, transform 0.22s;
-          z-index:10;
-        }
-        .jcs-arrow:hover { background:#FF8C00; color:#FFFFFF; box-shadow:0 4px 16px rgba(255,140,0,0.3); transform:translateY(-50%) scale(1.08); }
-        .jcs-arrow-left  { left:-14px; }
-        .jcs-arrow-right { right:-14px; }
-        @media (max-width:767px) { .jcs-arrow { display:none; } }
 
         .jc-featured-grid {
           display:grid; grid-template-columns:1fr; gap:0;
@@ -378,7 +273,7 @@ export default function JournalClient() {
         <div style={{ width: "32px", height: "2px", background: `linear-gradient(to right,${OR},${GO})`, borderRadius: "2px" }} />
       </div>
 
-      <CardSlider articles={journalArticles} />
+      <CardGrid articles={journalArticles} />
 
       <div className="jc-subscribe">
         <p style={{ fontFamily: IN, fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontWeight: 700, color: OR, marginBottom: "8px" }}>
