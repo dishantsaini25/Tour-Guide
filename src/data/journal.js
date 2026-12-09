@@ -4,6 +4,69 @@
 
 export const journalArticles = [
   {
+    "slug": "where-to-stay-in-jaipur",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "title": "Where to Stay in Jaipur: Best Areas for First-Time Visitors",
+    "metaTitle": "Where to Stay in Jaipur: Best Areas for First-Timers",
+    "excerpt": "The Old City, C-Scheme, MI Road, Bani Park, Civil Lines and Amer compared by a local guide: who each area suits, distances and practical tips.",
+    "metaDescription": "A local guide's honest take on where to stay in Jaipur: the Old City, C-Scheme, Bani Park, Civil Lines and Amer compared, with tips for every traveller.",
+    "category": "Jaipur Guide",
+    "readTime": "9 min read",
+    "lang": "en",
+    "image": "/experiences/living-the-walled-city/haveli-above-bazaar-old-city-jaipur.webp",
+    "relatedExperiences": [
+      "jaipur-at-dawn",
+      "ridge-and-ramparts",
+      "beyond-the-pink"
+    ],
+    "images": [
+      {
+        "src": "/experiences/living-the-walled-city/haveli-above-bazaar-old-city-jaipur.webp",
+        "alt": "Old haveli above a bazaar in Jaipur's walled city"
+      },
+      {
+        "src": "/experiences/jaipur-at-dawn/old-city-gateway-jaipur.webp",
+        "alt": "A gateway into Jaipur's Old City"
+      },
+      {
+        "src": "/experiences/beyond-the-pink/pink-city-bazaar-cycle-rickshaw-jaipur.webp",
+        "alt": "Cycle rickshaw in a Pink City bazaar, Jaipur"
+      },
+      {
+        "src": "/experiences/ridge-and-ramparts/amer-fort-reflection-maota-lake.webp",
+        "alt": "Amber Fort reflected in Maota Lake, Amer"
+      },
+      {
+        "src": "/experiences/the-blue-hour/hawa-mahal-illuminated-night.webp",
+        "alt": "Hawa Mahal lit up at night in Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best area to stay in Jaipur for first-time visitors?",
+        "a": "The Old City is the best area for first-time visitors because the main sights, including Hawa Mahal, City Palace and the bazaars, are within walking distance."
+      },
+      {
+        "q": "Is it safe to stay in the Old City of Jaipur?",
+        "a": "Yes. The Old City is busy and generally safe. Like any crowded area, keep an eye on your belongings in the bazaars and choose a well-reviewed hotel."
+      },
+      {
+        "q": "Which area of Jaipur is quiet?",
+        "a": "Civil Lines and Bani Park are the quietest central areas. Amer is also quiet but is about 11 km from the Old City."
+      },
+      {
+        "q": "Should I stay in Amer or Jaipur city?",
+        "a": "Stay in Jaipur city for most of your trip. Amer is best for one night or for travellers focused on the forts, as daily trips to the Old City take 30 to 45 minutes each way."
+      },
+      {
+        "q": "Which area is best near Jaipur railway station?",
+        "a": "Bani Park is closest to Jaipur Junction railway station and has many heritage guesthouses."
+      }
+    ],
+    "body": "The question I am asked most often before a tour is not about forts or food. It is \"Where should we stay?\" It is a fair question. Jaipur is spread out, traffic is slow at the wrong hours, and the area you pick decides how much of your trip you spend in a car.\n\nThis guide is not a hotel list. Hotel lists go out of date quickly, and you can compare prices and reviews yourself. What a booking site cannot tell you is what each neighbourhood actually feels like, how far it is from the places you came to see, and who it suits. That is what I can help with, after years of walking these streets every morning.\n\n## Jaipur's Areas at a Glance\n\n| Area | Best for | Distance to Hawa Mahal | Feel |\n| --- | --- | --- | --- |\n| Old City (Walled City) | First-timers, heritage lovers, early risers | Walking distance | Busy, colourful, historic |\n| C-Scheme | Couples, food lovers, comfort | About 4 km | Upmarket, calm, central |\n| MI Road | Convenience, short stays | About 2 km | Commercial, well connected |\n| Bani Park | Budget and mid-range heritage stays | About 5 km | Quiet, residential |\n| Civil Lines | Luxury, families | About 5 km | Leafy, peaceful |\n| Amer | Fort lovers, slow travellers | About 11 km | Village-like, quiet at night |\n\nDistances are approximate and by road. Travel time in Jaipur depends far more on traffic than on kilometres.\n\n## The Old City (Walled City)\n\nIf this is your first time in Jaipur, this is where I would stay. The Old City is the Pink City itself: [Hawa Mahal](/journal/hawa-mahal-jaipur), [City Palace](/journal/city-palace-jaipur), [Jantar Mantar](/journal/jantar-mantar-jaipur) and the great bazaars of Johari and Bapu Bazaar are all inside its walls. Many of its heritage havelis have been turned into small hotels, so you can sleep inside a building that is older than most of the city around it.\n\nThe biggest advantage is time. You can walk out of your door at sunrise, when the streets are almost empty and the light on the pink walls is soft, and be at Hawa Mahal in minutes. Our [Jaipur at Dawn](/experiences/jaipur-at-dawn) walk starts at Jaleb Chowk inside the City Palace complex, an easy walk or short auto-rickshaw ride from most Old City stays.\n\n**Keep in mind:**\n\n- The lanes are busy and noisy during the day, especially in the bazaars.\n- Some havelis are reached by narrow lanes where cars cannot enter, so ask your hotel how luggage reaches the door.\n- Rooms in older buildings can be smaller and steps steeper than in modern hotels.\n\n**Best for:** first-time visitors, photographers, and anyone who wants to step outside and be in Jaipur's history immediately.\n\n## C-Scheme\n\nC-Scheme is a planned residential and commercial area south-west of the Old City. It is greener and calmer, with wider roads, good cafés and some of the city's best restaurants. It is also where many younger people in Jaipur go out in the evening, so it feels lively without being chaotic.\n\nFrom here, the Old City is a 15 to 20 minute drive outside rush hour. That is close enough for day trips into the bazaars and far enough to come back to a quiet room.\n\n**Best for:** couples, food lovers and travellers who want comfort and good dining after a long day of sightseeing.\n\n## MI Road\n\nMirza Ismail Road runs along the southern edge of the Old City and is one of Jaipur's main commercial streets. It is lined with hotels, jewellery shops, restaurants and the famous Raj Mandir cinema. It is not the prettiest part of the city, but it is very practical: the Old City gates are close, and taxis and auto-rickshaws are always easy to find.\n\n**Best for:** short stays and travellers who want to be central without staying inside the busy walled city.\n\n## Bani Park\n\nBani Park is a quiet residential area north-west of the Old City, close to Jaipur Junction railway station. Several family-run heritage guesthouses are here, often in old bungalows with gardens. Prices tend to be more reasonable than in the Old City for a similar level of character.\n\nIt is a good choice if you are arriving by train from Delhi, as the station is only a few minutes away.\n\n**Best for:** budget and mid-range travellers who want a heritage stay in a calm neighbourhood.\n\n## Civil Lines\n\nCivil Lines is one of Jaipur's most peaceful areas: wide tree-lined roads, government residences and some of the city's grandest hotels, including former royal properties. Rambagh Palace sits a short drive away. It feels a world away from the bazaars, which is exactly the point.\n\n**Best for:** families and travellers looking for luxury, space and quiet.\n\n## Amer\n\nAmer is the old capital of the Kachhwaha rulers, about 11 km north of the Old City, below [Amber Fort](/journal/amber-fort-jaipur-guide). Staying here is a very different experience. The town is small, the evenings are quiet, and you can see the fort lit up at night from the lake.\n\nThe downside is distance. Every visit to the Pink City means a 30 to 45 minute drive, depending on traffic. I would only recommend Amer as a base if forts are your main interest, or for one night as part of a longer stay. If you are joining our [Ridge & Ramparts](/experiences/ridge-and-ramparts) walk, which starts at Maota Lake below Amber Fort, staying in Amer makes an early start very easy.\n\n**Best for:** fort lovers and slow travellers on longer trips.\n\n## Staying Inside vs Outside the Old City\n\nThis is the real decision most travellers face.\n\n**Stay inside the Old City if** you want to walk everywhere, you love early mornings, and noise and crowds do not bother you.\n\n**Stay outside it, in C-Scheme, Civil Lines or Bani Park, if** you want calm evenings, more space and modern comforts, and do not mind a short drive to the sights each day.\n\nMany of our guests split their stay: two nights in an Old City haveli to experience the heart of Jaipur, then one or two nights somewhere calmer.\n\n## Practical Tips for Choosing Where to Stay\n\n- **Check the map, not the address.** \"Near Hawa Mahal\" can mean a five-minute walk or a 20-minute drive through traffic.\n- **Ask about car access.** In the Old City, some hotels are down lanes that taxis cannot enter.\n- **Think about your mornings.** Jaipur is at its best before 8 AM, and a central stay makes sunrise walks far easier. I have written about [why Jaipur is best before sunrise](/journal/jaipur-before-sunrise).\n- **Book early for October to March.** This is peak season, and the best heritage stays fill up quickly, especially around Christmas, New Year and the Jaipur Literature Festival.\n- **Solo women travellers** may prefer well-reviewed hotels in C-Scheme, Civil Lines or the quieter parts of the Old City. Read our guide on [whether Jaipur is safe for solo female travellers](/journal/is-jaipur-safe-solo-female-travellers).\n\n## How Many Nights Should You Book?\n\nMost visitors need two to three nights in Jaipur to see the main sights without rushing. If you want to explore the bazaars, artisan workshops and quieter corners, four nights is better. Our guide on [how many days to spend in Jaipur](/journal/how-many-days-in-jaipur) breaks this down by travel style, and our [3-day Jaipur itinerary](/journal/3-day-jaipur-itinerary) shows how to plan each day."
+  },
+  {
     "slug": "viaje-a-la-india-cuantos-dias",
     "datePublished": "2026-12-01",
     "dateModified": "2026-12-01",
@@ -2966,7 +3029,7 @@ If you're staying one more night, close your trip with a walk through Sireh Deor
 
 ## Where to Stay in Jaipur
 
-For a walking-and-experience-focused itinerary like this one, staying within or close to the old walled city puts you nearest to Jaipur at Dawn, Beyond the Pink, and Living the Walled City's meeting points, cutting down on travel time each morning and evening. Well-located options include Jas Vilas and Shahpura House in Bani Park, Jai Mahal Palace in Civil Lines, Rambagh Palace, Man Singh Palace, Narayan Niwas on J.L.N. Marg, Golden Tulip on M.I. Road, and ITC Rajputana in Gopalbari — along with Johri, Abode, and Padma, all within the walled city itself.
+For a full comparison of each neighbourhood, see our guide on [where to stay in Jaipur](/journal/where-to-stay-in-jaipur). For a walking-and-experience-focused itinerary like this one, staying within or close to the old walled city puts you nearest to Jaipur at Dawn, Beyond the Pink, and Living the Walled City's meeting points, cutting down on travel time each morning and evening. Well-located options include Jas Vilas and Shahpura House in Bani Park, Jai Mahal Palace in Civil Lines, Rambagh Palace, Man Singh Palace, Narayan Niwas on J.L.N. Marg, Golden Tulip on M.I. Road, and ITC Rajputana in Gopalbari — along with Johri, Abode, and Padma, all within the walled city itself.
 
 If you'd prefer easier access to Amber for Day 2's early start, some travellers base themselves closer to that side of the city instead — options like Taj Amer, Leela Palace, Raffles, ITC Mementos, and Khasbagh, alongside more budget-friendly choices nearby — though this typically means more travel time back into the old city for Day 1 and Day 3's experiences, a trade-off worth weighing against your own priorities.
 

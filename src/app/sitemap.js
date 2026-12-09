@@ -6,7 +6,7 @@ const BASE_URL = "https://www.raahexperiences.in";
 
 const HOME_UPDATED        = "2026-10-22";
 const EXPERIENCES_UPDATED = "2026-10-23";
-const JOURNAL_UPDATED     = "2026-10-31";
+const JOURNAL_UPDATED     = "2026-12-10";
 
 function withDate(entry, date) {
   return date ? { ...entry, lastModified: new Date(date) } : entry;
