@@ -409,6 +409,9 @@ export default function ExperiencesPageClient() {
           <p style={{ fontFamily: "DM Sans, system-ui, sans-serif", color: "rgba(255,255,255,0.75)", fontSize: "1.05rem", maxWidth: "600px", lineHeight: 1.7, fontWeight: 300 }}>
             Every walk answers a question. Twelve curated experiences: heritage walks through the old city, food walks, artisan workshops, a cooking class with a local family, hill treks and private day tours, each led by a government-approved local guide in English or Spanish.
           </p>
+          <p style={{ display: "inline-block", fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "0.82rem", fontWeight: 600, letterSpacing: "0.02em", color: "#1A1209", background: "rgba(255,216,155,0.92)", padding: "7px 14px", borderRadius: "9999px", marginTop: "18px" }}>
+            All experiences available in English and Spanish. Small group or private, your choice.
+          </p>
           <p style={{ fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "0.95rem", marginTop: "14px" }}>
             <Link href="/jaipur-walking-tours" style={{ color: "#FFD89B", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: "3px" }}>Only looking for walks? See our walking tours in Jaipur →</Link>
           </p>

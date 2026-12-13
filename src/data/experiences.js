@@ -144,6 +144,7 @@ export const experiences = [
   // ── 1. Jaipur at Dawn ───────────────────────────────────────────
     {
      slug: "jaipur-at-dawn",
+     highlightTag: "Our Top Pick",
     seoName: "Jaipur Sunrise Walking Tour",
     metaTitle: "Jaipur Sunrise Walking Tour | Jaipur at Dawn",
 metaDescription: "A sunrise walking tour of Jaipur's temples, flower markets and local eateries. See the old city before the crowds arrive, with Raah Experiences.",
@@ -237,6 +238,7 @@ metaDescription: "A sunrise walking tour of Jaipur's temples, flower markets and
   // ── 2. The Ridge & Ramparts ──────────────────────────────────────
   {
     slug: "ridge-and-ramparts",
+    highlightTag: "Guest Favourite",
 seoName: "Amber to Jaigarh Fort Heritage Trek",
 metaTitle: "Amber to Jaigarh Fort Trek, Jaipur",
 metaDescription: "From Amber Fort to Jaigarh: hidden temples, ancient stepwells and the maharaja's secret tunnel on a guided heritage trek with Raah Experiences.",
@@ -331,6 +333,7 @@ metaDescription: "From Amber Fort to Jaigarh: hidden temples, ancient stepwells 
   // ── 3. The Cosmic & Imperial Triad ──────────────────────────────
   {
    slug: "the-crown-of-jaipur",
+   highlightTag: "Top Rated",
 seoName: "Hawa Mahal, Jantar Mantar & City Palace Tour",
 metaTitle: "Hawa Mahal, Jantar Mantar & City Palace Tour",
 metaDescription: "A 2.5-hour guided walking tour of Hawa Mahal, Jantar Mantar and City Palace in Jaipur, in a small group of up to 8, ending with a tuk-tuk ride.",
@@ -434,6 +437,7 @@ metaDescription: "A 2.5-hour guided walking tour of Hawa Mahal, Jantar Mantar an
     // ── 4. The Blue Hour ────────────────────────────────────────────
   {
     slug: "the-blue-hour",
+    privateOnly: true,
     seoName: "Jaipur Night Tour by Open Jeep",
     metaTitle: "Jaipur Night Tour by Open Jeep",
     metaDescription: "Open-jeep Jaipur night tour: sunset at Nahargarh Fort, Amber Fort's light show, then Jal Mahal, Hawa Mahal and Albert Hall glowing after dark.",
@@ -523,6 +527,7 @@ metaDescription: "A 2.5-hour guided walking tour of Hawa Mahal, Jantar Mantar an
   // ── 5. Beyond the Pink ──────────────────────────────────────────
   {
    slug: "beyond-the-pink",
+   highlightTag: "Popular Choice",
 seoName: "Jaipur Street Food Tour",
 metaTitle: "Jaipur Street Food Tour | Beyond the Pink",
 metaDescription: "An evening Pink City walk through Jaipur's old bazaars and artisan lanes, with 6–8 street food tastings — pani puri, kachori, lassi and kulfi.",
@@ -620,6 +625,7 @@ metaDescription: "An evening Pink City walk through Jaipur's old bazaars and art
   // ── 6. The Farm & Fire ──────────────────────────────────────────
   {
    slug: "farm-and-fire",
+   highlightTag: "New",
 seoName: "Rajasthani Cooking Class in Jaipur",
 metaTitle: "Cooking Class in Jaipur with a Local Family",
 metaDescription: "Home cooking class near Amber, Jaipur: cook a Rajasthani meal on a wood-fired chulha at a green farmhouse and share dinner with a local family.",

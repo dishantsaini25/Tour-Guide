@@ -1,11 +1,11 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { Clock, Gauge, ArrowUpRight } from "lucide-react";
+import { Clock, Gauge, ArrowUpRight, Lock } from "lucide-react";
 import { cloudImg } from "@/lib/cloudinaryImage";
 
 export default function ExperienceCard({ experience }) {
-  const { slug, title, subtitle, question, theme, duration, difficulty, cardImage, heroImage, filters, whatIncludes } = experience;
+  const { slug, title, subtitle, question, theme, duration, difficulty, cardImage, heroImage, filters, whatIncludes, highlightTag, privateOnly } = experience;
   const img = cloudImg(cardImage || heroImage);
 
   return (
@@ -30,6 +30,22 @@ export default function ExperienceCard({ experience }) {
         /* ── Thumbnail zoom ── */
         .ec-img { transition: transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94); }
         .ec-root:hover .ec-img { transform: scale(1.07); }
+
+        /* ── Highlight tag (Guest Favourite, Top Rated, New…) — top-right of image ── */
+        .ec-tag {
+          display: inline-block;
+          font-family: 'DM Sans', system-ui, sans-serif;
+          font-size: 0.62rem;
+          font-weight: 700;
+          letter-spacing: 0.10em;
+          text-transform: uppercase;
+          color: #FFFFFF;
+          background: linear-gradient(135deg, #FF8C00 0%, #E07800 100%);
+          padding: 5px 11px;
+          border-radius: 9999px;
+          box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+          white-space: nowrap;
+        }
 
         /* ── "What's Included" overlay label — on the image ── */
         .ec-includes {
@@ -154,6 +170,13 @@ export default function ExperienceCard({ experience }) {
             </span>
           </div>
 
+          {/* Highlight tag — top right */}
+          {highlightTag && (
+            <div style={{ position: "absolute", top: "14px", right: "14px" }}>
+              <span className="ec-tag">{highlightTag}</span>
+            </div>
+          )}
+
           {/* Question quote at bottom of image */}
           <div style={{ position: "absolute", bottom: "14px", left: "16px", right: "16px" }}>
             <p style={{
@@ -216,13 +239,18 @@ export default function ExperienceCard({ experience }) {
           <div style={{ width: "32px", height: "2px", background: "linear-gradient(to right, #FF8C00, #F5A623)", borderRadius: "2px", marginBottom: "14px" }} />
 
           {/* Meta row */}
-          <div style={{ display: "flex", gap: "18px" }}>
+          <div style={{ display: "flex", gap: "18px", flexWrap: "wrap", rowGap: "6px" }}>
             <span style={{ display: "flex", alignItems: "center", gap: "5px", fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "0.75rem", color: "#6B5B2E" }}>
               <Clock size={12} style={{ color: "#F5A623" }} />{duration}
             </span>
             <span style={{ display: "flex", alignItems: "center", gap: "5px", fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "0.75rem", color: "#6B5B2E" }}>
               <Gauge size={12} style={{ color: "#F5A623" }} />{difficulty}
             </span>
+            {privateOnly && (
+              <span style={{ display: "flex", alignItems: "center", gap: "5px", fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "0.75rem", color: "#6B5B2E" }}>
+                <Lock size={12} style={{ color: "#F5A623" }} />Private experience
+              </span>
+            )}
           </div>
         </div>
 
