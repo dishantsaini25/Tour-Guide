@@ -328,9 +328,23 @@ export default function ExperiencesPageClient() {
           display: grid; grid-template-columns: repeat(3,1fr); gap: 28px;
         }
         @media (max-width:1023px) { .exp-page-grid { grid-template-columns: repeat(2,1fr); } }
-        @media (max-width:767px)  { .exp-page-grid { display: none; } }
-        .exp-page-slider { display: none; }
-        @media (max-width:767px) { .exp-page-slider { display: block; } }
+        /* Mobile: compact 2-column grid (shop-style) instead of a sideways slider */
+        @media (max-width:767px)  {
+          .exp-page-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+          .exp-page-grid .ec-root { border-radius: 14px; }
+          .exp-page-grid .ec-root:hover { transform: none; }
+          .exp-page-grid .ec-thumb { height: 150px !important; border-radius: 14px 14px 0 0 !important; }
+          .exp-page-grid .ec-q, .exp-page-grid .ec-inc-body, .exp-page-grid .ec-sub,
+          .exp-page-grid .ec-theme-badge, .exp-page-grid .ec-rule, .exp-page-grid .ec-enq { display: none !important; }
+          .exp-page-grid .ec-pillwrap { top: 8px !important; left: 8px !important; right: 8px !important; }
+          .exp-page-grid .ec-includes { font-size: 0.5rem; padding: 3px 7px; letter-spacing: 0.06em; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          .exp-page-grid .ec-tag { font-size: 0.52rem; padding: 4px 8px; letter-spacing: 0.06em; }
+          .exp-page-grid .ec-body { padding: 10px 10px 10px !important; }
+          .exp-page-grid .ec-title { font-size: 0.98rem !important; line-height: 1.2 !important; margin-bottom: 8px !important; }
+          .exp-page-grid .ec-meta { gap: 4px 10px !important; }
+          .exp-page-grid .ec-meta span { font-size: 0.66rem !important; }
+          .exp-page-grid .ec-view { padding: 10px 8px; font-size: 0.64rem; border-radius: 0 0 14px 14px; }
+        }
 
         /* ─── Combo card ────────────────────────────────── */
         .combo-card {
@@ -499,15 +513,9 @@ export default function ExperiencesPageClient() {
 
         {filtered.length > 0 ? (
           <>
-            {/* Desktop grid */}
+            {/* Grid on every screen: 3 / 2 columns, compact 2 columns on mobile */}
             <div className="exp-page-grid">
               {filtered.map(exp => <ExperienceCard key={exp.slug} experience={exp} />)}
-            </div>
-            {/* Mobile auto-slider */}
-            <div className="exp-page-slider">
-              <MobileSlider autoPlay interval={3800} ariaLabel="Experience cards">
-                {filtered.map(exp => <ExperienceCard key={exp.slug} experience={exp} />)}
-              </MobileSlider>
             </div>
           </>
         ) : (

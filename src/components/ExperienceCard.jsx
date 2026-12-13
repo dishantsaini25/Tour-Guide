@@ -151,7 +151,7 @@ export default function ExperienceCard({ experience }) {
 
       <article className="ec-root">
         {/* ── Thumbnail ── */}
-        <div style={{ position: "relative", height: "224px", overflow: "hidden", borderRadius: "20px 20px 0 0" }}>
+        <div className="ec-thumb" style={{ position: "relative", height: "224px", overflow: "hidden", borderRadius: "20px 20px 0 0" }}>
           <Image
             src={img}
             alt={title}
@@ -163,22 +163,19 @@ export default function ExperienceCard({ experience }) {
           {/* Dark gradient overlay */}
           <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(20,10,0,0.86) 0%, rgba(20,10,0,0.1) 52%, transparent 100%)" }} />
 
-          {/* What's Included — overlay label on image */}
-          <div style={{ position: "absolute", top: "14px", left: "14px" }}>
-            <span className="ec-includes">
-              {whatIncludes || (filters?.[0] || theme?.split("·")[0].trim())}
-            </span>
+          {/* Top-left of image: the highlight tag if there is one, otherwise the "What's Included" label (shown again in the card body) */}
+          <div className="ec-pillwrap" style={{ position: "absolute", top: "14px", left: "14px", right: "14px" }}>
+            {highlightTag ? (
+              <span className="ec-tag">{highlightTag}</span>
+            ) : (
+              <span className="ec-includes">
+                {whatIncludes || (filters?.[0] || theme?.split("·")[0].trim())}
+              </span>
+            )}
           </div>
 
-          {/* Highlight tag — top right */}
-          {highlightTag && (
-            <div style={{ position: "absolute", top: "14px", right: "14px" }}>
-              <span className="ec-tag">{highlightTag}</span>
-            </div>
-          )}
-
           {/* Question quote at bottom of image */}
-          <div style={{ position: "absolute", bottom: "14px", left: "16px", right: "16px" }}>
+          <div className="ec-q" style={{ position: "absolute", bottom: "14px", left: "16px", right: "16px" }}>
             <p style={{
               fontFamily: "Fraunces, Georgia, serif",
               fontSize: "0.82rem",
@@ -192,10 +189,10 @@ export default function ExperienceCard({ experience }) {
         </div>
 
         {/* ── Body ── */}
-        <div style={{ padding: "22px 22px 18px", display: "flex", flexDirection: "column", flex: 1 }}>
+        <div className="ec-body" style={{ padding: "22px 22px 18px", display: "flex", flexDirection: "column", flex: 1 }}>
           {/* What's Included — prominent label with left-border accent */}
           {whatIncludes && (
-            <p style={{
+            <p className="ec-inc-body" style={{
               fontFamily: "DM Sans, system-ui, sans-serif",
               fontSize: "0.68rem",
               fontWeight: 700,
@@ -210,7 +207,7 @@ export default function ExperienceCard({ experience }) {
           )}
 
           {/* Title */}
-          <h3 style={{
+          <h3 className="ec-title" style={{
             fontFamily: "Fraunces, Georgia, serif",
             fontSize: "1.45rem",
             fontWeight: 700,
@@ -220,7 +217,7 @@ export default function ExperienceCard({ experience }) {
           }}>{title}</h3>
 
           {/* Subtitle */}
-          <p style={{
+          <p className="ec-sub" style={{
             fontFamily: "Fraunces, Georgia, serif",
             fontSize: "0.88rem",
             fontStyle: "italic",
@@ -236,10 +233,10 @@ export default function ExperienceCard({ experience }) {
           )}
 
           {/* Accent rule */}
-          <div style={{ width: "32px", height: "2px", background: "linear-gradient(to right, #FF8C00, #F5A623)", borderRadius: "2px", marginBottom: "14px" }} />
+          <div className="ec-rule" style={{ width: "32px", height: "2px", background: "linear-gradient(to right, #FF8C00, #F5A623)", borderRadius: "2px", marginBottom: "14px" }} />
 
           {/* Meta row */}
-          <div style={{ display: "flex", gap: "18px", flexWrap: "wrap", rowGap: "6px" }}>
+          <div className="ec-meta" style={{ display: "flex", gap: "18px", flexWrap: "wrap", rowGap: "6px" }}>
             <span style={{ display: "flex", alignItems: "center", gap: "5px", fontFamily: "DM Sans, system-ui, sans-serif", fontSize: "0.75rem", color: "#6B5B2E" }}>
               <Clock size={12} style={{ color: "#F5A623" }} />{duration}
             </span>
