@@ -86,7 +86,7 @@ export default function JournalBody({ text }) {
               src={src}
               alt={alt}
               loading="lazy"
-              style={{ width: "100%", maxHeight: "460px", objectFit: "cover", borderRadius: "14px", margin: "18px 0", display: "block" }}
+              style={{ display: "block", width: "auto", maxWidth: "100%", height: "auto", maxHeight: "520px", borderRadius: "14px", margin: "18px auto" }}
             />
           ),
         }}
