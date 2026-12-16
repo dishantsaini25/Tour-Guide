@@ -4,6 +4,77 @@
 
 export const journalArticles = [
   {
+    "slug": "holi-in-jaipur",
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "title": "Holi in Jaipur 2027: Dates, Where to Celebrate and Tips for Travellers",
+    "metaTitle": "Holi in Jaipur 2027: Dates, Best Places & Travel Tips",
+    "excerpt": "Holi in Jaipur for travellers: 2027 dates, where to celebrate, Holi with a local family, gulal gota, festive food and safety tips.",
+    "metaDescription": "Planning Holi in Jaipur? 2027 dates, where to celebrate, Holi with a local family, the flower Holi at Govind Dev Ji and safety tips for travellers.",
+    "category": "Jaipur Guide",
+    "readTime": "10 min read",
+    "lang": "en",
+    "image": "/images/tours/rose-marigold-flower-sacks-jaipur-flower-market.webp",
+    "relatedExperiences": [
+      "jaipur-at-dawn",
+      "living-walled-city",
+      "beyond-the-pink"
+    ],
+    "images": [
+      {
+        "src": "/images/tours/rose-marigold-flower-sacks-jaipur-flower-market.webp",
+        "alt": "Sacks of roses and marigolds at the flower market in Jaipur"
+      },
+      {
+        "src": "/images/tours/marigold-sacks-phool-mandi-jaipur.webp",
+        "alt": "Marigold sacks at the Phool Mandi in Jaipur's old city"
+      },
+      {
+        "src": "/images/tours/orange-marigold-heaps-flower-market-jaipur.webp",
+        "alt": "Heaps of orange marigolds at a Jaipur flower market"
+      },
+      {
+        "src": "/images/tours/red-yellow-marigolds-flower-market-jaipur.webp",
+        "alt": "Red and yellow marigolds in sacks at the Jaipur flower market"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When is Holi in Jaipur in 2027?",
+        "a": "Holika Dahan is on Sunday, 21 March 2027, and the day of colours (Dhulandi) is on Monday, 22 March 2027. Some calendars list both days one day later, so check again closer to your trip."
+      },
+      {
+        "q": "Can I celebrate Holi with a local family in Jaipur?",
+        "a": "Yes. Raah organises a Holi celebration with a local Jaipur family, with colours, music, dance and a home-cooked lunch or dinner. We also run tours on the day before and the day after Holi."
+      },
+      {
+        "q": "Is the Elephant Festival still held in Jaipur during Holi?",
+        "a": "No. The Elephant Festival was stopped in 2013–14 after concerns raised by animal welfare groups, and it has not been held since. Holi in Jaipur is now celebrated without elephants."
+      },
+      {
+        "q": "Is Jaipur closed on Holi?",
+        "a": "Partly. On the morning of Dhulandi, most markets and many shops stay closed, and transport is limited. Life returns to normal by the next day, so plan sightseeing and shopping for the days around Holi."
+      },
+      {
+        "q": "Is Holi in Jaipur safe for tourists?",
+        "a": "Yes, for most travellers, with some care. Celebrate in the morning, stay with people you trust, avoid bhang if you are unsure, and choose a family celebration or organised event if you prefer a calmer Holi."
+      },
+      {
+        "q": "What should I wear for Holi in Jaipur?",
+        "a": "Wear old, comfortable clothes that cover your arms and legs, ideally in white or light colours. Avoid anything you want to keep, and wear sunglasses to protect your eyes."
+      },
+      {
+        "q": "Can I visit Govind Dev Ji Temple during Holi?",
+        "a": "Yes. The temple celebrates Holi with flower petals, bhajans and kirtans, and it gets very crowded. In recent years, the temple has asked devotees not to use colours and has restricted filming inside, so follow the rules on the day."
+      },
+      {
+        "q": "What is gulal gota?",
+        "a": "Gulal gota is a small, light ball made of lac and filled with dry gulal. It is made by the Manihaar lac artisans of Maniharon ka Rasta, the old city's lane of lac bangles, and has been part of Holi in Jaipur for around 400 years. You can find it in Tripolia Bazaar in the days before Holi."
+      }
+    ],
+    "body": "Holi in Jaipur is loud, joyful and very colourful. For one morning, the Pink City turns every colour at once. Neighbours smear gulal on each other's cheeks, children ambush passers-by with water balloons, and the old city echoes with drums and laughter. If your trip falls in March, Holi can be the highlight of your time in India, as long as you know what to expect.\n\nAt Raah, we celebrate Holi with our guests every year, with a local family, home-cooked food, colours, music and dance. This guide covers the 2027 dates, the best ways to experience Holi in Jaipur, what to eat, and the practical tips that make the day fun rather than overwhelming.\n\n## When is Holi in Jaipur in 2027?\n\nHoli follows the Hindu lunar calendar, so the date changes every year. In 2027, the dates are:\n\n- **Holika Dahan (the bonfire night):** Sunday, 21 March 2027\n- **Rangwali Holi or Dhulandi (the day of colours):** Monday, 22 March 2027\n\nA few calendars list both days one day later, so it is worth checking again closer to your trip. If you can, arrive in Jaipur at least a day before Holika Dahan so you can experience both the bonfire night and the day of colours.\n\n## What is Holi?\n\nHoli is the Hindu festival of spring. It celebrates the victory of good over evil, remembered through the story of Prahlad and Holika, and the playful love of Krishna and Radha. In Rajasthan, it is also a time of family, sweets and music.\n\nThe festival has two parts. On the first evening, communities light bonfires to mark Holika Dahan. The next morning, people come out to play with colours until early afternoon.\n\n## Holika Dahan: The Bonfire Night\n\nOn the evening of Holika Dahan, bonfires are lit in neighbourhoods across Jaipur, from the lanes of the old city to residential colonies. Families gather around them, offer grains and coconut, and walk around the fire in prayer. It is a quiet, community moment, very different from the next day.\n\nYou are welcome to watch from a respectful distance. Ask before photographing people at prayer, and follow the lead of locals around you.\n\n## A Day of Holi in Jaipur, Hour by Hour\n\n- **Early morning:** The city wakes slowly. Families begin with prayers and sweets at home.\n- **Around 9 AM to 1 PM:** This is the heart of the colour play. Streets fill with gulal, music and water.\n- **Early afternoon:** The colours stop. People go home, scrub off the colours and rest.\n- **Evening:** Families visit relatives and friends with sweets. The city is calm and festive.\n- **The next day:** Markets reopen and life returns to normal.\n\n## Where to Celebrate Holi in Jaipur\n\n### 1. With a Local Family\n\nThe warmest way to experience Holi is in a home, with a family that celebrates it every year. You play with colours in the courtyard, join the music and dancing, and sit down to a festive meal together. It is personal, relaxed and far from the crowds, and it is the reason Raah's Holi celebration is built around a local family (more on that below).\n\n### 2. The Streets of the Old City\n\nThe most spontaneous Holi in Jaipur happens in the lanes of the walled city, where families play with colours outside their homes. It is joyful, but it can also become crowded and rowdy by late morning. Go early, go with company, and step away if it feels too much.\n\n### 3. Govind Dev Ji Temple\n\nGovind Dev Ji Temple, inside the [City Palace](/journal/city-palace-jaipur) complex, is one of Jaipur's most important Krishna temples, and its Holi celebrations are devotional rather than wild. The temple is known for Phoolon ki Holi, a Holi played with flower petals, along with bhajans and kirtans in the days around the festival.\n\nIn recent years, the temple has asked devotees to use flower petals instead of colours and has restricted filming and reels inside the premises. Expect large crowds, dress modestly, and follow the temple's rules on the day.\n\n### 4. Holi Parties and Events in Jaipur\n\nIf you would prefer a large, organised celebration, Jaipur has plenty of options:\n\n- **Tourism Holi programmes:** Rajasthan Tourism usually organises Holi programmes for visitors, often at heritage venues such as Khasa Kothi, with folk music, dance and herbal colours.\n- **Heritage hotels:** Many hotels host Holi gatherings for their guests, with colours, music and food. Ask your hotel when you book.\n- **Ticketed Holi parties:** Larger Holi events with DJs and music are held at resorts and venues around the city each year. Programmes and prices change every year, so check the details close to the date.\n\nIf you are still choosing a hotel, our guide on [where to stay in Jaipur](/journal/where-to-stay-in-jaipur) can help you pick a neighbourhood that suits your plans.\n\n## Gulal Gota: Jaipur's Own Holi Tradition\n\nJaipur has a Holi tradition you will not find anywhere else: gulal gota. These are small, light balls made of lac and filled with dry gulal. When thrown, the thin shell breaks softly and releases a cloud of colour, a gentler way to play than smearing colour by hand.\n\nGulal gota comes from the same craft as Jaipur's famous lac bangles. In Maniharon ka Rasta, the old city's lane of lac bangles and lacquerwork, Manihaar artisan families also make gulal gota in the weeks before Holi. The tradition goes back around 400 years, to a time when the Jaipur royal family played Holi with them.\n\nIn the days before Holi, you will see gulal and gulal gota on sale across Tripolia Bazaar. Pick up a box to play with on the day. It is one of the most special ways to join the celebration, and a story worth taking home.\n\n## What to Eat During Holi in Jaipur\n\nHoli is as much about food as it is about colour. Look out for:\n\n- **Gujiya:** a sweet fried dumpling filled with khoya and dry fruits, made in almost every home at Holi.\n- **Thandai:** a chilled milk drink with nuts and spices. Some versions contain bhang, so always ask before you drink it.\n- **Ghevar and malpua:** rich traditional sweets you will see in sweet shops across the old city.\n- **Kachori and dahi bade:** savoury snacks that families serve to guests on Holi evening.\n\nFor more on the city's food, see our guide on [what to eat in Jaipur](/journal/what-to-eat-in-jaipur).\n\n## How to Enjoy Holi in Jaipur as a Traveller\n\n- **Wear clothes you are happy to lose.** Colours rarely wash out completely. White is traditional and looks great in photographs. For more ideas, see our guide on [what to wear in Jaipur](/journal/what-to-wear-in-jaipur).\n- **Oil your skin and hair the night before.** Coconut oil helps colours wash off more easily.\n- **Protect your eyes and phone.** Sunglasses help, and a zip-lock bag keeps your phone safe from water and powder.\n- **Choose herbal colours.** If you are buying gulal, look for natural or herbal colours instead of cheap chemical ones.\n- **Start early, finish early.** Colour play is mostly a morning affair and winds down by early afternoon.\n- **Be careful with bhang.** Bhang, a traditional preparation made with cannabis, is widely shared during Holi, often mixed into thandai or sweets. Its effects can be strong, slow to start and long-lasting, so it is best avoided if you are unsure.\n- **It is fine to say no.** The famous saying \"bura na mano, Holi hai\" means \"don't mind, it's Holi\", but you can still decline politely and firmly if you do not want to be coloured.\n\n## Is Holi in Jaipur Safe for Women?\n\nHoli in Jaipur is enjoyed by many women travellers, but the street celebrations can get crowded and some men become overly familiar, especially later in the morning when drinks and bhang are flowing. A few simple choices make a big difference:\n\n- Celebrate with people you trust, such as a local family, your hotel or a small group.\n- Play in the morning and head back before the crowds peak.\n- Choose a family celebration, an organised event or a hotel gathering if you prefer more space.\n- Wear comfortable clothes that cover your arms and legs.\n\nOur guide on [whether Jaipur is safe for solo female travellers](/journal/is-jaipur-safe-solo-female-travellers) has more practical advice.\n\n## Planning Your Trip Around Holi\n\n- **Book early.** March is a popular month, and hotels fill up around Holi.\n- **Expect closures on the day of colours.** Most markets and many shops stay shut on Dhulandi morning, transport is limited, and some sights may keep shorter hours. Check timings before you plan anything on that day.\n- **Use the days around Holi to explore.** The days before Holi are a lovely time to see the old city, its markets and its temples as the festival builds. March brings warm, sunny days, so early mornings and evenings are the most comfortable time to be out. For more on the season, read our guide on the [best time to visit Jaipur](/journal/best-time-to-visit-jaipur).\n\n## Celebrate Holi with Raah\n\nAt Raah, Holi is one of our favourite days of the year, and we love sharing it with our guests.\n\n### Holi with a Local Family\n\nOn the day of colours, we take you to celebrate Holi with a local Jaipur family. You play with colours together, join in the music and dancing, and share a home-cooked lunch or dinner with the family. It is a joyful, personal way to experience the festival, away from the crowds of the street, and the kind of memory most travellers never get.\n\n### Tours the Day Before and the Day After Holi\n\nWe also run tours on the day before Holi and the day after, so you can see the city as the festival builds and as it settles again. [Jaipur at Dawn](/experiences/jaipur-at-dawn) takes you through the old city's flower market and quiet lanes before the city wakes up. [Living the Walled City](/experiences/living-walled-city) shows you the neighbourhoods, bazaars and havelis of old Jaipur, and [Beyond the Pink](/experiences/beyond-the-pink) is an evening walk through the city's food and street life, a delicious way to try Jaipur's festive sweets and snacks.\n\nHoli dates fill up early, so [write to us](/contact) to plan your Holi in Jaipur."
+  },
+  {
     "slug": "what-to-wear-in-jaipur",
     "datePublished": "2026-12-15",
     "dateModified": "2026-12-15",
@@ -1941,7 +2012,7 @@ A festival can change your whole experience of the city:
 
 - **Makar Sankranti (14 January):** the kite festival. Every rooftop in the old city fills with people and the sky fills with kites.
 - **Jaipur Literature Festival (January):** writers and readers from around the world.
-- **Holi (March):** the festival of colours.
+- **Holi (March):** the festival of colours. See our guide to [Holi in Jaipur](/journal/holi-in-jaipur).
 - **Gangaur (March or April) and Teej (July or August):** traditional Rajasthani festivals with processions through the old city.
 - **Diwali (October or November):** the festival of lights, when the bazaars and buildings are lit up.
 
