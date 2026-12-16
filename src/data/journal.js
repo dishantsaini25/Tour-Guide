@@ -5,8 +5,8 @@
 export const journalArticles = [
   {
     "slug": "holi-in-jaipur",
-    "datePublished": "2026-12-17",
-    "dateModified": "2026-12-17",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
     "title": "Holi in Jaipur 2027: Dates, Where to Celebrate and Tips for Travellers",
     "metaTitle": "Holi in Jaipur 2027: Dates, Best Places & Travel Tips",
     "excerpt": "Holi in Jaipur for travellers: 2027 dates, where to celebrate, Holi with a local family, gulal gota, festive food and safety tips.",
