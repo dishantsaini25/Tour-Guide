@@ -22,6 +22,11 @@ const IMAGE_INVENTORY = {
     { file: "marigold-flowers-phool-mandi-jaipur.webp", alt: "Sacks of orange marigolds at the phool mandi, Jaipur's flower market, at dawn" },
     { file: "women-entering-haveli-doorway-jaipur.webp", alt: "Women stepping through a carved haveli doorway in Jaipur's old city" },
     { file: "old-city-gateway-jaipur.webp", alt: "Historic gateway into Jaipur's walled old city" },
+    { file: "raah-guests-phool-mandi-jaipur.webp", src: "/images/experiences/jaipur-at-dawn/raah-guests-phool-mandi-jaipur.webp", alt: "Raah guests at the phool mandi, Jaipur's flower market, at sunrise" },
+    { file: "raah-guests-flower-market-sunrise-jaipur.webp", src: "/images/experiences/jaipur-at-dawn/raah-guests-flower-market-sunrise-jaipur.webp", alt: "Raah guests among sacks of flowers at the Jaipur flower market" },
+    { file: "raah-guests-temple-doorway-old-city-jaipur.webp", src: "/images/experiences/jaipur-at-dawn/raah-guests-temple-doorway-old-city-jaipur.webp", alt: "Raah guests at a carved marble temple doorway in Jaipur's old city" },
+    { file: "raah-guests-gulab-chand-dairy-jaipur.webp", src: "/images/experiences/jaipur-at-dawn/raah-guests-gulab-chand-dairy-jaipur.webp", alt: "Raah guests with a morning snack outside a sweet shop in Jaipur's old city" },
+    { file: "raah-guests-kachori-stall-jaipur.webp", src: "/images/experiences/jaipur-at-dawn/raah-guests-kachori-stall-jaipur.webp", alt: "Raah guests trying kachori at a breakfast stall in Jaipur" },
     { file: "marigold-heap-flower-market-jaipur.webp", alt: "Heap of marigold flowers on a cloth at the Jaipur flower market" },
     { file: "rose-and-marigold-petals-flower-market-jaipur.webp", alt: "Sacks of rose and marigold petals at the Jaipur flower market" },
     { file: "orange-and-yellow-marigolds-jaipur.webp", alt: "Orange and yellow marigolds in open sacks, Jaipur flower market" },
@@ -74,6 +79,10 @@ const IMAGE_INVENTORY = {
     { file: "kachori-maker-street-stall-jaipur.webp", alt: "Cook frying kachoris at a street food stall in Jaipur" },
     { file: "dal-baati-churma-plate.webp", alt: "Plate of dal baati churma, a traditional Rajasthani meal" },
     { file: "gulab-ji-chai-wale-jaipur.webp", alt: "Gulab Ji Chai Wale, a famous tea stall in Jaipur" },
+    { file: "raah-guests-street-food-old-city-jaipur.webp", src: "/images/experiences/beyond-the-pink/raah-guests-street-food-old-city-jaipur.webp", alt: "Raah guests tasting street food in Jaipur's old city" },
+    { file: "raah-guests-hawa-mahal-jaipur.webp", src: "/images/experiences/beyond-the-pink/raah-guests-hawa-mahal-jaipur.webp", alt: "Raah guests in front of Hawa Mahal, Jaipur" },
+    { file: "raah-guests-haveli-doorway-jaipur.webp", src: "/images/experiences/beyond-the-pink/raah-guests-haveli-doorway-jaipur.webp", alt: "Raah guests at a carved haveli doorway in Jaipur's old city" },
+    { file: "old-city-bazaar-night-view-jaipur.webp", src: "/images/experiences/beyond-the-pink/old-city-bazaar-night-view-jaipur.webp", alt: "Jaipur's old city bazaar lit up after dark" },
     { file: "lassi-street-stall-jaipur-night.webp", alt: "Glass of lassi at a street stall in Jaipur at night" },
     { file: "dried-red-chillies-market-jaipur.webp", alt: "Sacks of dried red chillies at a Jaipur spice market" },
     { file: "old-tailor-shop-walled-city-jaipur.webp", alt: "Old tailor shop in the walled city of Jaipur" },
@@ -130,13 +139,13 @@ function getExperienceImages(slug) {
 
   const basePath = `/experiences/${folderName}`;
   const [hero, ...rest] = files;
-  const heroImage = `${basePath}/${hero.file}`;
+  const heroImage = hero.src || `${basePath}/${hero.file}`;
 
   return {
     heroImage,
     cardImage: heroImage,
     heroAlt: hero.alt,
-    gallery: rest.map((img) => ({ src: `${basePath}/${img.file}`, alt: img.alt })),
+    gallery: rest.map((img) => ({ src: img.src || `${basePath}/${img.file}`, alt: img.alt })),
   };
 }
 
