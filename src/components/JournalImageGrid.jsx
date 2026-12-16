@@ -30,7 +30,9 @@ export default function JournalImageGrid({ images }) {
 
   return (
     <>
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
+      {/* 2 columns on phones, 3 from 640px; tall tiles so portrait photos keep faces in frame. */}
+      <style>{`.jgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:640px){.jgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}`}</style>
+      <div className="jgrid">
         {images.map((img, i) => (
           <button
             key={i}
@@ -38,7 +40,7 @@ export default function JournalImageGrid({ images }) {
             aria-label={`Open image ${i + 1} of ${images.length}`}
             style={{
               position: "relative",
-              height: "150px",
+              aspectRatio: "4 / 5",
               borderRadius: "14px",
               overflow: "hidden",
               border: "none",
@@ -51,7 +53,8 @@ export default function JournalImageGrid({ images }) {
               src={cloudImg(img.src)}
               alt={img.alt}
               fill
-              className="object-cover object-center"
+              className="object-cover"
+              style={{ objectPosition: "center 30%" }}
               sizes="(max-width:768px) 50vw, 240px"
             />
           </button>
