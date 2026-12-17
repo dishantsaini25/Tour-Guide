@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@/lib/analytics";
 import { useState, /*useEffect, useRef, useMemo,*/ Suspense, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { Loader2, CheckCircle2, AlertCircle, Send } from "lucide-react";
@@ -18,6 +19,7 @@ const expOptions = [
   "The Living Walled City",
   "The Lost Kingdom (Weekend Wilderness Trail)",
   "The Artisan's Jaipur (Craft Lanes Walk)",
+  "Holi with a Local Family (22 March 2027)",
   "Combo: Soul of Jaipur — Jaipur at Dawn + Beyond the Pink",
   "Combo: Nature & Kingdom — Lost Kingdom + Ridge & Ramparts",
   "Combo: Jaipur Through Time — Dawn + Amber + Blue Hour",
@@ -102,8 +104,10 @@ function FormInner() {
   const [form, setForm] = useState({
     name: "", email: "", phone: "", country: "", city: "",
     experience: resolveExperience(params.get("experience")),
-    date: "", startTime: "", endTime: "",
-    guests: "", message: "",
+    date: /^\d{4}-\d{2}-\d{2}$/.test(params.get("date") || "") ? params.get("date") : "",
+    startTime: "", endTime: "",
+    guests: "",
+    message: { lunch: "Preferred slot: Holi with Lunch", dinner: "Preferred slot: Holi with Dinner" }[params.get("slot")] || "",
   });
   const [status, setStatus] = useState("idle");
   const [errMsg, setErrMsg] = useState("");
@@ -231,6 +235,7 @@ function FormInner() {
       const data = await res.json();
       if (res.ok && data.success) {
         setStatus("success");
+        track("generate_lead", { form_location: "contact_page", experience: form.experience || "(none)" });
         setForm({
           name:"", email:"", phone:"", country:"", city:"",
           experience:"", date:"", startTime:"", endTime:"",

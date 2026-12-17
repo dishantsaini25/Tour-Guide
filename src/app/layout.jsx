@@ -18,6 +18,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import EnquiryPopup from "@/components/EnquiryPopup";
+import Analytics from "@/components/Analytics";
+import ConsentBanner from "@/components/ConsentBanner";
 
 export const metadata = {
   metadataBase: new URL("https://www.raahexperiences.in"),
@@ -107,6 +109,8 @@ export default function RootLayout({ children }) {
         <Footer />
         <WhatsAppButton />
         <EnquiryPopup />
+        <ConsentBanner />
+        <Analytics />
       </body>
     </html>
   );

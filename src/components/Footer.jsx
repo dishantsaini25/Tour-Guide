@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { openConsentSettings } from "@/lib/analytics";
 import { MapPin, Mail, Phone } from "lucide-react";
 
 /* ── Light footer palette ── */
@@ -155,7 +156,10 @@ export default function Footer() {
             </div>
             <div style={{ borderTop: `1px solid ${FBD}`, padding: "16px 20px 96px", textAlign: "center" }}>
               <p style={{ fontFamily: IN, fontSize: "0.76rem", color: "rgba(255,253,231,0.62)", fontWeight: 300, marginBottom: "3px" }}>
-                © {new Date().getFullYear()} Raah India Experiences. All rights reserved.
+                © {new Date().getFullYear()} Raah India Experiences. All rights reserved.{" "}·{" "}
+                <button type="button" onClick={openConsentSettings} style={{ background: "none", border: 0, padding: 0, color: "inherit", font: "inherit", textDecoration: "underline", textUnderlineOffset: "3px", cursor: "pointer" }}>
+                  Cookie settings
+                </button>
               </p>
               <p style={{ fontFamily: IN, fontSize: "0.76rem", color: "rgba(255,253,231,0.55)", fontStyle: "italic" }}>
                 Crafted with care · Jaipur, Rajasthan · <span style={{ color: ACC, fontStyle: "normal" }}>Managed by{" "}
@@ -237,7 +241,10 @@ export default function Footer() {
           <div style={{ borderTop: `1px solid ${FBD}` }}>
             <div style={{ maxWidth: "1320px", margin: "0 auto", padding: "18px 32px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "10px" }}>
               <p style={{ fontSize: "0.82rem", color: "rgba(255,253,231,0.62)", fontWeight: 300 }}>
-                © {new Date().getFullYear()} Raah India Experiences. All rights reserved.
+                © {new Date().getFullYear()} Raah India Experiences. All rights reserved.{" "}·{" "}
+                <button type="button" onClick={openConsentSettings} style={{ background: "none", border: 0, padding: 0, color: "inherit", font: "inherit", textDecoration: "underline", textUnderlineOffset: "3px", cursor: "pointer" }}>
+                  Cookie settings
+                </button>
               </p>
               <p style={{ fontSize: "0.82rem", color: "rgba(255,253,231,0.55)", fontStyle: "italic" }}>
                 Crafted with care · Jaipur, Rajasthan · <span style={{ color: ACC, fontStyle: "normal" }}>Managed by{" "}

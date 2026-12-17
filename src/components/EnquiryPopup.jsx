@@ -1,4 +1,5 @@
 "use client";
+import { track } from "@/lib/analytics";
 import { useState, useEffect, useRef, useCallback } from "react";
 import { X, Send, Loader2, CheckCircle2, Castle, UtensilsCrossed, Palette, Footprints, Compass } from "lucide-react";
 
@@ -322,6 +323,7 @@ export default function EnquiryPopup() {
       const data = await res.json();
       if (res.ok && data.success) {
         setStatus("success");
+        track("generate_lead", { form_location: "enquiry_popup", experience: form.experience || "(none)" });
         sessionStorage.setItem(POPUP_SUBMITTED_KEY, "1");
       } else {
         setStatus("error");

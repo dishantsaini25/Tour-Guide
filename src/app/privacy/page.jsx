@@ -130,9 +130,9 @@ export default function PrivacyPage() {
           <p style={para}>We may use:</p>
           <ul style={listStyle}>
             <li><strong>Essential cookies:</strong> Necessary for the website to function correctly.</li>
-            <li><strong>Analytics cookies:</strong> To understand how visitors interact with our website (e.g., Google Analytics). This data is aggregated and anonymised.</li>
+            <li><strong>Analytics cookies:</strong> We use Google Analytics to understand how visitors use our website, for example which pages are visited and how people find us. This data is aggregated, and we never send your name, email or phone number to Google Analytics.</li>
           </ul>
-          <p style={para}>You can manage or disable cookies through your browser settings. Please note that disabling cookies may affect the functionality of our website.</p>
+          <p style={para}>We do not use advertising cookies. Visitors from the European Economic Area, the United Kingdom and Switzerland are asked for consent before analytics cookies are used. You can change your choice at any time using the <strong>Cookie settings</strong> link at the bottom of every page, or manage cookies through your browser settings.</p>
 
           {/* 6 */}
           <h2 style={H2}>6. WhatsApp, Email &amp; Other Communication</h2>
