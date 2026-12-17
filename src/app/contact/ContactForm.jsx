@@ -19,7 +19,7 @@ const expOptions = [
   "The Living Walled City",
   "The Lost Kingdom (Weekend Wilderness Trail)",
   "The Artisan's Jaipur (Craft Lanes Walk)",
-  "Holi with a Local Family (22 March 2027)",
+  "Festival of Colours: Holi 2027 (22 March)",
   "Combo: Soul of Jaipur — Jaipur at Dawn + Beyond the Pink",
   "Combo: Nature & Kingdom — Lost Kingdom + Ridge & Ramparts",
   "Combo: Jaipur Through Time — Dawn + Amber + Blue Hour",
@@ -107,7 +107,7 @@ function FormInner() {
     date: /^\d{4}-\d{2}-\d{2}$/.test(params.get("date") || "") ? params.get("date") : "",
     startTime: "", endTime: "",
     guests: "",
-    message: { lunch: "Preferred slot: Holi with Lunch", dinner: "Preferred slot: Holi with Dinner" }[params.get("slot")] || "",
+    message: "",
   });
   const [status, setStatus] = useState("idle");
   const [errMsg, setErrMsg] = useState("");

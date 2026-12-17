@@ -27,6 +27,9 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 
+/* Stops any 1px sideways scroll caused by off-screen elements. */
+html { overflow-x: clip; }
+
 body {
   background-color: var(--bg);
   color: var(--charcoal);

@@ -6,7 +6,7 @@ const BASE_URL = "https://www.raahexperiences.in";
 
 const HOME_UPDATED        = "2026-10-22";
 const EXPERIENCES_UPDATED = "2026-10-23";
-const JOURNAL_UPDATED     = "2026-12-16";
+const JOURNAL_UPDATED     = "2026-12-18";
 
 function withDate(entry, date) {
   return date ? { ...entry, lastModified: new Date(date) } : entry;
@@ -21,6 +21,7 @@ export default function sitemap() {
     { url: `${BASE_URL}/about`,   changeFrequency: "monthly", priority: 0.7 },
     withDate({ url: `${BASE_URL}/tours-en-espanol`, changeFrequency: "monthly", priority: 0.8 }, "2026-11-22"),
     withDate({ url: `${BASE_URL}/jaipur-walking-tours`, changeFrequency: "monthly", priority: 0.9 }, "2026-11-27"),
+    withDate({ url: `${BASE_URL}/experiences/holi-with-a-local-family-jaipur`, changeFrequency: "monthly", priority: 0.9 }, "2026-12-18"),
     { url: `${BASE_URL}/faq`,     changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/gallery`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/contact`, changeFrequency: "yearly",  priority: 0.5 },
