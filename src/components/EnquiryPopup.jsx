@@ -11,6 +11,9 @@ const WA_URL =
 
 const POPUP_SUBMITTED_KEY = "raah_popup_submitted";
 const POPUP_CLOSED_KEY    = "raah_popup_closed_at";
+const CLOSE_COOLDOWN_MS   = 7 * 24 * 60 * 60 * 1000; // after closing, stay hidden for 7 days
+// Pages that already have their own booking options: no automatic popup there.
+const NO_AUTO_POPUP = [/^\/contact/, /^\/experiences\/.+/];
 
 const PF = "Fraunces, Georgia, serif";
 const IN = "DM Sans, system-ui, sans-serif";
@@ -114,7 +117,14 @@ export default function EnquiryPopup() {
   /* ── shouldShow: guard against showing after submission ── */
   const shouldShow = useCallback(() => {
     if (typeof sessionStorage === "undefined") return false;
-    return !sessionStorage.getItem(POPUP_SUBMITTED_KEY);
+    if (sessionStorage.getItem(POPUP_SUBMITTED_KEY)) return false;
+    try {
+      const closedAt = Number(localStorage.getItem(POPUP_CLOSED_KEY) || 0);
+      if (closedAt && Date.now() - closedAt < CLOSE_COOLDOWN_MS) return false;
+    } catch {}
+    if (NO_AUTO_POPUP.some((re) => re.test(window.location.pathname))) return false;
+    if (document.documentElement.classList.contains("consent-open")) return false;
+    return true;
   }, []);
 
   /* ── openPopup: only once unless conditions met ── */
@@ -129,6 +139,7 @@ export default function EnquiryPopup() {
   const closePopup = useCallback(() => {
     setOpen(false);
     closedAtRef.current = Date.now();
+    try { localStorage.setItem(POPUP_CLOSED_KEY, String(Date.now())); } catch {}
   }, []);
 
   /* ── External trigger: "Book Now" button in Navbar dispatches this event ── */
@@ -144,94 +155,26 @@ export default function EnquiryPopup() {
 
   /* ─────────────────────────────────────────────────────
      TRIGGER LOGIC
+     Mobile: never opens on its own (only from "Book Now").
+     Desktop: opens once on exit intent (mouse leaving the top of the page).
+     No timed or scroll popups, and no re-showing after it is closed.
   ───────────────────────────────────────────────────── */
   useEffect(() => {
-    if (!shouldShow()) return;
+    if (window.innerWidth < 768) return;
 
-    const isMobile = window.innerWidth < 768;
-
-    /* Cleanup helpers */
-    const clearAllListeners = () => {
-      if (timerRef.current) clearTimeout(timerRef.current);
-      if (scrollListenerRef.current) {
-        window.removeEventListener("scroll", scrollListenerRef.current);
-        scrollListenerRef.current = null;
-      }
-      if (exitListenerRef.current) {
-        document.removeEventListener("mouseleave", exitListenerRef.current);
-        exitListenerRef.current = null;
+    let exitFired = false;
+    const exitHandler = (e) => {
+      if (exitFired || triggeredRef.current) return;
+      if (e.clientY <= 10 && shouldShow()) {
+        exitFired = true;
+        openPopup();
+        document.removeEventListener("mouseleave", exitHandler);
       }
     };
-
-    /* ── PRIMARY: Time-based (8–10s) ── */
-    const INITIAL_DELAY = isMobile ? 10000 : 9000;
-    timerRef.current = setTimeout(() => {
-      if (!triggeredRef.current && shouldShow()) {
-        openPopup();
-        clearAllListeners();
-      }
-    }, INITIAL_DELAY);
-
-    /* ── SECONDARY: Scroll (50% page) — fires first on mobile, 40% on desktop ── */
-    const SCROLL_THRESHOLD = isMobile ? 0.50 : 0.42;
-    const scrollHandler = () => {
-      if (triggeredRef.current) return;
-
-      // Respect re-show cooldown (closed + 30s must have passed)
-      if (closedAtRef.current && Date.now() - closedAtRef.current < 30000) return;
-
-      const scrolled = window.scrollY / (document.body.scrollHeight - window.innerHeight);
-      if (scrolled >= SCROLL_THRESHOLD && shouldShow()) {
-        openPopup();
-        clearAllListeners();
-      }
-    };
-    scrollListenerRef.current = scrollHandler;
-    window.addEventListener("scroll", scrollHandler, { passive: true });
-
-    /* ── EXIT INTENT: Desktop only — mouse leaving top of viewport ── */
-    if (!isMobile) {
-      let exitFired = false;
-      const exitHandler = (e) => {
-        if (exitFired) return;
-        if (triggeredRef.current) return;
-        if (e.clientY <= 10) {
-          exitFired = true;
-          if (shouldShow()) {
-            openPopup();
-            clearAllListeners();
-          }
-        }
-      };
-      exitListenerRef.current = exitHandler;
-      document.addEventListener("mouseleave", exitHandler);
-    }
-
-    return () => clearAllListeners();
+    exitListenerRef.current = exitHandler;
+    document.addEventListener("mouseleave", exitHandler);
+    return () => document.removeEventListener("mouseleave", exitHandler);
   }, []); // intentionally empty dep array — runs once on mount
-
-  /* ── Re-show after user has closed: scroll 40–50% + 30s elapsed ── */
-  useEffect(() => {
-    if (open || !closedAtRef.current) return;
-
-    const scrollReShowHandler = () => {
-      if (open || !shouldShow()) return;
-      const elapsed = Date.now() - closedAtRef.current;
-      if (elapsed < 30000) return;
-
-      const isMobile = window.innerWidth < 768;
-      const threshold = isMobile ? 0.50 : 0.42;
-      const scrolled = window.scrollY / (document.body.scrollHeight - window.innerHeight);
-      if (scrolled >= threshold) {
-        triggeredRef.current = false; // allow re-trigger once
-        closedAtRef.current  = null;
-        openPopup();
-      }
-    };
-
-    window.addEventListener("scroll", scrollReShowHandler, { passive: true });
-    return () => window.removeEventListener("scroll", scrollReShowHandler);
-  }, [open, openPopup, shouldShow]);
 
   /* ── Focus trap + ESC ── */
   useEffect(() => {
