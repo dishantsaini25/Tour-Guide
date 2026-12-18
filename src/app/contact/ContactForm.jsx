@@ -3,6 +3,7 @@ import { track } from "@/lib/analytics";
 import { useState, /*useEffect, useRef, useMemo,*/ Suspense, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { Loader2, CheckCircle2, AlertCircle, Send } from "lucide-react";
+import emailjs from "@emailjs/browser";
 // GOOGLE CALENDAR START — imports commented out; re-enable when calendar sync is back
 // import { validateTimeSlot, getEventsForDate, getAvailableStartSlots, getAvailableEndSlots } from "@/lib/calendarUtils";
 // import { Clock, CalendarX, CheckCircle } from "lucide-react";
@@ -98,7 +99,11 @@ function resolveExperience(param) {
 
 function FormInner() {
   const params = useSearchParams();
-  const today  = new Date().toISOString().split("T")[0];
+  // Compute today's date in the Jaipur / India timezone so past-date validation
+  // is accurate regardless of where the customer's browser is located.
+  const today = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+  }).format(new Date()); // produces "YYYY-MM-DD" via en-CA locale
 
   /* ── Form state ── */
   const [form, setForm] = useState({
@@ -189,22 +194,67 @@ function FormInner() {
     e.preventDefault();
     setErrMsg("");
 
-    /* Past-date guard — always active */
+    // ── GATE 1: Prevent duplicate submissions ──
+    if (status === "loading") return;
+
+    // ── GATE 2: Required field validation ──
+    if (!form.name.trim()) {
+      setStatus("error");
+      setErrMsg("Please enter your full name.");
+      document.getElementById("name")?.focus();
+      return;
+    }
+    if (!form.email.trim()) {
+      setStatus("error");
+      setErrMsg("Please enter your email address.");
+      document.getElementById("email")?.focus();
+      return;
+    }
+    // Email format validation
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+      setStatus("error");
+      setErrMsg("Please enter a valid email address.");
+      document.getElementById("email")?.focus();
+      return;
+    }
+    if (!form.experience) {
+      setStatus("error");
+      setErrMsg("Please select a preferred experience.");
+      document.getElementById("experience")?.focus();
+      return;
+    }
+    if (!form.guests) {
+      setStatus("error");
+      setErrMsg("Please select the number of guests.");
+      document.getElementById("guests")?.focus();
+      return;
+    }
+
+    // ── GATE 3: Past-date guard (Jaipur timezone) ──
     if (form.date && form.date < today) {
       setStatus("error");
       setErrMsg("Please select today or a future date for your experience.");
+      document.getElementById("date")?.focus();
+      return;
+    }
+
+    // ── GATE 4: Same-day time range — end must be after start ──
+    if (form.startTime && form.endTime && form.startTime >= form.endTime) {
+      setStatus("error");
+      setErrMsg("Preferred end time must be later than the start time.");
+      document.getElementById("endTime")?.focus();
       return;
     }
 
     // GOOGLE CALENDAR START — time-slot overlap gates; re-enable when calendar sync is active
-    // /* GATE 2: All-day event blocks entire day */
+    // /* GATE 5: All-day event blocks entire day */
     // const currentDayEvents = getEventsForDate(calEventsRef.current, form.date);
     // if (form.date && currentDayEvents.some(ev => ev.allDay)) {
     //   setStatus("error");
     //   setErrMsg("This date is fully booked. Please choose a different date.");
     //   return;
     // }
-    // /* GATE 3: Time-slot overlap — unconditional, uses ref not state */
+    // /* GATE 6: Time-slot overlap — unconditional, uses ref not state */
     // if (form.date) {
     //   if (!form.startTime || !form.endTime) {
     //     setStatus("error");
@@ -223,31 +273,72 @@ function FormInner() {
     // }
     // GOOGLE CALENDAR END
 
-    /* ── All validation passed — submit ── */
+    // ── GATE 5: EmailJS env-var guard ──
+    if (
+      !process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ||
+      !process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ||
+      !process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
+    ) {
+      setStatus("error");
+      setErrMsg("Email service is not configured. Please contact us on WhatsApp.");
+      console.error("[ContactForm] EmailJS environment variables are missing.");
+      return;
+    }
+
+    /* ── All validation passed — submit via EmailJS ── */
     setStatus("loading");
 
+    // Map form state to EmailJS template parameters.
+    // Note: React state uses startTime/endTime; the EmailJS template uses start_time/end_time.
+    const templateParams = {
+      name:       form.name.trim(),
+      email:      form.email.trim(),
+      phone:      form.phone       || "Not provided",
+      country:    form.country     || "Not provided",
+      city:       form.city        || "Not provided",
+      experience: form.experience,
+      date:       form.date        || "Not specified",
+      start_time: form.startTime   || "Not specified",
+      end_time:   form.endTime     || "Not specified",
+      guests:     form.guests,
+      message:    form.message     || "No special requests",
+    };
+
     try {
-      const res  = await fetch("/api/contact", {
-        method:  "POST",
-        headers: { "Content-Type": "application/json" },
-        body:    JSON.stringify(form), // date, startTime, endTime sent as plain text in email
+      await emailjs.send(
+        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
+        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
+        templateParams,
+        { publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY }
+      );
+
+      // ── Success ──
+      setStatus("success");
+      setForm({
+        name: "", email: "", phone: "", country: "", city: "",
+        experience: "", date: "", startTime: "", endTime: "",
+        guests: "", message: "",
       });
-      const data = await res.json();
-      if (res.ok && data.success) {
-        setStatus("success");
-        track("generate_lead", { form_location: "contact_page", experience: form.experience || "(none)" });
-        setForm({
-          name:"", email:"", phone:"", country:"", city:"",
-          experience:"", date:"", startTime:"", endTime:"",
-          guests:"", message:"",
+
+      // Fire analytics — a failure here must not revert the success state.
+      try {
+        track("generate_lead", {
+          form_location: "contact_page",
+          experience: form.experience || "(none)",
         });
-      } else {
-        setStatus("error");
-        setErrMsg(data.message || "Something went wrong. Please try WhatsApp.");
+      } catch (analyticsErr) {
+        console.warn("[ContactForm] Analytics event failed (non-critical):", analyticsErr);
       }
-    } catch {
+
+    } catch (err) {
+      // Log error details for debugging without exposing customer data.
+      console.error("[ContactForm] EmailJS send failed — status:", err?.status);
+      console.error("[ContactForm] EmailJS send failed — text  :", err?.text);
       setStatus("error");
-      setErrMsg("Network error. Please try WhatsApp.");
+      setErrMsg(
+        "We couldn't send your enquiry right now. Please try again or reach us on WhatsApp."
+      );
+      // Form data is intentionally preserved so the customer can retry.
     }
   };
 
@@ -264,7 +355,7 @@ function FormInner() {
       </div>
       <h3 style={{ fontFamily:PF, fontSize:"2rem", fontWeight:700, color:"#1A1209", marginBottom:"12px" }}>Enquiry Received!</h3>
       <p style={{ fontFamily:IN, color:"#6B5B2E", lineHeight:1.75, maxWidth:"360px", margin:"0 auto", fontSize:"0.9rem", fontWeight:300 }}>
-        We'll personally review your message and respond within 24 hours.
+        We&apos;ll personally review your message and respond within 24 hours.
       </p>
       <p style={{ fontFamily:PF, color:"#FF8C00", fontStyle:"italic", marginTop:"14px", fontSize:"0.9rem" }}>— Raah India Experiences</p>
       <button onClick={() => setStatus("idle")}
