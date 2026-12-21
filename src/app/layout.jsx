@@ -81,7 +81,7 @@ export default function RootLayout({ children }) {
                             image: "https://www.raahexperiences.in/images/6591dcb7cdb1baca2de7cbf18d11b820.jpg",
                             logo: "https://www.raahexperiences.in/rahhLogo.png",
               telephone: "+91-9929992539",
-              email: "raahindiaexperiences@gmail.com",
+              email: "contact@raahexperiences.in",
               priceRange: "₹₹",
               address: {
                 "@type": "PostalAddress",

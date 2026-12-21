@@ -2,9 +2,9 @@
  * /api/contact — Nodemailer email handler
  *
  * Required .env.local variables (restart dev server after editing):
- *   EMAIL_USER      → raahindiaexperiences@gmail.com
+ *   EMAIL_USER      → raahindiaexperiences@gmail.com  (Gmail sender account for SMTP auth — do not change)
  *   EMAIL_PASS      → 16-char Gmail App Password (no spaces)
- *   RECEIVER_EMAIL  → raahindiaexperiences@gmail.com
+ *   RECEIVER_EMAIL  → contact@raahexperiences.in       (delivery address for enquiry emails)
  */
 import nodemailer from "nodemailer";
 

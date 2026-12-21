@@ -36,7 +36,7 @@ export const faqs = [
     category: "General",
     question: "How do I contact Raah?",
     answer:
-      "The fastest way to reach us is via WhatsApp at +91 99299 92539 — we're available 9 AM to 9 PM IST, seven days a week. You can also fill in the enquiry form on our Contact page or email us at raahindiaexperiences@gmail.com. We respond personally to every message, usually within 24 hours.",
+      "The fastest way to reach us is via WhatsApp at +91 99299 92539 — we're available 9 AM to 9 PM IST, seven days a week. You can also fill in the enquiry form on our Contact page or email us at contact@raahexperiences.in. We respond personally to every message, usually within 24 hours.",
   },
   {
     id: 26,

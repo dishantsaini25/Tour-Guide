@@ -81,7 +81,7 @@ export default function ContactPage() {
             <em style={{ color:"#FF8C00", fontStyle:"italic" }}>Journey Here</em>
           </h1>
           <p style={{ fontFamily:IN, color:"rgba(255,255,255,0.65)", fontSize:"1rem", lineHeight:1.75, fontWeight:300 }}>
-            Fill in the form and we'll get back to you personally within 24 hours.
+            Fill in the form and we&apos;ll get back to you personally within 24 hours.
           </p>
         </div>
         <div style={{ position:"absolute", bottom:0, left:0, right:0, height:"70px", background:"linear-gradient(to top,#FFFFFF,transparent)" }} />
@@ -103,7 +103,7 @@ export default function ContactPage() {
                 {[
                   { Icon:MapPin, label:"Location",         value:"Jaipur, Rajasthan, India", href:null },
                   { Icon:Phone,  label:"Phone / WhatsApp", value:"+91 99299 92539",           href:"tel:+919929992539" },
-                  { Icon:Mail,   label:"Email",             value:"raahindiaexperiences@gmail.com", href:"mailto:raahindiaexperiences@gmail.com" },
+                  { Icon:Mail,   label:"Email",             value:"contact@raahexperiences.in", href:"mailto:contact@raahexperiences.in" },
                   { Icon:Clock,  label:"Response Time",    value:"Within 24 hours",            href:null },
                 ].map(({ Icon, label, value, href }) => (
                   <li key={label} style={{ display:"flex", alignItems:"flex-start", gap:"14px" }}>
@@ -136,7 +136,7 @@ export default function ContactPage() {
               {/* Quote */}
               <div style={{ marginTop:"16px", padding:"14px 18px 14px 20px", borderLeft:"3px solid #FF8C00", background:"#FFFDE7", borderRadius:"0 12px 12px 0" }}>
                 <p style={{ fontFamily:PF, fontSize:"0.9rem", fontStyle:"italic", color:"#6B5B2E", lineHeight:1.65 }}>
-                  "We respond to every enquiry personally — not with templates."
+                  &ldquo;We respond to every enquiry personally — not with templates.&rdquo;
                 </p>
               </div>
             </div>

@@ -227,8 +227,8 @@ export default function TermsPage() {
             <p style={{ ...para, marginBottom: "6px" }}>Jaipur, Rajasthan, India</p>
             <p style={{ ...para, marginBottom: "6px" }}>
               Email:{" "}
-              <a href="mailto:raahindiaexperiences@gmail.com" style={{ color: OR, textDecoration: "underline" }}>
-                raahindiaexperiences@gmail.com
+              <a href="mailto:contact@raahexperiences.in" style={{ color: OR, textDecoration: "underline" }}>
+                contact@raahexperiences.in
               </a>
             </p>
             <p style={{ ...para, marginBottom: 0 }}>

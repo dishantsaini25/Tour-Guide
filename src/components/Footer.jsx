@@ -85,8 +85,8 @@ export default function Footer() {
         {/* ── Signature strip ── */}
         <div style={{ background: "#FFFDE7", borderTop: "2px solid #FF8C00", borderBottom: "1px solid #FFD89B", padding: "20px 24px", textAlign: "center" }}>
           <p style={{ fontFamily: PF, fontSize: "1rem", fontStyle: "italic", color: "#3D2E0E", fontWeight: 500 }}>
-            "Walk Slowly. Listen Deeply.{" "}
-            <em style={{ color: "#FF8C00", fontStyle: "normal", fontWeight: 600 }}>Experience Authentically.</em>"
+            &ldquo;Walk Slowly. Listen Deeply.{" "}
+            <em style={{ color: "#FF8C00", fontStyle: "normal", fontWeight: 600 }}>Experience Authentically.&rdquo;</em>
           </p>
         </div>
 
@@ -139,7 +139,7 @@ export default function Footer() {
                   {[
                     { Icon: MapPin, text: "Jaipur, Rajasthan, India", href: null },
                     { Icon: Phone,  text: "+91 99299 92539",          href: "tel:+919929992539" },
-                    { Icon: Mail,   text: "raahindiaexperiences@gmail.com",      href: "mailto:raahindiaexperiences@gmail.com" },
+                    { Icon: Mail,   text: "contact@raahexperiences.in",      href: "mailto:contact@raahexperiences.in" },
                   ].map(({ Icon, text, href }) => (
                     <li key={text} style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}>
                       <Icon size={13} style={{ color: ACC, marginTop: "3px", flexShrink: 0 }} />
@@ -223,7 +223,7 @@ export default function Footer() {
                   {[
                     { Icon: MapPin, text: "Jaipur, Rajasthan, India", href: null },
                     { Icon: Phone,  text: "+91 99299 92539",         href: "tel:+919929992539" },
-                    { Icon: Mail,   text: "raahindiaexperiences@gmail.com", href: "mailto:raahindiaexperiences@gmail.com" },
+                    { Icon: Mail,   text: "contact@raahexperiences.in", href: "mailto:contact@raahexperiences.in" },
                   ].map(({ Icon, text, href }) => (
                     <li key={text} style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}>
                       <Icon size={13} style={{ color: ACC, marginTop: "3px", flexShrink: 0 }} />
