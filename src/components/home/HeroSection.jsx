@@ -90,6 +90,35 @@ export default function HeroSection() {
           }
         }
 
+        .h-holi {
+          display: inline-flex; align-items: center; gap: 10px;
+          max-width: 100%;
+          margin-bottom: 22px;
+          padding: 7px 14px 7px 7px;
+          border-radius: 9999px;
+          background: rgba(20,10,0,0.45);
+          border: 1px solid rgba(255,216,155,0.65);
+          color: #FFFFFF; text-decoration: none;
+          font-family: 'DM Sans', system-ui, sans-serif;
+          font-size: 0.85rem; font-weight: 600; line-height: 1.3;
+          backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+          transition: border-color 0.25s ease, background 0.25s ease;
+        }
+        .h-holi:hover { border-color: #FF8C00; background: rgba(20,10,0,0.6); }
+        .h-holi:focus-visible { outline: 2px solid #FF8C00; outline-offset: 3px; }
+        .h-holi-tag {
+          flex-shrink: 0;
+          padding: 3px 9px; border-radius: 9999px;
+          background: linear-gradient(90deg, #C2185B, #FF8C00);
+          font-size: 0.62rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+        }
+        .h-holi-short { display: none; }
+        @media (max-width: 767px) {
+          .h-holi { margin-bottom: 14px; font-size: 0.78rem; }
+          .h-holi-long { display: none; }
+          .h-holi-short { display: inline; white-space: nowrap; }
+        }
+
         .hero-bottom-overlay {
           background: linear-gradient(to top, rgba(20,10,0,0.62) 0%, transparent 60%);
         }
@@ -142,6 +171,13 @@ export default function HeroSection() {
                 Jaipur · Rajasthan · Curated Walking Experiences
               </span>
             </div>
+
+            <Link href="/experiences/holi-with-a-local-family-jaipur" className="hero-up h-holi" style={{ ...up(160) }}>
+              <span className="h-holi-tag">New</span>
+              <span className="h-holi-long">Holi 2027 with a Local Family · 22 March</span>
+              <span className="h-holi-short">Holi 2027 with a local family</span>
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
 
             <p className="hero-up h-title" style={{ fontFamily: "Fraunces, Georgia, serif", fontWeight: 700, fontSize: "clamp(2.6rem,8vw,7.5rem)", lineHeight: 1.05, color: "#FFFFFF", marginBottom: "24px", ...up(220) }}>
               Raah India<br />

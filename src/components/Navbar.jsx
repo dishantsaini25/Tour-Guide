@@ -9,6 +9,10 @@ import { experiences } from "@/data/experiences";
 // ── Raah India logo — local public/logo.png ─────────────────────
 const LOGO_URL = "/rahhLogo.png";
 
+// ── Holi 2027 promotion (announcement bar, dropdown and mobile menu) ──
+const HOLI_HREF = "/experiences/holi-with-a-local-family-jaipur";
+const HOLI_TEXT = "Holi 2027 with a Local Family in Jaipur · Monday, 22 March · Colours, music and a home-cooked dinner";
+
 // ── Static nav links ─────────────────────────────────────────────
 const links = [
   { href: "/", label: "Home" },
@@ -26,6 +30,7 @@ export default function Navbar() {
   const [expMobileOpen, setExpMobileOpen] = useState(false); // mobile exp accordion
   const pathname = usePathname();
   const isHome = pathname === "/";
+  const showHoliBar = pathname !== HOLI_HREF;
   const menuRef = useRef(null);
   const toggleRef = useRef(null);
   const dropRef = useRef(null);
@@ -464,6 +469,64 @@ export default function Navbar() {
         }
         .mob-book:active { transform: translateY(0) scale(1); }
         .mob-book:focus-visible { outline: 2px solid #FF8C00; outline-offset: 3px; }
+
+        /* ── Holi announcement bar ──
+           The strip sits above the fixed header, so the page is pushed down by
+           the same height while it is on the page. Server-rendered, so no layout shift. */
+        html:has(.holi-strip) body { padding-top: 34px; }
+        
+        .holi-strip {
+          display: block;
+          overflow: hidden;
+          height: 34px;
+          background: linear-gradient(90deg, #C2185B 0%, #FF8C00 50%, #7B1FA2 100%);
+          color: #FFFFFF;
+          text-decoration: none;
+          transition: height 0.35s ease;
+        }
+        .holi-strip.is-hidden { height: 0; }
+        .holi-strip:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -3px; }
+        .holi-track {
+          display: flex;
+          width: max-content;
+          height: 34px;
+          align-items: center;
+          animation: holiScroll 38s linear infinite;
+        }
+        .holi-strip:hover .holi-track, .holi-strip:focus-visible .holi-track { animation-play-state: paused; }
+        .holi-item {
+          display: inline-flex; align-items: center; gap: 10px;
+          padding: 0 28px;
+          font-family: 'DM Sans', system-ui, sans-serif;
+          font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em;
+          white-space: nowrap;
+        }
+        .holi-item b { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+        .holi-dot { width: 5px; height: 5px; border-radius: 50%; background: #FFE082; flex-shrink: 0; }
+        @keyframes holiScroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        @media (prefers-reduced-motion: reduce) {
+          .holi-track { animation: none; width: 100%; justify-content: center; }
+          .holi-item.dup { display: none; }
+        }
+        @media (max-width: 480px) { .holi-item { font-size: 0.74rem; padding: 0 20px; } }
+
+        /* ── Holi item in mobile menu and desktop dropdown ── */
+        .mob-holi {
+          display: flex; align-items: center; justify-content: space-between; gap: 10px;
+          margin: 14px 0 4px; padding: 12px 14px;
+          border-radius: 10px;
+          background: linear-gradient(90deg, rgba(194,24,91,0.08), rgba(255,140,0,0.12));
+          border: 1px solid rgba(255,140,0,0.35);
+          text-decoration: none; color: #1A1209;
+          font-family: 'Fraunces', Georgia, serif; font-size: 1.05rem; font-weight: 600;
+        }
+        .mob-holi:focus-visible { outline: 2px solid #FF8C00; outline-offset: 2px; }
+        .holi-new {
+          font-family: 'DM Sans', system-ui, sans-serif;
+          font-size: 0.6rem; font-weight: 800; letter-spacing: 0.14em;
+          text-transform: uppercase; color: #FFFFFF;
+          background: #C2185B; padding: 3px 8px; border-radius: 999px; flex-shrink: 0;
+        }
       `}</style>
 
       {/* ── Fixed header bar ── */}
@@ -482,6 +545,24 @@ export default function Navbar() {
           transition: "background 0.3s ease, box-shadow 0.3s ease",
         }}
       >
+        {showHoliBar && (
+          <Link
+            href={HOLI_HREF}
+            className={`holi-strip${scrolled || open ? " is-hidden" : ""}`}
+            aria-label="Holi 2027 with a Local Family in Jaipur, Monday 22 March. See the day and prices"
+            tabIndex={scrolled || open ? -1 : 0}
+          >
+            <span className="holi-track" aria-hidden="true">
+              {[0, 1, 2, 3].map((i) => (
+                <span key={i} className={`holi-item${i > 0 ? " dup" : ""}`}>
+                  <span className="holi-dot" />
+                  {HOLI_TEXT}
+                  <b>See the day and prices</b>
+                </span>
+              ))}
+            </span>
+          </Link>
+        )}
         <div
           style={{ maxWidth: "1320px", margin: "0 auto", padding: "0 20px" }}
           className="inner-pad"
@@ -632,6 +713,16 @@ export default function Navbar() {
 
                         {/* Single-column experience list */}
                         <div style={{ display: "flex", flexDirection: "column" }}>
+                          <Link
+                            href={HOLI_HREF}
+                            className="exp-drop-item"
+                            role="menuitem"
+                          >
+                            <span className="exp-drop-dot" style={{ background: "#C2185B" }} />
+                            <span className="exp-drop-title" style={{ color: "#C2185B", fontWeight: 700 }}>
+                              Holi 2027 with a Local Family
+                            </span>
+                          </Link>
                           {experiences.map((exp) => (
                             <Link
                               key={exp.slug}
@@ -829,6 +920,12 @@ export default function Navbar() {
 
         {/* Nav links */}
         <nav style={{ flex: 1, padding: "8px 24px 0", overflowY: "auto" }}>
+          {pathname !== HOLI_HREF && (
+            <Link href={HOLI_HREF} className="mob-holi">
+              <span>Holi 2027 with a Local Family</span>
+              <span className="holi-new">22 March</span>
+            </Link>
+          )}
           {links.map((l) => {
             const isActive =
               pathname === l.href ||
