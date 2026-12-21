@@ -148,6 +148,9 @@ export default function EnquiryPopup() {
       // Force-open regardless of session guards — user explicitly clicked Book Now
       triggeredRef.current = true;
       setOpen(true);
+      // Book Now buttons open this popup instead of linking to /contact,
+      // so count the click here (AnalyticsEvents only sees /contact links).
+      track("book_click", { page_path: window.location.pathname, experience: "(none)", button: "book_now_popup" });
     };
     window.addEventListener("raah:open-enquiry", handler);
     return () => window.removeEventListener("raah:open-enquiry", handler);
