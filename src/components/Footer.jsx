@@ -139,13 +139,22 @@ export default function Footer() {
                   {[
                     { Icon: MapPin, text: "Jaipur, Rajasthan, India", href: null },
                     { Icon: Phone,  text: "+91 99299 92539",          href: "tel:+919929992539" },
-                    { Icon: Mail,   text: "contact@raahexperiences.in",      href: "mailto:contact@raahexperiences.in" },
-                  ].map(({ Icon, text, href }) => (
-                    <li key={text} style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}>
+                    { Icon: Mail,   emails: [
+                        { text: "contact@raahexperiences.in",    href: "mailto:contact@raahexperiences.in" },
+                        { text: "raahindiaexperiences@gmail.com", href: "mailto:raahindiaexperiences@gmail.com" },
+                      ]},
+                  ].map(({ Icon, text, href, emails }) => (
+                    <li key={text ?? "email"} style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}>
                       <Icon size={13} style={{ color: ACC, marginTop: "3px", flexShrink: 0 }} />
-                      {href
-                        ? <a href={href} className="fl" style={{ fontFamily: IN, fontSize: "0.85rem", textDecoration: "none", fontWeight: 300, color: FT }}>{text}</a>
-                        : <span style={{ fontFamily: IN, fontSize: "0.85rem", fontWeight: 300, color: FT }}>{text}</span>}
+                      {emails
+                        ? <div style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
+                            {emails.map(e => (
+                              <a key={e.href} href={e.href} className="fl" style={{ fontFamily: IN, fontSize: "0.85rem", textDecoration: "none", fontWeight: 300, color: FT }}>{e.text}</a>
+                            ))}
+                          </div>
+                        : href
+                          ? <a href={href} className="fl" style={{ fontFamily: IN, fontSize: "0.85rem", textDecoration: "none", fontWeight: 300, color: FT }}>{text}</a>
+                          : <span style={{ fontFamily: IN, fontSize: "0.85rem", fontWeight: 300, color: FT }}>{text}</span>}
                     </li>
                   ))}
                 </ul>
@@ -223,13 +232,22 @@ export default function Footer() {
                   {[
                     { Icon: MapPin, text: "Jaipur, Rajasthan, India", href: null },
                     { Icon: Phone,  text: "+91 99299 92539",         href: "tel:+919929992539" },
-                    { Icon: Mail,   text: "contact@raahexperiences.in", href: "mailto:contact@raahexperiences.in" },
-                  ].map(({ Icon, text, href }) => (
-                    <li key={text} style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}>
+                    { Icon: Mail,   emails: [
+                        { text: "contact@raahexperiences.in",    href: "mailto:contact@raahexperiences.in" },
+                        { text: "raahindiaexperiences@gmail.com", href: "mailto:raahindiaexperiences@gmail.com" },
+                      ]},
+                  ].map(({ Icon, text, href, emails }) => (
+                    <li key={text ?? "email"} style={{ display: "flex", alignItems: "flex-start", gap: "10px" }}>
                       <Icon size={13} style={{ color: ACC, marginTop: "3px", flexShrink: 0 }} />
-                      {href
-                        ? <a href={href} className="fl" style={{ fontSize: "0.875rem", textDecoration: "none", fontWeight: 300, color: FT }}>{text}</a>
-                        : <span style={{ fontSize: "0.875rem", fontWeight: 300, color: FT }}>{text}</span>}
+                      {emails
+                        ? <div style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
+                            {emails.map(e => (
+                              <a key={e.href} href={e.href} className="fl" style={{ fontSize: "0.875rem", textDecoration: "none", fontWeight: 300, color: FT }}>{e.text}</a>
+                            ))}
+                          </div>
+                        : href
+                          ? <a href={href} className="fl" style={{ fontSize: "0.875rem", textDecoration: "none", fontWeight: 300, color: FT }}>{text}</a>
+                          : <span style={{ fontSize: "0.875rem", fontWeight: 300, color: FT }}>{text}</span>}
                     </li>
                   ))}
                 </ul>

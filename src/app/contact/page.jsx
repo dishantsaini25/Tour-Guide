@@ -103,9 +103,12 @@ export default function ContactPage() {
                 {[
                   { Icon:MapPin, label:"Location",         value:"Jaipur, Rajasthan, India", href:null },
                   { Icon:Phone,  label:"Phone / WhatsApp", value:"+91 99299 92539",           href:"tel:+919929992539" },
-                  { Icon:Mail,   label:"Email",             value:"contact@raahexperiences.in", href:"mailto:contact@raahexperiences.in" },
+                  { Icon:Mail,   label:"Email",             emails:[
+                      { value:"contact@raahexperiences.in",    href:"mailto:contact@raahexperiences.in" },
+                      { value:"raahindiaexperiences@gmail.com", href:"mailto:raahindiaexperiences@gmail.com" },
+                    ]},
                   { Icon:Clock,  label:"Response Time",    value:"Within 24 hours",            href:null },
-                ].map(({ Icon, label, value, href }) => (
+                ].map(({ Icon, label, value, href, emails }) => (
                   <li key={label} style={{ display:"flex", alignItems:"flex-start", gap:"14px" }}>
                     <div className="ci-badge">
                       <Icon size={15} style={{ color:"#FF8C00" }} />
@@ -114,9 +117,15 @@ export default function ContactPage() {
                       <p style={{ fontFamily:IN, fontSize:"0.58rem", textTransform:"uppercase", letterSpacing:"0.18em", color:"#9C8550", marginBottom:"2px" }}>
                         {label}
                       </p>
-                      {href
-                        ? <a href={href} className="cl" style={{ fontFamily:IN, color:"#1A1209", fontSize:"0.875rem", fontWeight:500, textDecoration:"none" }}>{value}</a>
-                        : <p style={{ fontFamily:IN, color:"#1A1209", fontSize:"0.875rem", fontWeight:500 }}>{value}</p>}
+                      {emails
+                        ? <div style={{ display:"flex", flexDirection:"column", gap:"3px" }}>
+                            {emails.map(e => (
+                              <a key={e.href} href={e.href} className="cl" style={{ fontFamily:IN, color:"#1A1209", fontSize:"0.875rem", fontWeight:500, textDecoration:"none", display:"block" }}>{e.value}</a>
+                            ))}
+                          </div>
+                        : href
+                          ? <a href={href} className="cl" style={{ fontFamily:IN, color:"#1A1209", fontSize:"0.875rem", fontWeight:500, textDecoration:"none" }}>{value}</a>
+                          : <p style={{ fontFamily:IN, color:"#1A1209", fontSize:"0.875rem", fontWeight:500 }}>{value}</p>}
                     </div>
                   </li>
                 ))}

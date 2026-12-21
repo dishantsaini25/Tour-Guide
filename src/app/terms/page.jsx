@@ -231,6 +231,12 @@ export default function TermsPage() {
                 contact@raahexperiences.in
               </a>
             </p>
+            <p style={{ ...para, marginBottom: "6px" }}>
+              Also:{" "}
+              <a href="mailto:raahindiaexperiences@gmail.com" style={{ color: OR, textDecoration: "underline" }}>
+                raahindiaexperiences@gmail.com
+              </a>
+            </p>
             <p style={{ ...para, marginBottom: 0 }}>
               Phone:{" "}
               <a href="tel:+919929992539" style={{ color: OR, textDecoration: "underline" }}>
