@@ -20,6 +20,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import EnquiryPopup from "@/components/EnquiryPopup";
 import Analytics from "@/components/Analytics";
 import ConsentBanner from "@/components/ConsentBanner";
+import ImageGuard from "@/components/ImageGuard";
 
 export const metadata = {
   metadataBase: new URL("https://www.raahexperiences.in"),
@@ -110,6 +111,7 @@ export default function RootLayout({ children }) {
         <WhatsAppButton />
         <EnquiryPopup />
         <ConsentBanner />
+        <ImageGuard />
         <Analytics />
       </body>
     </html>

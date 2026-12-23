@@ -937,6 +937,9 @@ export default function EnquiryPopup() {
                       ? <><Loader2 size={15} className="animate-spin" /> Sending…</>
                       : <><Send size={14} /> Send Enquiry</>}
                   </button>
+                  <p style={{ fontFamily: IN, fontSize: "0.66rem", color: "#9C8550", textAlign: "center", fontWeight: 300, lineHeight: 1.55 }}>
+                    Photos taken during your experience may be shared on Raah&apos;s website and social media. If you would prefer not to appear, just let us know.
+                  </p>
 
                   {/* Divider */}
                   <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>

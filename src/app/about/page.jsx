@@ -221,7 +221,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Curator ── */}
-      <section style={{ background: "#FFFDE7", padding: "88px 0" }}>
+      <section id="shobhit-sankhla" style={{ background: "#FFFDE7", padding: "88px 0", scrollMarginTop: "90px" }}>
         <div style={{ maxWidth: "1320px", margin: "0 auto", padding: "0 20px" }}>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 

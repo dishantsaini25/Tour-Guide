@@ -541,6 +541,9 @@ function FormInner() {
         <p style={{ fontFamily:IN, fontSize:"0.72rem", color:"#9C8550", textAlign:"center", fontWeight:300 }}>
           We respond personally within 24 hours. Your information is never shared.
         </p>
+        <p style={{ fontFamily:IN, fontSize:"0.7rem", color:"#9C8550", textAlign:"center", fontWeight:300, lineHeight:1.6 }}>
+          Photos taken during your experience may be shared on Raah&apos;s website and social media. If you would prefer not to appear, just let us know.
+        </p>
       </form>
     </>
   );

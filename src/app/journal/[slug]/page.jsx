@@ -65,6 +65,11 @@ const LABELS = {
     back: "Back to The Journal",
     journal: "The Raah Journal",
     by: "By",
+    updated: "Updated",
+    aboutKicker: "About the author",
+    bio: "Shobhit Sankhla is the founder of Raah Experiences and a government-approved tour guide in Jaipur. He holds a Jaipur Regional Level Government Approved Tour Guide licence and the Pan India Incredible India Tour Guide (IITG) certification, studied at the University of Salamanca, and guides in English and Spanish.",
+    bioLink: "More about Shobhit",
+    role: "Founder & Government-Approved Tour Guide",
     faqs: "Frequently Asked Questions",
     guests: "From Our Guests",
     sign: "— The Raah Journal, Jaipur",
@@ -79,6 +84,11 @@ const LABELS = {
     back: "Volver al Journal",
     journal: "The Raah Journal",
     by: "Por",
+    updated: "Actualizado",
+    aboutKicker: "Sobre el autor",
+    bio: "Shobhit Sankhla es el fundador de Raah Experiences y guía oficial de turismo en Jaipur. Tiene la licencia de guía regional de Jaipur aprobada por el Gobierno y la certificación Incredible India Tour Guide (IITG) para toda la India, estudió en la Universidad de Salamanca y guía en inglés y en español.",
+    bioLink: "Más sobre Shobhit",
+    role: "Fundador y guía oficial de turismo",
     faqs: "Preguntas frecuentes",
     guests: "De nuestros viajeros",
     sign: "— The Raah Journal, Jaipur",
@@ -90,11 +100,16 @@ const LABELS = {
     viewExp: "Ver experiencia",
   },
 };
+const AUTHOR_PHOTO = "https://res.cloudinary.com/inttzt45/image/upload/v1791788878/raah-india/images/whatsapp-image-2026-07-23-at-2-47-33-pm.jpg";
+const fmtDate = (d, lang) =>
+  new Date(d).toLocaleDateString(lang === "es" ? "es-ES" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
 const AUTHOR = {
   "@type": "Person",
   "@id": "https://www.raahexperiences.in/about#shobhit-sankhla",
   name: "Shobhit Sankhla",
   url: "https://www.raahexperiences.in/about",
+  image: AUTHOR_PHOTO,
+  jobTitle: "Founder & Government-Approved Tour Guide",
 };
 
 export default async function JournalArticlePage({ params }) {
@@ -192,15 +207,23 @@ export default async function JournalArticlePage({ params }) {
     <BookOpen size={11} style={{ color: OR }} />{t.journal}
   </span>
   <span style={{ color: "rgba(255,255,255,0.4)" }}>·</span>
-  <Link href="/about" style={{ fontFamily: IN, fontSize: "0.72rem", color: "rgba(255,255,255,0.65)", textDecoration: "none" }}>
+  <Link href="/about#shobhit-sankhla" rel="author" style={{ fontFamily: IN, fontSize: "0.72rem", color: "rgba(255,255,255,0.85)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
     {t.by} Shobhit Sankhla
   </Link>
   {article.datePublished && (
     <>
       <span style={{ color: "rgba(255,255,255,0.4)" }}>·</span>
       <time dateTime={article.datePublished} style={{ fontFamily: IN, fontSize: "0.72rem", color: "rgba(255,255,255,0.65)" }}>
-        {new Date(article.datePublished).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })}
+        {fmtDate(article.datePublished, article.lang)}
       </time>
+    </>
+  )}
+  {article.dateModified && article.dateModified !== article.datePublished && (
+    <>
+      <span style={{ color: "rgba(255,255,255,0.4)" }}>·</span>
+      <span style={{ fontFamily: IN, fontSize: "0.72rem", color: "rgba(255,255,255,0.65)" }}>
+        {t.updated} <time dateTime={article.dateModified}>{fmtDate(article.dateModified, article.lang)}</time>
+      </span>
     </>
   )}
 </div>
@@ -233,7 +256,22 @@ export default async function JournalArticlePage({ params }) {
             </div>
           )}
 
-          <div style={{ marginTop: "36px", paddingTop: "22px", borderTop: `1px solid ${PH}` }}>
+          {/* ── Author box ── */}
+          <aside aria-label={t.aboutKicker} className="jr-author" style={{ marginTop: "40px", padding: "22px", border: `1px solid ${PH}`, borderRadius: "16px", background: CR, display: "flex", gap: "18px", alignItems: "flex-start" }}>
+            <Image src={AUTHOR_PHOTO} alt="Shobhit Sankhla, tour guide in Jaipur" width={72} height={72} sizes="72px" style={{ width: "72px", height: "72px", borderRadius: "50%", objectFit: "cover", flexShrink: 0 }} />
+            <div style={{ minWidth: 0 }}>
+              <p style={{ fontFamily: IN, fontSize: "0.6rem", letterSpacing: "0.22em", textTransform: "uppercase", fontWeight: 700, color: OR, marginBottom: "4px" }}>{t.aboutKicker}</p>
+              <p style={{ fontFamily: PF, fontWeight: 700, fontSize: "1.1rem", color: CH, lineHeight: 1.2 }}>Shobhit Sankhla</p>
+              <p style={{ fontFamily: IN, fontSize: "0.78rem", color: MU, marginBottom: "8px" }}>{t.role}</p>
+              <p style={{ fontFamily: IN, fontSize: "0.88rem", color: MU, lineHeight: 1.7, fontWeight: 300, marginBottom: "8px" }}>{t.bio}</p>
+              <Link href="/about#shobhit-sankhla" rel="author" style={{ fontFamily: IN, fontSize: "0.8rem", fontWeight: 600, color: OR, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "4px" }}>
+                {t.bioLink} <ArrowRight size={13} />
+              </Link>
+            </div>
+          </aside>
+          <style>{`@media (max-width:480px){.jr-author{flex-direction:column}}`}</style>
+
+          <div style={{ marginTop: "28px", paddingTop: "22px", borderTop: `1px solid ${PH}` }}>
             <p style={{ fontFamily: PF, fontStyle: "italic", fontSize: "0.9rem", color: MU }}>
               {t.sign}
             </p>
