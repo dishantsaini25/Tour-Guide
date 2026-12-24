@@ -30,7 +30,7 @@ export default function Navbar() {
   const [expMobileOpen, setExpMobileOpen] = useState(false); // mobile exp accordion
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const showHoliBar = pathname !== HOLI_HREF;
+  const showHoliBar = pathname !== HOLI_HREF && pathname !== "/experiences/holi-en-jaipur";
   const menuRef = useRef(null);
   const toggleRef = useRef(null);
   const dropRef = useRef(null);

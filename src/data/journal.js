@@ -89,7 +89,7 @@ export const journalArticles = [
     "title": "What to Wear in Jaipur and India: A Local Guide for Travellers",
     "metaTitle": "What to Wear in Jaipur and India: A Local's Guide",
     "excerpt": "What to wear in Jaipur season by season, for women and men, with a local guide's advice on temples, forts, sunrise walks and shoes.",
-    "metaDescription": "What to wear in Jaipur and India, season by season. A local guide's advice for women and men on temples, forts, sunrise walks and bazaar shopping.",
+    "metaDescription": "What to wear in Jaipur and India, season by season. A local guide's advice for women and men on temples, forts, sunrise walks and bazaars.",
     "category": "Jaipur Guide",
     "readTime": "8 min read",
     "lang": "en",
@@ -211,7 +211,7 @@ export const journalArticles = [
     "title": "Where to Stay in Jaipur: Best Areas for First-Time Visitors",
     "metaTitle": "Where to Stay in Jaipur: Best Areas for First-Timers",
     "excerpt": "The Old City, C-Scheme, MI Road, Bani Park, Civil Lines and Amer compared by a local guide: who each area suits, distances and practical tips.",
-    "metaDescription": "A local guide's honest take on where to stay in Jaipur: the Old City, C-Scheme, Bani Park, Civil Lines and Amer compared, with tips for every traveller.",
+    "metaDescription": "A local guide's take on where to stay in Jaipur: the Old City, C-Scheme, Bani Park, Civil Lines and Amer compared, with tips for every traveller.",
     "category": "Jaipur Guide",
     "readTime": "9 min read",
     "lang": "en",
@@ -894,11 +894,11 @@ Jantar Mantar sits right next to [City Palace](/journal/city-palace-jaipur) and 
   {
     slug: "triangulo-de-oro-india",
     datePublished: "2026-11-16",
-    dateModified: "2026-11-16",
+    dateModified: "2026-12-23",
     title: "Triángulo de Oro de la India: ruta, días y consejos de un guía local",
-    metaTitle: "Triángulo de Oro de la India: ruta y días",
+    metaTitle: "Triángulo de Oro de la India: ruta de 7 días",
     excerpt: "Delhi, Agra y Jaipur: cuántos días necesitas, distancias, por qué es famosa cada ciudad y una ruta de 7 días, contada por un guía local en Jaipur.",
-    metaDescription: "Triángulo de Oro de la India: Delhi, Agra y Jaipur. Cuántos días necesitas, distancias, ruta de 7 días y consejos de un guía local en Jaipur.",
+    metaDescription: "Triángulo de Oro de la India en 7 días: Delhi, Agra y Jaipur, distancias, qué ver en cada ciudad y consejos de un guía local en español.",
     category: "Jaipur Guide",
     readTime: "7 min read",
     lang: "es",
@@ -1135,7 +1135,7 @@ Planning your days in Jaipur? Our guide to [how many days you need in Jaipur](/j
     title: "Hawa Mahal, Jaipur: A Local Guide to the Palace of the Winds",
     metaTitle: "Hawa Mahal Jaipur: Timings, Tickets and 953 Windows",
     excerpt: "Why Hawa Mahal's famous façade is actually the back of the palace, why it has 953 windows, what's inside and the best time to see it.",
-    metaDescription: "Hawa Mahal, Jaipur's Palace of the Winds: 2026 tickets and timings, why it has 953 windows, what's inside and the best time to see it, from a local guide.",
+    metaDescription: "Hawa Mahal, Jaipur's Palace of the Winds: 2026 tickets and timings, why it has 953 windows, what's inside and the best time to see it.",
     category: "Jaipur Guide",
     hreflang: { en: "hawa-mahal-jaipur", es: "palacio-de-los-vientos-jaipur" },
     readTime: "7 min read",
@@ -1252,7 +1252,7 @@ And if you have ever wondered why the whole old city around Hawa Mahal is pink, 
   {
     slug: "viajar-a-la-india",
     datePublished: "2026-10-31",
-    dateModified: "2026-11-21",
+    dateModified: "2026-12-23",
     title: "Viajar a la India: consejos de un guía local para tu primer viaje",
     metaTitle: "Viajar a la India: consejos, ruta y presupuesto",
     excerpt: "Todo lo que conviene saber antes de viajar a la India por primera vez: la ruta del Triángulo de Oro, cuántos días, la mejor época, qué necesitas y los consejos de un guía oficial de Jaipur.",
@@ -1277,7 +1277,7 @@ And if you have ever wondered why the whole old city around Hawa Mahal is pink, 
       { q: "¿Cuál es la mejor ruta para un primer viaje a la India?", a: "El Triángulo de Oro: Delhi, Agra y Jaipur. Son tres ciudades muy diferentes, bien conectadas y perfectas para una primera visita." },
       { q: "¿Cuántos días se necesitan para viajar a la India?", a: "Para el Triángulo de Oro, un mínimo de siete u ocho días. Con dos semanas puedes añadir más ciudades de Rajastán." },
       { q: "¿Qué necesito para viajar a la India desde España o México?", a: "Pasaporte, visado (muchas nacionalidades pueden pedir el e-Visa por internet) y un seguro de viaje. Consulta siempre los requisitos actualizados en la web oficial." },
-      { q: "¿Se necesita visa para viajar a la India?", a: "Sí, la mayoría de los viajeros la necesitan. Muchas nacionalidades, incluidas la española y la mexicana, pueden solicitar el visado electrónico (e-Visa) por internet. Consulta siempre la web oficial del gobierno de la India." },
+      { q: "¿Se necesita visa para viajar a la India?", a: "Sí. Los viajeros de España, México, Colombia, Chile, Perú y Argentina necesitan visado. Para turismo pueden solicitar la e-Visa de turista en la web oficial del Gobierno de la India, como mínimo 4 días antes de la llegada. Además, hay que rellenar la e-Arrival Card, gratuita, en las 72 horas anteriores a la llegada." },
       { q: "¿Cuánto cuesta viajar a la India?", a: "Lo que más pesa es el vuelo. Una vez allí, en una ciudad como Jaipur puedes viajar con unas ₹1.200 a ₹1.500 al día con un presupuesto ajustado, unas ₹5.600 a ₹6.000 en un nivel medio y desde ₹15.000 al día con más comodidad, sin contar los vuelos." },
       { q: "¿Es caro viajar a la India?", a: "Una vez allí, la comida, el transporte local y muchos alojamientos son económicos comparados con España o México. El gasto más grande suele ser el vuelo." },
       { q: "¿Cuál es la mejor época para viajar a la India?", a: "De octubre a marzo, cuando los días son agradables en el norte del país." },
@@ -1310,10 +1310,13 @@ En el norte de la India, la mejor época es de octubre a marzo, cuando los días
 
 Lo explico mes a mes en [la mejor época para viajar a la India](/journal/mejor-epoca-para-viajar-a-la-india).
 
+Si viajas en marzo, puedes coincidir con Holi, el festival de los colores: en 2027, el día de los colores es el lunes 22 de marzo. En Jaipur lo celebramos [con una familia local](/experiences/holi-en-jaipur).
+
 ## Qué necesito para viajar a la India
 
-- **Visado:** la mayoría de los viajeros necesitan visado. Muchas nacionalidades, incluidas la española y la mexicana, pueden solicitar el visado electrónico (e-Visa) por internet. Consulta siempre los requisitos actualizados en la web oficial del gobierno de la India antes de reservar.
-- **Pasaporte:** con validez suficiente para todo el viaje.
+- **Visado:** los viajeros de España, México, Colombia, Chile, Perú y Argentina necesitan visado. Para turismo, lo más sencillo es la e-Visa de turista, que se solicita en la web oficial del Gobierno de la India (indianvisaonline.gov.in) como mínimo 4 días y como máximo 120 días antes de la llegada. Para España y México, la e-Visa de 30 días cuesta 25 USD de julio a marzo y 10 USD de abril a junio, más una comisión bancaria. Paga solo en la web oficial: hay webs privadas que cobran mucho más por el mismo visado.
+- **e-Arrival Card:** además del visado, todos los viajeros extranjeros deben rellenar la tarjeta de llegada electrónica, gratuita, en las 72 horas anteriores a la llegada, en la web oficial o en la aplicación Indian Visa Su-Swagatam.
+- **Pasaporte:** con al menos 6 meses de validez al solicitar la e-Visa y 2 páginas en blanco.
 - **Seguro de viaje:** que cubra gastos médicos.
 - **Vacunas:** consulta con tu centro de vacunación internacional unas semanas antes de viajar.
 - **Carné de estudiante:** si vas a pedir la entrada de estudiante en los monumentos, lleva un carné que no esté vencido.
@@ -1384,7 +1387,7 @@ Lo que dicen nuestros viajeros:
     title: "Amer Fort Jaipur (Amber Fort): A Local Guide's Complete Guide",
     metaTitle: "Amer Fort Jaipur (Amber Fort): 2026 Tickets & Guide",
     excerpt: "2026 ticket prices and timings, what to see inside Amber Fort, the old town most visitors miss and why we skip the elephant ride, from a licensed local guide who walks up to Amber almost every week.",
-    metaDescription: "Amer Fort Jaipur (Amber Fort): 2026 ticket prices, timings, what to see inside, how long to spend and the tunnel to Jaigarh, from a licensed local guide.",
+    metaDescription: "Amer Fort Jaipur (Amber Fort): 2026 ticket prices, timings, what to see inside, how long to spend and the tunnel to Jaigarh, from a local guide.",
     category: "Jaipur Guide",
     readTime: "11 min read",
     hreflang: { en: "amber-fort-jaipur-guide", es: "fuerte-amber-guia-completa" },
@@ -3340,7 +3343,7 @@ Whatever the length of your trip, you can [see every experience with its timings
     title: "Things to Do in Jaipur: 20 Best Places to See, From a Local Guide",
     metaTitle: "Things to Do in Jaipur: 20 Best Picks From a Local",
     excerpt: "The things to do in Jaipur that a licensed local guide recommends to his own guests, from Hawa Mahal and Amber Fort to lesser-known places like Gaitore, with 2026 ticket prices and a tip for each.",
-    metaDescription: "Things to do in Jaipur: Amber Fort, Hawa Mahal, the old city at dawn, street food, hikes and hidden corners, with 2026 ticket prices, from a local guide.",
+    metaDescription: "Things to do in Jaipur: Amber Fort, Hawa Mahal, the old city at dawn, street food and hikes, with 2026 ticket prices, from a local guide.",
     category: "Jaipur Guide",
     readTime: "16 min read",
     image: "/experiences/the-blue-hour/jaipur-sunset-sky-old-city.webp",

@@ -350,6 +350,62 @@ export const faqs = [
     answer:
       "We accept payment by Wise or UPI. We share the payment details with you when we confirm your booking.",
   },
+
+  // ── Added 23 Dec 2026 from keyword research (common Jaipur questions) ──
+  {
+    id: 45,
+    category: "Practical Information",
+    question: "What are the best things to do in Jaipur?",
+    answer:
+      "See Hawa Mahal at sunrise, City Palace, Jantar Mantar and Amber Fort, watch the sunset from Nahargarh Fort, and spend an evening in the old city bazaars eating street food.",
+    linkText: "See our list of things to do in Jaipur",
+    linkHref: "/journal/things-to-do-in-jaipur-complete-guide",
+  },
+  {
+    id: 46,
+    category: "Practical Information",
+    question: "Why is Jaipur called the Pink City?",
+    answer:
+      "Because the old walled city is painted pink. Maharaja Sawai Ram Singh II had the city painted in 1876 to welcome the Prince of Wales, as pink is the colour of hospitality in Rajput culture. Jaipur itself is older: it was founded in 1727.",
+    linkText: "Read the story of the Pink City",
+    linkHref: "/journal/why-is-jaipur-called-the-pink-city",
+  },
+  {
+    id: 47,
+    category: "Practical Information",
+    question: "Is Jaipur safe for tourists?",
+    answer:
+      "Yes. Violent crime against tourists is rare. The more common concerns are petty theft and minor scams, both of which are easy to avoid with basic awareness, such as using registered transport and keeping an eye on your belongings in crowded bazaars.",
+    linkText: "Read our Jaipur safety guide",
+    linkHref: "/journal/is-jaipur-safe-solo-female-travellers",
+  },
+  {
+    id: 48,
+    category: "Practical Information",
+    question: "How far is Jaipur from Delhi?",
+    answer:
+      "Jaipur is about 280 km from Delhi by road. The fastest options are a car on the Delhi–Mumbai Expressway (about 3 to 3.5 hours) or the Vande Bharat Express train (about 3.5 hours).",
+    linkText: "Plan your Delhi to Jaipur journey",
+    linkHref: "/journal/delhi-to-jaipur",
+  },
+  {
+    id: 49,
+    category: "Practical Information",
+    question: "Where should I stay in Jaipur?",
+    answer:
+      "The Old City is the best area for first-time visitors, because Hawa Mahal, City Palace and the bazaars are within walking distance. Civil Lines and Bani Park are the quietest central areas.",
+    linkText: "See the best areas to stay in Jaipur",
+    linkHref: "/journal/where-to-stay-in-jaipur",
+  },
+  {
+    id: 50,
+    category: "Practical Information",
+    question: "Can tourists go inside Jal Mahal?",
+    answer:
+      "No. Jal Mahal is not open to visitors, so there is no ticket. You can see the palace for free from the lakeside promenade on the road to Amber Fort.",
+    linkText: "Read our Jal Mahal guide",
+    linkHref: "/journal/jal-mahal-jaipur",
+  },
 ];
 
 /**

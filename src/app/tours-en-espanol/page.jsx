@@ -75,6 +75,14 @@ const FAQS = [
     a: "Los paseos son en grupos pequeños de un máximo de 8 personas. Los tours de día completo, de medio día y la excursión a Pushkar son privados, solo para tu grupo.",
   },
   {
+    q: "¿Qué ver en Jaipur?",
+    a: "Los imprescindibles son el Palacio de los Vientos (Hawa Mahal), el Palacio de la Ciudad, el Jantar Mantar, el Fuerte Amber, los fuertes de Jaigarh y Nahargarh, los bazares de la ciudad vieja y el Jal Mahal. Para verlos con calma, lo ideal son dos días completos en Jaipur.",
+  },
+  {
+    q: "¿Cómo ir de Delhi a Jaipur?",
+    a: "Jaipur está a unos 280 km de Delhi por carretera. Lo más rápido es ir en coche por la autopista Delhi–Mumbai (unas 3 a 3,5 horas) o en el tren Vande Bharat Express (unas 3,5 horas).",
+  },
+  {
     q: "¿Cómo puedo reservar?",
     a: "Escríbenos por WhatsApp al +91 99299 92539 o desde nuestra página de contacto. Te respondemos en español.",
   },
@@ -200,6 +208,7 @@ export default function ToursEnEspanolPage() {
         <div style={{ ...wrap, maxWidth: 780 }}>
           <h2 style={{ color: "var(--charcoal)", fontSize: 28, margin: "0 0 16px" }}>Prepara tu viaje</h2>
           <ul style={{ fontSize: 17, lineHeight: 1.9, margin: 0, paddingLeft: 20 }}>
+            <li><Link href="/experiences/holi-en-jaipur" style={{ color: "var(--orange-dark)" }}>Holi en Jaipur 2027 con una familia local</Link></li>
             <li><Link href="/journal/viajar-a-la-india" style={{ color: "var(--orange-dark)" }}>Viajar a la India: consejos, ruta y presupuesto</Link></li>
             <li><Link href="/journal/que-ver-en-jaipur" style={{ color: "var(--orange-dark)" }}>Qué ver en Jaipur</Link></li>
             <li><Link href="/journal/triangulo-de-oro-india" style={{ color: "var(--orange-dark)" }}>Triángulo de Oro de la India</Link></li>

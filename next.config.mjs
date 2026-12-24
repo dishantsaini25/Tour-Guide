@@ -4,6 +4,10 @@ const nextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "res.cloudinary.com" },
     ],
+    // 60 is used for gallery photos (smaller files on mobile), 75 for everything else
+    qualities: [60, 75],
+    // Keep optimised images cached for 7 days instead of 4 hours
+    minimumCacheTTL: 604800,
   },
   async headers() {
     return [

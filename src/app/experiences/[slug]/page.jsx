@@ -29,7 +29,8 @@ export async function generateMetadata({ params }) {
   const image = cloudImg(exp.heroImage);
 
   return {
-    title,
+    // Keep the keyword title alone when the " | Raah Experiences" suffix would push it past ~60 characters
+    title: (title + " | Raah Experiences").length > 60 ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
     openGraph: {

@@ -49,7 +49,8 @@ export default function GallerySlider({ images, title }) {
               alt={img.alt || `${title} — moment ${i + 1}`}
               fill
               className="object-cover object-center gal-img"
-              sizes="(max-width:1024px) 33vw, 22vw"
+              sizes="(max-width:1024px) 33vw, 270px"
+              quality={60}
               loading="lazy"
               onError={(e) => { e.currentTarget.src = "/images/placeholder.jpg"; }}
             />
@@ -68,6 +69,7 @@ export default function GallerySlider({ images, title }) {
                 fill
                 className="object-cover object-center"
                 sizes="90vw"
+                quality={60}
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = "/images/placeholder.jpg"; }}
               />

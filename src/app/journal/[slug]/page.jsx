@@ -19,7 +19,11 @@ export async function generateMetadata({ params }) {
   const article = journalArticles.find((a) => a.slug === slug);
   if (!article) return {};
 
-   const title = article.metaTitle || article.title;
+  const baseTitle = article.metaTitle || article.title;
+  // Google shows about 60 characters. If adding " | Raah Experiences" would push
+  // the title past that, keep the keyword title on its own.
+  const title = (baseTitle + " | Raah Experiences").length > 60 ? { absolute: baseTitle } : baseTitle;
+  const shareTitle = baseTitle;
   const description = article.metaDescription || article.excerpt;
   const url = `https://www.raahexperiences.in/journal/${article.slug}`;
   const image = cloudImg(article.image);
@@ -39,7 +43,7 @@ export async function generateMetadata({ params }) {
         : article.lang === "es" ? { es: url, "x-default": url } : undefined,
     },
     openGraph: {
-      title,
+      title: shareTitle,
       description,
       url,
       type: "article",
@@ -48,7 +52,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: shareTitle,
       description,
       images: [image],
     },

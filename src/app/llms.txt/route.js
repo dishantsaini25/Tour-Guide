@@ -32,6 +32,7 @@ ${line("All experiences", "/experiences")}
 ${line("Jaipur walking tours", "/jaipur-walking-tours")}
 ${line("Tours in Spanish (Tours en español)", "/tours-en-espanol", "every experience is available with a Spanish-speaking guide")}
 ${line("Holi with a local family in Jaipur", "/experiences/holi-with-a-local-family-jaipur")}
+${line("Holi en Jaipur con una familia local (español)", "/experiences/holi-en-jaipur")}
 ${line("About Shobhit Sankhla", "/about")}
 ${line("FAQ", "/faq")}
 ${line("Contact and booking", "/contact")}

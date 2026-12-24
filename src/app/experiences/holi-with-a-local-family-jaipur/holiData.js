@@ -10,6 +10,8 @@ export const HOLI = {
   date: "2027-03-22",
   dateLabel: "Monday, 22 March 2027",
   eveLabel: "Holika Dahan: Sunday, 21 March 2027",
+  venueName: "Sri Sri Villa, Raah's farmhouse",
+  waText: 'Hello! I\'d like to book "Festival of Colours: Holi 2027" on Monday, 22 March 2027 with Raah India Experiences.',
 
   intro:
     "Skip the crowded streets and celebrate Holi the way Jaipur families do. Join Raah at Sri Sri Villa, our farmhouse, for organic colours, music, dancing and traditional drinks with a local family, followed by an evening reunion over dinner.",
