@@ -35,7 +35,11 @@ export default function JournalBody({ text }) {
             <strong style={{ fontWeight: 700, color: CH }}>{children}</strong>
           ),
           a: ({ href, children }) => (
-            <a href={href} style={{ color: OR, fontWeight: 600, textDecoration: "underline" }}>
+            <a
+              href={href}
+              {...(/^https?:\/\//.test(href || "") ? { target: "_blank", rel: "noopener" } : {})}
+              style={{ color: OR, fontWeight: 600, textDecoration: "underline" }}
+            >
               {children}
             </a>
           ),
@@ -53,6 +57,11 @@ export default function JournalBody({ text }) {
             <ul style={{ paddingLeft: "20px", margin: "12px 0 16px", display: "flex", flexDirection: "column", gap: "8px" }}>
               {children}
             </ul>
+          ),
+          ol: ({ children }) => (
+            <ol style={{ listStyle: "decimal", paddingLeft: "22px", margin: "12px 0 16px", display: "flex", flexDirection: "column", gap: "8px" }}>
+              {children}
+            </ol>
           ),
           li: ({ children }) => (
             <li style={{ fontFamily: IN, color: MU, lineHeight: 1.75, fontSize: "0.95rem", fontWeight: 300 }}>

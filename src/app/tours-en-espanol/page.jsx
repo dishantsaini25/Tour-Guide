@@ -210,6 +210,7 @@ export default function ToursEnEspanolPage() {
           <ul style={{ fontSize: 17, lineHeight: 1.9, margin: 0, paddingLeft: 20 }}>
             <li><Link href="/experiences/holi-en-jaipur" style={{ color: "var(--orange-dark)" }}>Holi en Jaipur 2027 con una familia local</Link></li>
             <li><Link href="/journal/viajar-a-la-india" style={{ color: "var(--orange-dark)" }}>Viajar a la India: consejos, ruta y presupuesto</Link></li>
+            <li><Link href="/journal/visado-para-la-india" style={{ color: "var(--orange-dark)" }}>Visado para la India: requisitos y precio</Link></li>
             <li><Link href="/journal/que-ver-en-jaipur" style={{ color: "var(--orange-dark)" }}>Qué ver en Jaipur</Link></li>
             <li><Link href="/journal/triangulo-de-oro-india" style={{ color: "var(--orange-dark)" }}>Triángulo de Oro de la India</Link></li>
             <li><Link href="/journal/fuerte-amber-guia-completa" style={{ color: "var(--orange-dark)" }}>Fuerte Amber: guía completa</Link></li>

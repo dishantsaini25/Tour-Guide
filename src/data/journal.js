@@ -3,6 +3,66 @@
  */
 
 export const journalArticles = [
+  // Visado para la India (Month 4, Blog 5, ES)
+  {
+    "slug": "visado-para-la-india",
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "title": "Visado para la India: requisitos, precio y cómo solicitar la e-Visa (2027)",
+    "metaTitle": "Visado para la India 2027: requisitos, precio y e-Visa",
+    "excerpt": "Qué visado necesitas para viajar a la India desde España o Latinoamérica, cuánto cuesta de verdad la e-Visa y cómo solicitarla paso a paso en la web oficial.",
+    "metaDescription": "Visado para la India explicado por un guía de Jaipur: tipos de e-Visa, precio oficial, requisitos y cómo solicitarlo en la web del Gobierno de la India.",
+    "category": "Travel Planning",
+    "readTime": "6 min read",
+    "lang": "es",
+    "image": "/experiences/jaipur-at-dawn/old-city-gateway-jaipur.webp",
+    "relatedExperiences": [
+      "jaipur-at-dawn",
+      "the-crown-of-jaipur",
+      "jaipur-full-day-tour"
+    ],
+    "images": [
+      {
+        "src": "/experiences/the-blue-hour/hawa-mahal-sunset-jaipur.webp",
+        "alt": "El Hawa Mahal de Jaipur al atardecer"
+      },
+      {
+        "src": "/experiences/crown-of-jaipur/guests-jantar-mantar-rashi-yantra-jaipur.webp",
+        "alt": "Viajeros de Raah en el observatorio Jantar Mantar de Jaipur"
+      },
+      {
+        "src": "/experiences/jaipur-at-dawn/marigold-flowers-phool-mandi-jaipur.webp",
+        "alt": "Flores de cempasúchil en el mercado de flores de Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Los españoles necesitan visado para la India?",
+        "a": "Sí. Los ciudadanos españoles necesitan visado para entrar en la India, también para turismo. La forma más sencilla es la e-Visa de turista, que se solicita en línea en la web oficial del Gobierno de la India."
+      },
+      {
+        "q": "¿Cuánto cuesta el visado para la India?",
+        "a": "Para España y la mayoría de países de Latinoamérica, la e-Visa de 30 días cuesta 25 USD entre julio y marzo y 10 USD entre abril y junio. La de 1 año cuesta 40 USD y la de 5 años, 200 USD, más una comisión bancaria de alrededor del 3 %."
+      },
+      {
+        "q": "¿Con cuánta antelación debo pedir el visado para la India?",
+        "a": "Como mínimo 4 días antes de tu llegada y como máximo 120 días antes. Lo recomendable es pedirlo tres o cuatro semanas antes del viaje."
+      },
+      {
+        "q": "¿Se puede pedir el visado a la llegada a la India?",
+        "a": "No para los viajeros de España ni de Latinoamérica. El visado debe estar aprobado antes de volar."
+      },
+      {
+        "q": "¿Se necesita visa para la India si soy mexicano?",
+        "a": "Sí. Los mexicanos necesitan visa para viajar a la India y pueden solicitar la e-Visa de turista en línea, con el mismo precio que los españoles."
+      },
+      {
+        "q": "¿Qué es la e-Arrival Card de la India?",
+        "a": "Es una tarjeta de llegada electrónica, gratuita y obligatoria para todos los viajeros extranjeros. Se rellena en las 72 horas anteriores a la llegada, en la web oficial o en la aplicación Indian Visa Su-Swagatam. No sustituye al visado."
+      }
+    ],
+    "body": "Antes de cada viaje, muchos de los viajeros que acompaño en Jaipur me escriben con la misma duda: \"¿Cómo saco el visado para la India?\". Es normal. En internet hay decenas de páginas que parecen oficiales, con precios muy distintos, y es fácil pagar de más o rellenar mal el formulario.\n\nLa buena noticia es que el visado para la India es más sencillo de lo que parece. Para un viaje de turismo, la mayoría de viajeros de España y Latinoamérica lo solicitan por internet, en la web oficial del Gobierno de la India, y lo reciben por correo electrónico. Aquí te explico qué tipo de visado necesitas, cuánto cuesta de verdad y cómo pedirlo paso a paso.\n\n> Datos comprobados en la web oficial del Gobierno de la India en diciembre de 2026. Las tasas y las normas pueden cambiar: confírmalas siempre en la web oficial antes de pagar.\n\n## ¿Se necesita visa para viajar a la India?\n\nSí. Los viajeros de España, México, Costa Rica, Colombia, Chile, Argentina y la mayoría de países necesitan visado para entrar en la India, también para turismo.\n\nPara un viaje de vacaciones, la opción más práctica es la e-Visa de turista (e-Tourist Visa): se solicita en línea, sin ir a la embajada, y se recibe por correo electrónico como una autorización electrónica de viaje (ETA). No es un visado a la llegada: debes tenerlo aprobado antes de volar.\n\n## Tipos de e-Tourist Visa para la India\n\n| Tipo | Validez | Para quién |\n|---|---|---|\n| e-Visa de 30 días | 30 días desde tu llegada. No se puede prorrogar | Un viaje de vacaciones de hasta un mes |\n| e-Visa de 1 año | 365 días desde que se concede, con entradas múltiples | Dos o más viajes en un año |\n| e-Visa de 5 años | 5 años desde que se concede, con entradas múltiples | Viajeros frecuentes |\n\nCon las e-Visas de 1 y 5 años, la estancia total en la India no puede superar los 180 días por año natural.\n\nPara un primer viaje de dos o tres semanas, como la ruta del [Triángulo de Oro](/journal/triangulo-de-oro-india) con Delhi, Agra y Jaipur, la e-Visa de 30 días es suficiente.\n\n## Precio del visado para la India\n\nEl precio del visado para la India depende de tu nacionalidad y del tipo de e-Visa. Estas son las tasas oficiales del Gobierno de la India, en dólares estadounidenses:\n\n| Nacionalidad | 30 días (abril a junio) | 30 días (julio a marzo) | 1 año | 5 años |\n|---|---|---|---|---|\n| España, México, Costa Rica, Colombia, Chile, Perú | 10 USD | 25 USD | 40 USD | 200 USD |\n| Argentina | Gratis | Gratis | Gratis | Gratis |\n\nA la tasa se suma una comisión bancaria de alrededor del 3 %. La tasa no se devuelve, aunque el visado sea rechazado, así que revisa bien el formulario antes de pagar.\n\n**Un consejo importante:** paga solo en la web oficial, [indianvisaonline.gov.in](https://indianvisaonline.gov.in). Hay muchas webs privadas que tramitan el mismo visado y cobran tres veces el precio oficial o más. La solicitud y el visado son exactamente los mismos.\n\n## Requisitos del visado para la India\n\nPara solicitar la e-Visa de turista necesitas:\n\n- **Pasaporte** con al menos 6 meses de validez en el momento de la solicitud y al menos 2 páginas en blanco.\n- **Foto digital** en formato JPEG, cuadrada (el mismo alto que ancho), de entre 10 KB y 1 MB, con fondo blanco o claro, de frente, con los ojos abiertos y sin gafas.\n- **Escaneo de la página de datos del pasaporte** en PDF, de entre 10 KB y 300 KB.\n- **Tarjeta de crédito o débito** para pagar la tasa en línea.\n- **Correo electrónico** donde recibirás la autorización.\n\n## Cómo solicitar el visado India online, paso a paso\n\n1. Entra en la web oficial, [indianvisaonline.gov.in](https://indianvisaonline.gov.in), y elige la opción de e-Visa.\n2. Rellena el formulario con los datos exactamente como aparecen en tu pasaporte.\n3. Sube la foto y el escaneo del pasaporte.\n4. Paga la tasa en línea. Debe estar pagada al menos 4 días antes de tu llegada, o la solicitud no se tramita.\n5. Recibe la autorización (ETA) por correo electrónico. Imprímela y llévala contigo junto con el pasaporte.\n\n**¿Con cuánta antelación?** Puedes solicitarla como mínimo 4 días antes de tu llegada y como máximo 120 días antes. Mi consejo es pedirla tres o cuatro semanas antes del viaje, sobre todo si viajas entre octubre y marzo, la temporada alta.\n\n## No olvides la e-Arrival Card\n\nAdemás del visado, todos los viajeros extranjeros deben rellenar la e-Arrival Card, la tarjeta de llegada electrónica que sustituye al antiguo formulario de papel del avión. Es gratuita, se rellena en las 72 horas anteriores a tu llegada y se hace en la web oficial ([indianvisaonline.gov.in/earrival](https://indianvisaonline.gov.in/earrival/)) o en la aplicación oficial Indian Visa Su-Swagatam.\n\nNo es un visado: es una declaración de llegada. Guarda la confirmación en el móvil para enseñarla en el control de inmigración.\n\n## ¿Se puede entrar a la India por Jaipur con la e-Visa?\n\nSí. La e-Visa permite entrar por los aeropuertos y puertos designados por el Gobierno de la India, y el aeropuerto de Jaipur está en la lista, junto con Delhi, Mumbai y los principales aeropuertos del país. Si llegas por Delhi, Jaipur está a unas horas en tren o en coche.\n\nSi Jaipur forma parte de tu ruta, en Raah Experiences hacemos [todos nuestros recorridos en español](/tours-en-espanol), sin coste adicional, con un guía oficial y en grupos pequeños.\n\n## Visa para India para mexicanos y viajeros de Latinoamérica\n\nLos mexicanos necesitan visa para la India, igual que los españoles, y pueden solicitar la misma e-Visa de turista en la web oficial. El precio es el mismo: 25 USD para la e-Visa de 30 días entre julio y marzo y 10 USD entre abril y junio. Lo mismo ocurre con Costa Rica, Colombia, Chile y Perú. Los viajeros con pasaporte argentino no pagan tasa.\n\nSi viajas desde México o Centroamérica, recuerda que casi siempre harás escala. Revisa los requisitos de tránsito del país de la escala antes de comprar el billete.\n\n## Antes de viajar: lo que te recomiendo como guía\n\n- **Lleva la ETA impresa** y una copia en el móvil.\n- **Ten a mano la dirección de tu primer alojamiento:** te la pueden pedir en el formulario y en inmigración.\n- **Revisa que tu nombre coincida exactamente** con el del pasaporte. Un error pequeño puede retrasar la aprobación.\n- **Organiza la ruta con tiempo:** en [viajar a la India](/journal/viajar-a-la-india) tienes mis consejos para un primer viaje, y en [cuántos días necesitas](/journal/viaje-a-la-india-cuantos-dias) cómo repartir el tiempo.\n- **Elige bien la época:** te lo explico mes a mes en [la mejor época para viajar a la India](/journal/mejor-epoca-para-viajar-a-la-india)."
+  },
   {
     "slug": "holi-in-jaipur",
     "datePublished": "2026-12-16",
@@ -1314,7 +1374,7 @@ Si viajas en marzo, puedes coincidir con Holi, el festival de los colores: en 20
 
 ## Qué necesito para viajar a la India
 
-- **Visado:** los viajeros de España, México, Colombia, Chile, Perú y Argentina necesitan visado. Para turismo, lo más sencillo es la e-Visa de turista, que se solicita en la web oficial del Gobierno de la India (indianvisaonline.gov.in) como mínimo 4 días y como máximo 120 días antes de la llegada. Para España y México, la e-Visa de 30 días cuesta 25 USD de julio a marzo y 10 USD de abril a junio, más una comisión bancaria. Paga solo en la web oficial: hay webs privadas que cobran mucho más por el mismo visado.
+- **Visado:** los viajeros de España, México, Colombia, Chile, Perú y Argentina necesitan visado. Para turismo, lo más sencillo es la e-Visa de turista, que se solicita en la web oficial del Gobierno de la India (indianvisaonline.gov.in) como mínimo 4 días y como máximo 120 días antes de la llegada. Para España y México, la e-Visa de 30 días cuesta 25 USD de julio a marzo y 10 USD de abril a junio, más una comisión bancaria. Paga solo en la web oficial: hay webs privadas que cobran mucho más por el mismo visado. Te lo explico paso a paso en nuestra guía del [visado para la India](/journal/visado-para-la-india).
 - **e-Arrival Card:** además del visado, todos los viajeros extranjeros deben rellenar la tarjeta de llegada electrónica, gratuita, en las 72 horas anteriores a la llegada, en la web oficial o en la aplicación Indian Visa Su-Swagatam.
 - **Pasaporte:** con al menos 6 meses de validez al solicitar la e-Visa y 2 páginas en blanco.
 - **Seguro de viaje:** que cubra gastos médicos.
