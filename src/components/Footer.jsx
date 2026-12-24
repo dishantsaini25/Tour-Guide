@@ -172,7 +172,7 @@ export default function Footer() {
               </p>
               <p style={{ fontFamily: IN, fontSize: "0.76rem", color: "rgba(255,253,231,0.55)", fontStyle: "italic" }}>
                 Crafted with care · Jaipur, Rajasthan · <span style={{ color: ACC, fontStyle: "normal" }}>Managed by{" "}
-                <a href="https://www.pashgen.com/" target="_blank" rel="nofollow noopener" style={{ color: ACC, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                <a href="https://www.pashgen.com/" target="_blank" rel="noopener" style={{ color: ACC, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: "3px" }}>
                   PashGen
                 </a></span>
               </p>
@@ -266,7 +266,7 @@ export default function Footer() {
               </p>
               <p style={{ fontSize: "0.82rem", color: "rgba(255,253,231,0.55)", fontStyle: "italic" }}>
                 Crafted with care · Jaipur, Rajasthan · <span style={{ color: ACC, fontStyle: "normal" }}>Managed by{" "}
-                <a href="https://www.pashgen.com/" target="_blank" rel="nofollow noopener" style={{ color: ACC, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                <a href="https://www.pashgen.com/" target="_blank" rel="noopener" style={{ color: ACC, fontWeight: 700, textDecoration: "underline", textUnderlineOffset: "3px" }}>
                   PashGen
                 </a></span>
               </p>
