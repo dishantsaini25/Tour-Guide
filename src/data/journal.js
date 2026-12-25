@@ -3,6 +3,66 @@
  */
 
 export const journalArticles = [
+  // Boda india (Month 4, Blog 6, ES)
+  {
+    "slug": "boda-india",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "title": "Boda india: tradiciones, rituales y qué esperar de una boda hindú",
+    "metaTitle": "Boda india: tradiciones y rituales de una boda hindú",
+    "excerpt": "Los rituales de una boda hindú explicados por un guía de Jaipur: haldi, mehndi, sangeet, baraat y las siete vueltas al fuego, qué ponerte y qué regalar.",
+    "metaDescription": "Boda india explicada por un guía de Jaipur: rituales de la boda hindú, cuántos días dura, qué ponerte, qué regalar y la temporada de bodas.",
+    "category": "Jaipur Guide",
+    "readTime": "7 min read",
+    "lang": "es",
+    "image": "/experiences/living-the-walled-city/guest-henna-mehndi-jaipur.webp",
+    "relatedExperiences": [
+      "living-walled-city",
+      "beyond-the-pink",
+      "artisans-jaipur"
+    ],
+    "images": [
+      {
+        "src": "/images/tours/rose-marigold-flower-sacks-jaipur-flower-market.webp",
+        "alt": "Sacos de rosas y cempasúchil en el mercado de flores de Jaipur, flores para las guirnaldas de boda"
+      },
+      {
+        "src": "/experiences/artisans-jaipur/lac-bangle-makers-jaipur.webp",
+        "alt": "Artesanos de pulseras de laca en Jaipur, un regalo tradicional de boda"
+      },
+      {
+        "src": "/images/experiences/beyond-the-pink/old-city-bazaar-lit-up-at-night-jaipur.webp",
+        "alt": "El bazar de la ciudad vieja de Jaipur iluminado de noche"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuántos días dura una boda india?",
+        "a": "Una boda hindú suele durar entre dos y cinco días. Incluye celebraciones previas como el haldi, el mehndi y el sangeet, y el día de la boda con el baraat, el intercambio de guirnaldas y las pheras alrededor del fuego."
+      },
+      {
+        "q": "¿Qué son las siete vueltas de una boda hindú?",
+        "a": "Son las pheras: los novios dan vueltas alrededor del fuego sagrado mientras el sacerdote recita mantras. En el norte de la India se suele hablar de siete vueltas, cada una ligada a una promesa, y con ellas se considera sellado el matrimonio."
+      },
+      {
+        "q": "¿De qué color no se debe vestir en una boda india?",
+        "a": "Es mejor evitar el blanco, asociado con el luto en muchas familias hindúes, y el negro. Las mujeres tampoco deberían llevar rojo intenso, porque suele ser el color de la novia."
+      },
+      {
+        "q": "¿Qué se regala en una boda india?",
+        "a": "Lo más habitual es dinero en un sobre. En el norte de la India muchas familias prefieren que la cantidad termine en uno, como 501 o 1.101 rupias, porque se considera de buena suerte."
+      },
+      {
+        "q": "¿Cuándo es la temporada de bodas en la India?",
+        "a": "Las fechas dependen de los días propicios del calendario hindú, por lo que cambian cada año. En el norte de la India, y en Jaipur, muchas bodas se celebran en los meses de invierno."
+      },
+      {
+        "q": "¿Puedo ver una boda india en Jaipur siendo turista?",
+        "a": "Es fácil ver un baraat por la calle en temporada de bodas, sobre todo de noche. Para asistir a la ceremonia necesitas una invitación de la familia."
+      }
+    ],
+    "body": "Si viajas a Jaipur entre noviembre y febrero, es muy probable que una noche te cruces con una boda india en plena calle: una banda de música, luces, gente bailando y el novio a caballo avanzando despacio entre la multitud. Muchos de los viajeros que acompaño se paran a mirar y me preguntan qué está pasando.\n\nUna boda india no es un solo acto, sino una serie de celebraciones que pueden durar varios días. En esta guía te explico, como guía local de Jaipur, los rituales principales de una boda hindú del norte de la India, qué significa cada uno y qué hacer si te invitan a una.\n\n> Una nota importante: la India tiene muchas religiones, regiones y comunidades, y cada familia celebra a su manera. Aquí describo la boda hindú tal como suele celebrarse en el norte de la India y en Rajastán, que es la que vemos en Jaipur.\n\n## ¿Cuántos días dura una boda india?\n\nUna boda hindú suele durar entre dos y cinco días, según la familia. Las primeras celebraciones son más íntimas, con la familia y los amigos cercanos, y el día de la boda reúne a muchos más invitados. En una boda india es normal tener cientos de invitados.\n\nLa fecha no se elige al azar: muchas familias consultan a un sacerdote para encontrar un *muhurat*, un día y una hora propicios según el calendario hindú. Por eso hay temporadas con muchísimas bodas, y en el norte de la India muchas se concentran en los meses de invierno.\n\n## Los rituales antes de la boda\n\n### Haldi: la pasta de cúrcuma\n\nEn la ceremonia del haldi, la familia y los amigos untan a los novios con una pasta de cúrcuma, normalmente cada uno en su casa. La cúrcuma se asocia con la buena suerte y la purificación, y es un momento divertido y lleno de risas. Si te invitan, no lleves tu mejor ropa: acabarás amarillo.\n\n### Mehndi: la henna\n\nEn el mehndi, las mujeres de la familia, y sobre todo la novia, se decoran las manos y los pies con dibujos de henna. Los diseños de la novia son muy detallados y pueden tardar horas. A menudo las invitadas también se hacen un pequeño diseño.\n\n### Sangeet: la noche de música y baile\n\nEl sangeet es la fiesta de música y baile antes de la boda. Las dos familias preparan bailes, cantan y se presentan entre ellas. Es una de las noches más alegres de toda la celebración.\n\n## El día de la boda\n\n### Baraat: la llegada del novio\n\nEl baraat es la procesión del novio hacia el lugar de la boda. Tradicionalmente llega montado en un caballo blanco, o a veces en un coche decorado, acompañado de su familia y amigos, que bailan delante al ritmo de una banda. Esta es la escena que ves por las calles de Jaipur en temporada de bodas, y suele ocurrir de noche.\n\n### Varmala: el intercambio de guirnaldas\n\nCuando llega el novio, los novios intercambian guirnaldas de flores, el varmala o jaimala. Es un momento muy celebrado, y a veces los amigos de cada lado levantan en brazos al novio o a la novia para ponérselo más difícil al otro.\n\n### Pheras: las vueltas alrededor del fuego\n\nEl corazón de la boda hindú es la ceremonia ante el fuego sagrado (*agni*). Un sacerdote recita mantras en sánscrito y los novios dan vueltas alrededor del fuego, las pheras. En el norte de la India se suele hablar de las siete vueltas (*saat phere*), cada una ligada a una promesa. Con este ritual se considera que el matrimonio queda sellado.\n\nEn esta parte también suelen estar el kanyadaan, cuando el padre de la novia la entrega al novio, y el momento en que el novio pone sindoor (polvo rojo) en la raya del pelo de la novia y le da el mangalsutra, un collar que simboliza el matrimonio.\n\n### Joota chupai: el robo de los zapatos\n\nUn momento muy divertido: durante la ceremonia, las hermanas y primas de la novia esconden los zapatos del novio y solo se los devuelven a cambio de dinero. La negociación forma parte del juego.\n\n### Vidaai: la despedida\n\nLa boda termina con el vidaai, cuando la novia se despide de su familia para irse con la familia del novio. Es el momento más emotivo de toda la boda.\n\n## Qué ponerse si te invitan a una boda india\n\n- **Colores vivos:** rojo, rosa, naranja, amarillo, verde o azul son perfectos. Una boda india es una explosión de color.\n- **Evita el blanco y el negro:** en muchas familias hindúes el blanco se asocia con el luto, y el negro se evita en las celebraciones.\n- **No vistas de rojo intenso si eres mujer:** suele ser el color de la novia, que en Rajastán normalmente lleva un lehenga (falda larga con blusa y velo) rojo.\n- **Ropa india, si te apetece:** las mujeres pueden llevar un sari, un lehenga o un salwar kameez, y los hombres una kurta o un sherwani. A las familias les suele hacer mucha ilusión ver a los invitados extranjeros con ropa india. En Jaipur es fácil comprarla o alquilarla.\n- **Hombros y piernas cubiertos** para la ceremonia religiosa, y calzado fácil de quitar.\n\n## Qué regalar en una boda india\n\nLo más habitual es regalar dinero en un sobre. Muchas familias del norte de la India siguen la costumbre de que la cantidad termine en uno, por ejemplo 501 o 1.101 rupias, porque se considera de buena suerte. También se regalan objetos para la casa, pero el sobre es lo más sencillo para un invitado extranjero.\n\n## Comida y celebración\n\nEn una boda india se come muchísimo: grandes bufés con platos de toda la India y, en Rajastán, especialidades locales. Muchas bodas son totalmente vegetarianas y, según la familia, puede que no se sirva alcohol. La fiesta suele alargarse hasta muy tarde.\n\n## La temporada de bodas en Jaipur\n\nJaipur es una de las ciudades más elegidas de la India para casarse, por sus palacios, fuertes y hoteles históricos. En invierno, que coincide con [la mejor época para viajar a la India](/journal/mejor-epoca-para-viajar-a-la-india), verás bodas por toda la ciudad, sobre todo de noche.\n\nSi viajas en estas fechas, ten en cuenta dos cosas:\n\n- **Reserva el alojamiento con tiempo:** muchos hoteles se llenan con invitados de bodas.\n- **Calcula más tiempo en los desplazamientos nocturnos:** un baraat puede ocupar parte de una calle durante un rato.\n\nY si ves un baraat, disfrútalo desde la acera. Muchas veces los invitados animan a los turistas a bailar con ellos, pero pide siempre permiso antes de hacer fotos de cerca.\n\n## Descubre Jaipur con un guía local en español\n\nEn Raah Experiences recorremos [Jaipur en español](/tours-en-espanol), sin coste adicional, con un guía oficial y en grupos pequeños. En nuestros paseos por la ciudad vieja te explicamos estas tradiciones en su contexto: los bazares donde las familias compran la ropa y las joyas de boda, los templos y la vida diaria de la ciudad. Si estás preparando la ruta, aquí tienes [qué ver en Jaipur](/journal/que-ver-en-jaipur) y mis consejos para [viajar a la India](/journal/viajar-a-la-india) por primera vez."
+  },
   // Visado para la India (Month 4, Blog 5, ES)
   {
     "slug": "visado-para-la-india",
@@ -2288,7 +2348,7 @@ En Rajastán no se habla de cuatro estaciones como en Europa. Aquí el año se d
 
 ### Invierno (octubre a marzo): la temporada ideal
 
-Es la época perfecta para recorrer fuertes, palacios y bazares. En Jaipur los días son soleados y agradables. En diciembre y enero las madrugadas y las noches son frías, así que lleva una chaqueta ligera si vas a madrugar para ver el amanecer.
+Es la época perfecta para recorrer fuertes, palacios y bazares. En Jaipur los días son soleados y agradables. En diciembre y enero las madrugadas y las noches son frías, así que lleva una chaqueta ligera si vas a madrugar para ver el amanecer. Es también la temporada de bodas: es fácil cruzarte con una [boda india](/journal/boda-india) por la calle, sobre todo de noche.
 
 ### Verano (abril a junio): calor intenso
 
