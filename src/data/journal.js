@@ -3,6 +3,74 @@
  */
 
 export const journalArticles = [
+  // Comida de la India (Month 4, Blog 7, ES)
+  {
+    "slug": "comida-de-la-india",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "title": "Comida de la India: los platos típicos que tienes que probar",
+    "metaTitle": "Comida de la India: 12 platos típicos que debes probar",
+    "excerpt": "Los platos típicos de la India y de Rajastán explicados por un guía de Jaipur: el dal, el thali, el biryani, el pan, los dulces, la comida callejera y cómo se come.",
+    "metaDescription": "Comida de la India explicada por un guía de Jaipur: los platos típicos del país y de Rajastán, el pan, los dulces, el picante y cómo se come.",
+    "category": "Jaipur Guide",
+    "readTime": "7 min read",
+    "lang": "es",
+    "image": "/experiences/beyond-the-pink/dal-baati-churma-plate.webp",
+    "relatedExperiences": [
+      "beyond-the-pink",
+      "farm-and-fire",
+      "jaipur-at-dawn"
+    ],
+    "images": [
+      {
+        "src": "/experiences/farm-and-fire/rajasthani-thali-spread.webp",
+        "alt": "Un thali rajastaní con dal, verduras, arroz y pan"
+      },
+      {
+        "src": "/experiences/beyond-the-pink/kachori-maker-street-stall-jaipur.webp",
+        "alt": "Un cocinero friendo kachoris en un puesto callejero de la ciudad vieja de Jaipur"
+      },
+      {
+        "src": "/experiences/beyond-the-pink/lassi-street-stall-jaipur-night.webp",
+        "alt": "Un vaso de lassi en un puesto callejero de Jaipur por la noche"
+      },
+      {
+        "src": "/images/journal/masala-chai-kulhad-jaipur.webp",
+        "alt": "Masala chai en vasos de barro en Jaipur"
+      },
+      {
+        "src": "/experiences/beyond-the-pink/dried-red-chillies-market-jaipur.webp",
+        "alt": "Sacos de chiles rojos secos en un mercado de especias de Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuál es la comida típica de la India?",
+        "a": "Depende de la región, pero algunos de los platos más típicos de la India son el dal, el thali, el biryani, los platos con paneer, la samosa y la dosa. En Rajastán, el plato más típico es el dal baati churma."
+      },
+      {
+        "q": "¿Con qué mano se come en la India?",
+        "a": "Con la mano derecha. En la India es habitual comer con la mano, usando el pan para coger la comida, pero en los restaurantes siempre puedes pedir cubiertos."
+      },
+      {
+        "q": "¿Cómo se llama el pan indio?",
+        "a": "Hay varios. El más común en las casas es el roti o chapati, un pan plano de trigo. El naan, más esponjoso, se hace en un horno de barro llamado tandoor y es más típico de los restaurantes."
+      },
+      {
+        "q": "¿La comida de la India es muy picante?",
+        "a": "Puede serlo, sobre todo en Rajastán. Si no estás acostumbrado, pide tu comida \"kam mirch\", que significa poco chile."
+      },
+      {
+        "q": "¿Es fácil comer vegetariano en la India?",
+        "a": "Sí. Muchas familias indias son vegetarianas y en muchos restaurantes toda la carta es vegetariana."
+      },
+      {
+        "q": "¿Qué comer en Jaipur?",
+        "a": "Lo más típico de Jaipur es el dal baati churma, la pyaz kachori para desayunar, el mirchi vada, el laal maas, el ghewar y un lassi en vaso de barro."
+      }
+    ],
+    "body": "Para muchos viajeros, la comida de la India es una de las razones del viaje. Y con motivo: es una de las cocinas más variadas del mundo, con especias, panes, dulces y platos que cambian de una región a otra. Lo que se come en Jaipur no se parece a lo que se come en el sur del país, y casi nada se parece a lo que sirven muchos restaurantes indios fuera de la India.\n\nSoy guía oficial en Jaipur, con licencia del Gobierno de la India, y cada semana acompaño a viajeros de España, México y toda Latinoamérica por los bazares de la ciudad. Muchos me preguntan cuál es la comida india típica y qué platillos de la India no se pueden perder. Y, sobre todo, si es seguro comer en la calle sin tener problemas de estómago. En esta guía te cuento cuáles son los platos típicos de la India, qué probar en Rajastán y algunos consejos para disfrutar de su gastronomía sin problemas.\n\n## Cómo es la comida típica de la India\n\nLa comida tradicional de la India se basa en el arroz, el trigo, las legumbres, las verduras y una gran variedad de especias, como el comino, la cúrcuma, el cilantro, el cardamomo o el chile. Muchas familias son vegetarianas, así que encontrarás más platos sin carne que en casi cualquier otro país.\n\nNo existe una sola cocina india. En el norte se come más pan y platos con lácteos, como el yogur o el paneer. En el sur, el arroz y el coco tienen más protagonismo. Y en Rajastán, un estado desértico, la cocina tradicional usa ingredientes que se conservan sin nevera, como legumbres secas, mijo y ghee (mantequilla clarificada).\n\n## Platos típicos de la India\n\n### Dal\n\nEl dal es un guiso de lentejas o legumbres con especias, y se come prácticamente a diario en todo el país. Se acompaña con arroz o con pan, y cada región y cada familia lo prepara a su manera.\n\n### Thali\n\nEl thali, una selección de distintos platos, es una bandeja grande con pequeños cuencos de dal, verduras, yogur, arroz, pan y un dulce. Es la mejor forma de probar muchos platos a la vez, y en Rajastán es una de las comidas más típicas.\n\n### Biryani\n\nEl biryani es arroz basmati cocinado con especias y, normalmente, con carne de pollo o cordero. También hay versiones vegetarianas. Es uno de los platos más pedidos de la India.\n\n### Paneer\n\nEl paneer es un queso fresco que no se funde. Se cocina en salsas como el palak paneer, con espinacas, o el paneer butter masala, con tomate y mantequilla. Es la proteína principal de muchos platos vegetarianos.\n\n### Pollo a la mantequilla (butter chicken)\n\nEl butter chicken es pollo en una salsa suave de tomate, mantequilla y nata. Es uno de los platos del norte de la India más conocidos fuera del país, y una buena opción si no te gusta mucho el picante.\n\n### Samosa\n\nLa samosa es una empanadilla frita en forma de triángulo, rellena de papas y guisantes con especias. Se vende en puestos callejeros de toda la India y se come a cualquier hora.\n\n### Dosa\n\nLa dosa es una crepe fina y crujiente hecha con arroz y legumbres fermentadas. Es típica del sur de la India, pero hoy se encuentra en casi todas las ciudades del país.\n\n## La comida de Rajastán: qué comer en Jaipur\n\n### Dal baati churma\n\nEs el plato más típico de Rajastán. Las baati son bolas de trigo horneadas al fuego, que se rompen y se bañan en ghee. Se sirven con dal y con churma, una mezcla dulce de trigo. Es un plato muy contundente, mejor para el almuerzo.\n\n### Pyaz kachori\n\nLa pyaz kachori es una masa frita rellena de cebolla con especias, y el desayuno favorito de Jaipur. Por la mañana verás colas delante de las tiendas de kachori más famosas de la ciudad vieja.\n\n### Mirchi vada\n\nUn chile verde grande relleno de papa con especias, rebozado y frito. Pica menos de lo que parece.\n\n### Gatte ki sabzi\n\nBolitas de harina de garbanzo cocinadas en una salsa de yogur. Es un plato casero clásico de Rajastán y suele formar parte del thali.\n\n### Laal maas\n\nPara quien come carne, el laal maas es un curry de cordero de color rojo intenso, muy picante. Es el plato no vegetariano más conocido de Rajastán.\n\n## El pan de la India\n\nEn la India el pan se come en casi todas las comidas, y se usa para coger la comida del plato. Estos son los más comunes:\n\n- **Roti o chapati:** pan plano de trigo integral, hecho en una sartén. Es el pan de cada día en las casas.\n- **Naan:** pan más esponjoso, cocinado en un horno de barro llamado tandoor. Es más típico de los restaurantes que de las casas.\n- **Paratha:** pan plano con capas, a veces relleno de papa o de otras verduras. Muy típico en el desayuno.\n- **Puri:** pan pequeño que se fríe y se hincha como un globo.\n\n## Dulces y bebidas\n\n- **Ghewar:** un dulce redondo típico de Rajastán, con forma de panal, hecho de masa frita y almíbar, a veces con nata por encima.\n- **Jalebi:** espirales de masa frita bañadas en almíbar. Se comen calientes y a menudo se acompañan con leche.\n- **Lassi:** una bebida espesa de yogur, normalmente dulce. En Jaipur se sirve en vaso de barro.\n- **Masala chai:** té con leche hervido con especias. En la India, las conversaciones se hacen con un chai en la mano.\n\n## La comida callejera de la India\n\nLa comida callejera es una parte importante de la comida de la India. En Jaipur, los bazares de la ciudad vieja se llenan por la tarde de puestos de pani puri (pequeñas bolitas crujientes rellenas de agua con especias), chaat, kachori y kulfi, el helado indio.\n\nPara comer en la calle sin problemas, sigo siempre estas reglas:\n\n- Come donde hay cola de gente local: significa que la comida es fresca.\n- Elige comida que se cocina delante de ti y se sirve caliente.\n- Bebe solo agua embotellada y evita el hielo en los puestos.\n- Ve poco a poco con el picante los primeros días.\n\n## Cómo se come en la India\n\n- **Con la mano derecha:** en la India es habitual comer con la mano, y siempre con la derecha. En los restaurantes siempre puedes pedir cubiertos.\n- **El pan como cuchara:** se corta un trozo de roti con la mano y se usa para coger el dal o la verdura.\n- **El picante:** la comida de la India puede ser picante. Si no estás acostumbrado, pide \"kam mirch\" (poco chile). La mayoría de cocineros te lo preparan más suave.\n- **Vegetariano:** si eres vegetariano, la India es uno de los países más fáciles del mundo para viajar. En muchos restaurantes, la carta entera es vegetariana.\n\n## Prueba la comida de Jaipur con un guía local\n\nLa forma más fácil de probar muchos de estos platos en una sola tarde es ir con alguien que sabe qué puesto hace la mejor versión de cada uno. En nuestro paseo [Beyond the Pink](/experiences/beyond-the-pink) recorremos los bazares de la ciudad vieja con varias degustaciones de comida callejera. Y si quieres cocinar tú mismo, en [The Farm & Fire](/experiences/farm-and-fire) preparas una comida rajastaní en un fogón de leña con una familia local, cerca de Amber.\n\nTodas nuestras [experiencias se hacen en español](/tours-en-espanol), sin coste adicional, con un guía oficial y en grupos pequeños. Si estás preparando tu viaje, aquí tienes [qué ver en Jaipur](/journal/que-ver-en-jaipur) y mis consejos para [viajar a la India](/journal/viajar-a-la-india) por primera vez."
+  },
   // Boda india (Month 4, Blog 6, ES)
   {
     "slug": "boda-india",
