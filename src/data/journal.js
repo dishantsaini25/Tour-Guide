@@ -1283,11 +1283,11 @@ Más información sobre nuestro [guía en español en Jaipur](/journal/english-s
   {
     slug: "chand-baori-stepwells-jaipur",
     datePublished: "2026-11-14",
-    dateModified: "2026-11-14",
+    dateModified: "2026-12-31",
     title: "Chand Baori and the Stepwells of Jaipur: A Local Guide",
-    metaTitle: "Chand Baori and the Stepwells of Jaipur",
+    metaTitle: "Chand Baori Abhaneri: Stepwells Near Jaipur",
     excerpt: "What a stepwell is, why Chand Baori in Abhaneri is one of the largest in the world, and how to see it and Panna Meena ka Kund from Jaipur.",
-    metaDescription: "Chand Baori in Abhaneri and Panna Meena ka Kund in Amer: a local guide to Jaipur's stepwells, how to visit them and how far they are from Jaipur.",
+    metaDescription: "Chand Baori in Abhaneri and Panna Meena ka Kund in Amer: a local guide to Jaipur's stepwells, entry fees, timings and how to visit from Jaipur.",
     category: "Jaipur Guide",
     readTime: "6 min read",
     image: "/images/journal/chand-baori-stepwell-abhaneri.webp",
@@ -1309,6 +1309,7 @@ Más información sobre nuestro [guía en español en Jaipur](/journal/english-s
       { q: "What is the most famous stepwell near Jaipur?", a: "Chand Baori in Abhaneri, about 95 km from Jaipur. It is one of the deepest and largest stepwells in the world, with about 3,500 steps over 13 levels." },
       { q: "Is there a stepwell in Jaipur itself?", a: "Yes. Panna Meena ka Kund is in Amer, a short walk from Amber Fort. It is a 16th-century stepwell with criss-cross stairs on all four sides." },
       { q: "How far is Chand Baori from Jaipur?", a: "About 95 km, on the road from Jaipur to Agra." },
+      { q: "What is the Chand Baori entry fee and timing?", a: "According to the Rajasthan Tourism booking portal in December 2026, entry is ₹20 for Indian visitors and ₹250 for foreign visitors, and Chand Baori is open from 9:00 AM to 5:00 PM." },
       { q: "Is there an entry fee for Panna Meena ka Kund?", a: "No. There is no ticket to visit Panna Meena ka Kund." },
       { q: "Can you walk down the steps at Chand Baori?", a: "No. Visitors see the stepwell from the top and the surrounding galleries." },
       { q: "Can I visit Chand Baori on the way from Jaipur to Agra?", a: "Yes. Abhaneri is on the route between Jaipur and Agra, so it is an easy stop on a Golden Triangle trip." },
@@ -1346,12 +1347,18 @@ It is not one of Rajasthan's biggest stepwells, but it is one of the most photog
 **Built:** Around the 9th century
 **Steps:** About 3,500
 **Depth:** About 30 metres, over 13 levels
+**Entry:** ₹20 for Indian visitors, ₹250 for foreign visitors
+**Timings:** 9:00 AM to 5:00 PM
 
 Chand Baori is one of the oldest and most impressive stepwells in India. It is said to have been built by King Chanda, after whom it is named, around the 9th century. Its 3,500 narrow steps run down three sides in a dense geometric pattern, 13 levels deep, to a small square of green water about 30 metres below.
 
 The fourth side is different: a multi-storey pavilion with balconies and rooms, which is said to have been used by the royal family. Opposite the stepwell stands Harshat Mata Temple, dedicated to the goddess of joy and happiness.
 
 Standing at the top and looking down, the scale is hard to take in. The steps seem to repeat forever, and the light and shadow change as the sun moves across them.
+
+Abhaneri itself is a small village in Dausa district, and the stepwell and the temple are its reason to visit. It is quiet for most of the day, so you can take your time at the top of the steps.
+
+Tickets are sold by Rajasthan Tourism, and the prices and timings above are from its [official booking portal](https://obms-tourist.rajasthan.gov.in/place-details/Baori_at_Abhaneri) in December 2026. Check it before you go, as they can change.
 
 **Tips:**
 - Allow about an hour at Chand Baori and the Harshat Mata Temple together.
@@ -3966,15 +3973,17 @@ The story of Sawai Jai Singh II's vision comes alive on [The Crown of Jaipur](/e
   {
     slug: "why-jaigarh-was-never-conquered",
     datePublished: "2026-07-30",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-31",
     title: "Why Jaigarh Was Never Conquered",
-    metaTitle: "Why Jaigarh Fort Was Never Conquered",
-    metaDescription: "Why was Jaigarh Fort never conquered? Its hilltop position, a water system built for long sieges and the Jaivana cannon, from a local guide.",
+    metaTitle: "Jaigarh Fort: History, Entry Fee and Timings",
+    metaDescription: "Why Jaigarh Fort was never conquered, the Jaivana cannon, and the 2026 entry fee, timings and how to get there, from a local Jaipur guide.",
     excerpt: "Crowning the hills above Amber Fort, Jaigarh isn't remembered for the battles it fought — but for the battles it never lost.",
     category: "Heritage",
     readTime: "5 min read",
     image: "/journal Images/why jaigarh.png",
     faqs: [
+      { q: "What is the Jaigarh Fort entry fee?", a: "According to the official Jaigarh website in December 2026, adult tickets are ₹200 for Indian visitors and ₹700 for international visitors. Children aged 5 to 12 and students with a valid ID pay ₹100 (Indian) or ₹350 (international)." },
+      { q: "What are the Jaigarh Fort timings?", a: "Jaigarh Fort is open every day from 9:00 AM to 6:30 PM, with last entry at 6:00 PM." },
       { q: "Why was Jaigarh Fort never conquered?", a: "Its position high on the Aravalli hills let soldiers see armies long before they arrived, and its water system of aqueducts, filtration tanks and covered reservoirs let it survive long sieges. Strong walls and its own cannon foundry made it even harder to attack." },
       { q: "Who built Jaigarh Fort?", a: "Its foundation is attributed to Raja Kakil Dev in the 12th century. It later became a famous cannon foundry under Raja Man Singh I, and the Jaivana cannon was cast here under Sawai Jai Singh II in 1720." },
       { q: "What is the Jaivana cannon?", a: "The Jaivana is one of the largest cannons on wheels ever built. It was made in Jaigarh's own cannon foundry and is said to have had a firing range of about 35 km (22 miles)." },
@@ -3997,6 +4006,27 @@ The fort became a famous cannon foundry under Raja Man Singh I, who took a keen 
 ## The Jaivana Cannon
 
 Jaigarh also became the principal cannon foundry of the Mughal Empire, where skilled craftsmen forged some of the finest artillery of their time. Its most celebrated creation, the Jaivana Cannon, remains one of the largest wheeled cannons ever built — with a reputed firing range of nearly 22 miles (35 km). A remarkable engineering achievement that still captures the imagination.
+
+## Visiting Jaigarh Fort: Entry Fee, Timings and How to Get There
+
+Jaigarh is managed by the Jaigarh Public Charitable Trust, separately from Amber Fort, so it needs its own ticket. These are the prices on the [official Jaigarh website](https://www.jaigarh.co/visit) in December 2026:
+
+| Ticket | Indian visitors | International visitors |
+|---|---|---|
+| Adults | ₹200 | ₹700 |
+| Children (5 to 12 years) | ₹100 | ₹350 |
+| Students (with valid ID) | ₹100 | ₹350 |
+| Video camera (with tripod) | ₹200 | ₹200 |
+
+The ticket includes entry to the fort, the museum, the Jaivana cannon and the sculpture park.
+
+**Timings:** open every day from 9:00 AM to 6:30 PM. Last entry is at 6:00 PM.
+
+**How to get there:** Jaigarh stands on the hill directly above Amber Fort. You can drive up by road, or walk up from Amer along the old route over the ridge.
+
+**How long to spend:** allow about two hours to walk the ramparts, see the cannon and the water reservoirs, and look down on Amber Fort below.
+
+Prices and timings can change, so check the official website before you go.
 
 ## Why Jaigarh Was Never Conquered
 
