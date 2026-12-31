@@ -3,6 +3,52 @@
  */
 
 export const journalArticles = [
+  // Galtaji Temple Jaipur (Month 4, Blog 9, EN)
+  {
+    "slug": "galtaji-temple-jaipur",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "title": "Galtaji Temple Jaipur: A Local Guide to the Monkey Temple",
+    "metaTitle": "Galtaji Temple Jaipur: A Local Guide to the Monkey Temple",
+    "excerpt": "A licensed Jaipur guide's guide to Galtaji, the Monkey Temple: its history, the sacred kunds, the Sun Temple, Makar Sankranti and how to visit safely.",
+    "metaDescription": "Galtaji Temple in Jaipur, the Monkey Temple: its history, the sacred kunds, the Sun Temple, how to get there and tips for visiting from a local guide.",
+    "category": "Jaipur Guide",
+    "readTime": "5 min read",
+    "lang": "en",
+    "image": "/images/experiences/jaipur-at-dawn/raah-guests-temple-doorway-old-city-jaipur.webp",
+    "relatedExperiences": [
+      "jaipur-full-day-tour",
+      "jaipur-half-day-tour",
+      "jaipur-at-dawn"
+    ],
+    "faqs": [
+      {
+        "q": "Why is Galtaji called the Monkey Temple?",
+        "a": "Because of the many monkeys that live in the valley around the temples. The name refers to the monkeys, not to the deity of the temple."
+      },
+      {
+        "q": "Where is Galtaji Temple in Jaipur?",
+        "a": "Galtaji is about 10 km east of the centre of Jaipur, in a valley in the Aravalli hills."
+      },
+      {
+        "q": "Who built Galtaji Temple?",
+        "a": "The temple complex was built in the 18th century by Diwan Rao Kriparam, a courtier of Maharaja Sawai Jai Singh II. The site is named after the sage Galav, who is believed to have meditated here."
+      },
+      {
+        "q": "Can you bathe in the kunds at Galtaji?",
+        "a": "The kunds are used by pilgrims for ritual bathing, and the holiest is Galta Kund. As a visitor, respect the bathing areas and do not photograph people in the water."
+      },
+      {
+        "q": "Is Galtaji safe with the monkeys?",
+        "a": "Yes, if you are careful. Keep food out of sight, close your bag, do not feed or touch the monkeys and keep a calm distance."
+      },
+      {
+        "q": "What is the best time to visit Galtaji?",
+        "a": "Early morning, for soft light and fewer visitors. Avoid Makar Sankranti in mid-January if you prefer a quiet visit, because thousands of pilgrims come to bathe that day."
+      }
+    ],
+    "body": "Just outside the busy streets of Jaipur, in a narrow valley of the Aravalli hills, there is a place that feels like a different world. Galtaji Temple, also written Galta Ji, is a complex of temples and sacred water tanks built into the rocks, where pilgrims come to bathe and pray, and where hundreds of monkeys live on the walls and steps. That is why most travellers know it as the Monkey Temple of Jaipur, one of the best-known monkey temples in India.\n\nI am a Government of India licensed guide based in Jaipur, and Galtaji is one of the places I recommend to travellers who want to see the spiritual side of the city. In this guide I explain the history of Galtaji, what to see there, how to get there and how to visit it safely.\n\n## Where Is Galtaji Temple?\n\nGaltaji is about 10 km east of the centre of Jaipur, in a gap between the hills that surround the city. The temples sit along a narrow valley, and the complex is spread over different levels connected by steps, paths and courtyards.\n\n## The History of Galtaji\n\nGaltaji takes its name from Galav, a sage who, according to tradition, lived and meditated in this valley for many years. The natural springs that still feed the water tanks are linked to his story.\n\nThe temple complex you see today was built in the 18th century by Diwan Rao Kriparam, a courtier of Maharaja Sawai Jai Singh II, the founder of Jaipur. It is built in the same pink stone as much of the old city, with pavilions, carved balconies and painted walls.\n\n## Why Is Galtaji Called the Monkey Temple?\n\nGaltaji is called the Monkey Temple because of the many monkeys that live in the valley. They climb the walls and sit on the steps, and they come down to the water tanks to drink and bathe. The name refers to the monkeys, not to the temple itself: the main temples here are dedicated to Hindu gods, and the shrine at the top of the hill is a temple to the Sun God.\n\n## What to See at Galtaji\n\n### The Sacred Kunds\n\nGaltaji is known for its natural springs, which fill a series of water tanks called kunds. There are seven kunds in the complex. The holiest is Galta Kund, which is said never to go dry. Its water flows in through a carved marble cow's mouth, and it is considered sacred. Pilgrims bathe here to purify themselves, and on certain days of the lunar calendar a bath here is believed to wash away sins. Please respect the bathing areas and do not take photos of people in the water.\n\n### The Temples and Pavilions\n\nThe main temples stand around the kunds, with pink stone facades, painted walls and pavilions that open onto the water. Walk slowly and look up: many of the paintings and carvings are on the upper walls and balconies.\n\n### Surya Mandir, the Sun Temple\n\nAt the top of the hill stands Surya Mandir, a small temple dedicated to the Sun God, also built by Diwan Rao Kriparam. From here you get one of the widest views of Jaipur and the hills around it. It is a short but steep walk up from the valley. It is said that the rays of the rising sun light up this temple first in all of Jaipur.\n\n## Makar Sankranti at Galtaji\n\nThe busiest day of the year at Galtaji is Makar Sankranti, in mid-January, when thousands of pilgrims come to bathe in the holy water of the kunds. It is an incredible sight, but the complex is very crowded. If you prefer a quiet visit, avoid this day.\n\n## How to Get to Galtaji from Jaipur\n\n- By car or taxi: the easiest way. You can drive to the entrance of the temple complex in the valley.\n- On foot from the city side: there is also a path over the hill from the Jaipur side, past the Sun Temple, and then down into the valley. It is a steep walk, so wear good shoes and carry water.\n\n## Tips for Visiting Galtaji\n\n- Keep food out of sight. The monkeys are used to people and will grab anything that looks like food, including plastic bags.\n- Do not feed or touch the monkeys, and keep a calm distance, especially from mothers with babies.\n- Hold your phone and sunglasses firmly, and close your bag.\n- Carry water for the climb, especially in the warmer months.\n- Dress modestly and be ready to take off your shoes in the temples.\n- Go early in the morning for softer light and fewer people.\n\n## Visit Jaipur's Spiritual Side With a Local Guide\n\nGaltaji is one of the many places in Jaipur where daily faith and history meet. If you would like to include Galtaji in your days in Jaipur, [get in touch](/contact) and we can plan a private visit with a licensed local guide. For more of Jaipur's temples, read our guide to the [hidden temples of Amber](/journal/hidden-temples-amber-valley), and for the full picture of the city, our complete guide to [things to do in Jaipur](/journal/things-to-do-in-jaipur-complete-guide)."
+  },
   // Pushkar, Rajasthan (Month 4, Blog 8, EN)
   {
     "slug": "pushkar-rajasthan",
@@ -3727,7 +3773,7 @@ Albert Hall, opened in 1887, is the oldest museum in Rajasthan and a striking In
 
 ### 10. Visit Galta Ji, the Monkey Temple
 
-Tucked into a valley on the eastern edge of Jaipur, Galta Ji is a temple complex built around natural water tanks where pilgrims bathe. It is known as the Monkey Temple because of the many monkeys that live here.
+Tucked into a valley on the eastern edge of Jaipur, Galta Ji is a temple complex built around natural water tanks where pilgrims bathe. It is known as the Monkey Temple because of the many monkeys that live here. Read our full guide to [Galtaji Temple](/journal/galtaji-temple-jaipur).
 
 **Tip:** keep food out of sight, and carry water for the climb.
 
