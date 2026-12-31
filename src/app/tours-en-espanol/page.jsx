@@ -142,7 +142,7 @@ export default function ToursEnEspanolPage() {
             Tours en español en Jaipur, con un guía local
           </h1>
           <p style={{ fontSize: 18, lineHeight: 1.7, margin: 0 }}>
-            Todas nuestras experiencias en Jaipur se hacen en español sin coste adicional. Tu guía es un guía oficial de Jaipur que aprendió español en Salamanca y que cada año acompaña a viajeros de España, México y toda Latinoamérica.
+            Si buscas un guía que hable español en Jaipur, todas nuestras experiencias se hacen en español sin coste adicional. Tu guía es un guía oficial de Jaipur que aprendió español en Salamanca y que cada año acompaña a viajeros de España, México y toda Latinoamérica.
           </p>
           <p style={{ fontSize: 16, lineHeight: 1.7, marginTop: 16, color: "var(--muted)" }}>
             Paseos en grupos pequeños de un máximo de 8 personas, y tours privados de día completo, de medio día y a Pushkar.{" "}
