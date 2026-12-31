@@ -4,6 +4,7 @@ import { useState, /*useEffect, useRef, useMemo,*/ Suspense, useCallback } from 
 import { useSearchParams } from "next/navigation";
 import { Loader2, CheckCircle2, AlertCircle, Send } from "lucide-react";
 import emailjs from "@emailjs/browser";
+import { slugify } from "@/lib/slugify";
 // GOOGLE CALENDAR START — imports commented out; re-enable when calendar sync is back
 // import { validateTimeSlot, getEventsForDate, getAvailableStartSlots, getAvailableEndSlots } from "@/lib/calendarUtils";
 // import { Clock, CalendarX, CheckCircle } from "lucide-react";
@@ -84,15 +85,17 @@ function resolveExperience(param) {
   if (!param) return "";
   // 1. Exact match
   if (expOptions.includes(param)) return param;
-  // 2. Case-insensitive exact
-  const lower = param.toLowerCase();
-  const exact = expOptions.find(o => o.toLowerCase() === lower);
+  // Compare slug forms, so both "Jaipur at Dawn" and "jaipur-at-dawn" work
+  const key = slugify(param);
+  if (!key) return "";
+  // 2. Same slug
+  const exact = expOptions.find(o => slugify(o) === key);
   if (exact) return exact;
-  // 3. Substring: expOption starts with the param string (e.g. "Jaipur at Dawn" → "Jaipur at Dawn (Morning Walk & Breakfast)")
-  const starts = expOptions.find(o => o.toLowerCase().startsWith(lower));
+  // 3. Option starts with the param (e.g. "jaipur-at-dawn" → "Jaipur at Dawn (Morning Walk & Breakfast)")
+  const starts = expOptions.find(o => slugify(o).startsWith(key));
   if (starts) return starts;
-  // 4. Substring: param is contained in an expOption
-  const contains = expOptions.find(o => o.toLowerCase().includes(lower));
+  // 4. Param is contained in an option
+  const contains = expOptions.find(o => slugify(o).includes(key));
   if (contains) return contains;
   return "";
 }

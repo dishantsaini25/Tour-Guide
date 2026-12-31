@@ -2,14 +2,14 @@ import JournalClient from "./JournalClient";
 import { cloudImg } from "@/lib/cloudinaryImage";
 
 export const metadata = {
-  title: { absolute: "Jaipur Travel Blog | Stories of the Pink City by Raah Experiences" },
+  title: { absolute: "Jaipur Travel Blog: Local Stories | Raah Experiences" },
   description:
     "The Raah Journal: a Jaipur travel blog by a licensed local guide, with practical guides, itineraries and stories of the Pink City's history and culture.",
   alternates: {
     canonical: "https://www.raahexperiences.in/journal",
   },
   openGraph: {
-    title: "Jaipur Travel Blog | Stories of the Pink City by Raah Experiences",
+    title: "Jaipur Travel Blog: Local Stories | Raah Experiences",
     description:
       "A Jaipur travel blog exploring the Pink City through heritage stories, royal history, and local culture.",
     url: "https://www.raahexperiences.in/journal",
@@ -33,7 +33,7 @@ export default function JournalPage() {
       "@type": "CollectionPage",
       "@id": "https://www.raahexperiences.in/journal#webpage",
       url: "https://www.raahexperiences.in/journal",
-      name: "Jaipur Travel Blog | Stories of the Pink City by Raah Experiences",
+      name: "Jaipur Travel Blog: Local Stories | Raah Experiences",
       description:
         "A Jaipur travel blog exploring the Pink City through heritage stories, royal history, and local culture, curated by Raah Experiences.",
       mainEntity: {

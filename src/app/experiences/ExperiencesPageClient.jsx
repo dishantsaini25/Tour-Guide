@@ -5,6 +5,7 @@ import ExperienceCard from "@/components/ExperienceCard";
 import MobileSlider from "@/components/MobileSlider";
 import SectionWrapper from "@/components/SectionWrapper";
 import SectionHeading from "@/components/SectionHeading";
+import { slugify } from "@/lib/slugify";
 import Link from "next/link";
 import { ArrowRight, SlidersHorizontal, X } from "lucide-react";
 import HighlightIcon from "@/components/HighlightIcon";
@@ -192,7 +193,7 @@ function ComboCard({ combo }) {
       {/* CTA — pinned to bottom via flex layout on parent */}
       <div style={{ marginTop: "auto" }}>
         <Link
-          href={`/contact?experience=${encodeURIComponent(combo.title)}`}
+          href={`/contact?experience=${slugify(combo.title)}`}
           className="combo-btn"
           style={{
             display: "inline-flex",
@@ -514,6 +515,7 @@ export default function ExperiencesPageClient() {
         {filtered.length > 0 ? (
           <>
             {/* Grid on every screen: 3 / 2 columns, compact 2 columns on mobile */}
+            <h2 className="sr-only">All Jaipur Experiences</h2>
             <div className="exp-page-grid">
               {filtered.map(exp => <ExperienceCard key={exp.slug} experience={exp} />)}
             </div>

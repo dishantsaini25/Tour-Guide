@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Clock, Gauge, ArrowUpRight, Lock } from "lucide-react";
 import { cloudImg } from "@/lib/cloudinaryImage";
+import { slugify } from "@/lib/slugify";
 
 export default function ExperienceCard({ experience }) {
   const { slug, title, subtitle, question, theme, duration, difficulty, cardImage, heroImage, filters, whatIncludes, highlightTag, privateOnly } = experience;
@@ -256,7 +257,7 @@ export default function ExperienceCard({ experience }) {
           <Link href={`/experiences/${slug}`} className="ec-view">
             View Experience <ArrowUpRight size={13} />
           </Link>
-          <Link href={`/contact?experience=${encodeURIComponent(title)}`} className="ec-enq">
+          <Link href={`/contact?experience=${slugify(title)}`} className="ec-enq">
             Enquire
           </Link>
         </div>

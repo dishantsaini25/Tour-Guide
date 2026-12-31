@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { experiences, getExperienceBySlug, getRelatedExperiences } from "@/data/experiences";
 import { cloudImg } from "@/lib/cloudinaryImage";
+import { slugify } from "@/lib/slugify";
 import FAQAccordion from "@/components/FAQAccordion";
 import GallerySlider from "./GallerySlider";
 import RelatedSlider from "./RelatedSlider";
@@ -503,7 +504,7 @@ export default async function ExperienceDetailPage({ params }) {
                 </ul>
 
                 <div className="snap-actions">
-                  <Link href={`/contact?experience=${encodeURIComponent(exp.title)}`} className="sb-book">
+                  <Link href={`/contact?experience=${slugify(exp.title)}`} className="sb-book">
                     Book Now <ArrowRight size={13} />
                   </Link>
                   <a href={waUrl} target="_blank" rel="noopener noreferrer" className="sb-wa">
@@ -755,7 +756,7 @@ export default async function ExperienceDetailPage({ params }) {
                     )}
 
                     <div style={{ display:"flex", flexDirection:"column", gap:"10px", marginTop:"8px" }}>
-                      <Link href={`/contact?experience=${encodeURIComponent(exp.title)}`} className="sb-book">
+                      <Link href={`/contact?experience=${slugify(exp.title)}`} className="sb-book">
                         Send Booking Enquiry <ArrowRight size={13} />
                       </Link>
                       <a href={waUrl} target="_blank" rel="noopener noreferrer" className="sb-wa">
@@ -813,7 +814,7 @@ export default async function ExperienceDetailPage({ params }) {
           </div>
         )}
         <Link
-          href={`/contact?experience=${encodeURIComponent(exp.title)}`}
+          href={`/contact?experience=${slugify(exp.title)}`}
           className="mob-book-btn"
           style={{ flex: 1 }}
         >
