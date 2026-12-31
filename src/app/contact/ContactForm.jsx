@@ -5,28 +5,12 @@ import { useSearchParams } from "next/navigation";
 import { Loader2, CheckCircle2, AlertCircle, Send } from "lucide-react";
 import emailjs from "@emailjs/browser";
 import { slugify } from "@/lib/slugify";
+import { expOptions } from "@/data/enquiryOptions";
 // GOOGLE CALENDAR START — imports commented out; re-enable when calendar sync is back
 // import { validateTimeSlot, getEventsForDate, getAvailableStartSlots, getAvailableEndSlots } from "@/lib/calendarUtils";
 // import { Clock, CalendarX, CheckCircle } from "lucide-react";
 // GOOGLE CALENDAR END
 
-/* ── Experience options ── */
-const expOptions = [
-  "Jaipur at Dawn (Morning Walk & Breakfast)",
-  "The Ridge & Ramparts (Amber Heritage Trek)",
-  "The Blue Hour (Evening Jeep Experience)",
-  "Beyond the Pink (Evening Heritage & Food Walk)",
-  "The Farm & Fire (Countryside Cooking Masterclass)",
-  "The-crown-of-jaipur (Hawa Mahal, Jantar Mantar & City Palace)",
-  "The Living Walled City",
-  "The Lost Kingdom (Weekend Wilderness Trail)",
-  "The Artisan's Jaipur (Craft Lanes Walk)",
-  "Festival of Colours: Holi 2027 (22 March)",
-  "Combo: Soul of Jaipur — Jaipur at Dawn + Beyond the Pink",
-  "Combo: Nature & Kingdom — Lost Kingdom + Ridge & Ramparts",
-  "Combo: Jaipur Through Time — Dawn + Amber + Blue Hour",
-  "Custom / Not Sure Yet",
-];
 
 /* ── Country list ── */
 const countries = [

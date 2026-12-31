@@ -1,5 +1,6 @@
 "use client";
 import { track } from "@/lib/analytics";
+import { expOptions } from "@/data/enquiryOptions";
 import { useState, useEffect, useRef, useCallback } from "react";
 import { X, Send, Loader2, CheckCircle2, Castle, UtensilsCrossed, Palette, Footprints, Compass } from "lucide-react";
 
@@ -18,21 +19,6 @@ const NO_AUTO_POPUP = [/^\/contact/, /^\/experiences\/.+/];
 const PF = "Fraunces, Georgia, serif";
 const IN = "DM Sans, system-ui, sans-serif";
 
-const expOptions = [
-  "Jaipur at Dawn (Morning Walk & Breakfast)",
-  "The Ridge & Ramparts (Amber Heritage Trek)",
-  "The Blue Hour (Evening Jeep Experience)",
-  "Beyond the Pink (Evening Heritage & Food Walk)",
-  "The Farm & Fire (Countryside Cooking Masterclass)",
-  "The-crown-of-jaipur (Hawa Mahal, Jantar Mantar & City Palace)",
-  "The Living Walled City",
-  "The Lost Kingdom (Weekend Wilderness Trail)",
-  "The Artisan's Jaipur (Craft Lanes Walk)",
-  "Combo: Soul of Jaipur — Jaipur at Dawn + Beyond the Pink",
-  "Combo: Nature & Kingdom — Lost Kingdom + Ridge & Ramparts",
-  "Combo: Jaipur Through Time — Dawn + Amber + Blue Hour",
-  "Custom / Not Sure Yet",
-];
 
 /* ─────────────────────────────────────────────────────────────────
    VALIDATION HELPERS

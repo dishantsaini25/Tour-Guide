@@ -1,0 +1,27 @@
+// One list of experiences for the contact form and the enquiry popup.
+// Keep names in line with src/data/experiences.js (titles and combos),
+// so "Enquire" links from every experience page preselect the right option.
+export const expOptions = [
+  "Jaipur at Dawn (Morning Walk & Breakfast)",
+  "The Ridge & Ramparts (Amber Heritage Trek)",
+  "The Blue Hour (Evening Jeep Experience)",
+  "Beyond the Pink (Evening Heritage & Food Walk)",
+  "The Farm & Fire (Countryside Cooking Masterclass)",
+  "The Crown of Jaipur (Hawa Mahal, Jantar Mantar & City Palace)",
+  "Living the Walled City (Local Life Walk)",
+  "The Lost Kingdom (Weekend Wilderness Trail)",
+  "The Artisan's Jaipur (Craft Lanes Walk)",
+  "Jaipur Full Day Tour (Private, with Your Own Guide)",
+  "Jaipur Half Day Tour (Private, with Your Own Guide)",
+  "Pushkar Day Trip & Block Printing (from Jaipur)",
+  "Festival of Colours: Holi 2027 (22 March)",
+  "Combo: Soul of Jaipur — Jaipur at Dawn + The Blue Hour",
+  "Combo: Hills & Hearth — The Lost Kingdom + The Farm & Fire",
+  "Combo: Jaipur Through Time — The Crown of Jaipur + Beyond the Pink",
+  "Combo: Makers of Jaipur — The Artisan's Jaipur + The Farm & Fire",
+  "Combo: The Complete Old City — Jaipur at Dawn + The Crown of Jaipur + Beyond the Pink",
+  "Combo: Amber, Palace & Hearth — The Ridge & Ramparts + The Crown of Jaipur + The Farm & Fire",
+  "Combo: Art, Science & Light — The Crown of Jaipur + The Artisan's Jaipur + The Blue Hour",
+  "Combo: Dawn to Dusk — Jaipur at Dawn + The Ridge & Ramparts + The Blue Hour",
+  "Custom / Not Sure Yet",
+];
