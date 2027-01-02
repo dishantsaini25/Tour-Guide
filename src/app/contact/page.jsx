@@ -6,6 +6,13 @@ export const metadata = {
   description: "Book a Jaipur walking tour with a licensed English and Spanish-speaking guide. Send an enquiry or WhatsApp us; we reply within 24 hours.",
   alternates: {
     canonical: "https://www.raahexperiences.in/contact",
+  },  openGraph: {
+    title: "Book a Jaipur Walking Tour | Raah Experiences",
+    description: "Book a Jaipur walking tour with a licensed English and Spanish-speaking guide. Send an enquiry or WhatsApp us; we reply within 24 hours.",
+    url: "https://www.raahexperiences.in/contact",
+    siteName: "Raah Experiences",
+    type: "website",
+    images: ["https://www.raahexperiences.in/images/6591dcb7cdb1baca2de7cbf18d11b820.jpg"],
   },
 };
 

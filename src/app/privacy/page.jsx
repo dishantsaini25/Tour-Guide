@@ -5,6 +5,13 @@ export const metadata = {
   description: "Privacy Policy for Raah India Experiences — how we collect, use, and protect your personal information.",
   alternates: {
     canonical: "https://www.raahexperiences.in/privacy",
+  },  openGraph: {
+    title: "Privacy Policy | Raah India Experiences",
+    description: "Privacy Policy for Raah India Experiences — how we collect, use, and protect your personal information.",
+    url: "https://www.raahexperiences.in/privacy",
+    siteName: "Raah Experiences",
+    type: "website",
+    images: ["https://www.raahexperiences.in/images/6591dcb7cdb1baca2de7cbf18d11b820.jpg"],
   },
 };
 

@@ -115,7 +115,6 @@ export default function ToursEnEspanolPage() {
     "@type": "ItemList",
     "@id": `${URL}#itemlist`,
     name: "Tours en español en Jaipur",
-    inLanguage: "es",
     numberOfItems: tours.length,
     itemListElement: tours.map((exp, i) => ({
       "@type": "ListItem",
