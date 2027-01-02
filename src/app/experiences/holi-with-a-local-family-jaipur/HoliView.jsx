@@ -27,6 +27,7 @@ export default function HoliView({ d, t, url, lang, metaDesc }) {
     "@type": "Event",
     name: `${d.name}: ${d.title}`,
     description: metaDesc,
+    image: (d.photos || []).slice(0, 3).map((ph) => `${BASE}${ph.src}`),
     startDate: d.date,
     endDate: d.date,
     eventStatus: "https://schema.org/EventScheduled",
