@@ -31,12 +31,12 @@ export const metadata = {
   description:
     "Boutique Jaipur city tours with an English & Spanish-speaking local guide. Sunrise heritage walks, food trails & hidden stories of the Pink City.",
   icons: {
-    // favicon.ico handles legacy browsers; logo.png gives modern browsers a sharp icon
-    icon:  [
-      { url: "/favicon.ico",  sizes: "any" },
-            { url: "/favicon.png",  type: "image/png" },
+    // favicon.ico (16/32/48) for legacy browsers; 512px PNG for Google and modern browsers
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.png", type: "image/png", sizes: "512x512" },
     ],
-    apple: { url: "/favicon.png", type: "image/png" },
+    apple: { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
   },
   robots: {
     index: true,
